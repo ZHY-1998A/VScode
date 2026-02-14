@@ -1,0 +1,23512 @@
+/PROG  untitled
+/ATTR
+OWNER		= MNEDITOR;
+COMMENT		= "单道_交替_step0";
+PROG_SIZE	= 1727;
+CREATE		= DATE 25-09-08  TIME 09:40:16;
+MODIFIED	= DATE 25-09-08  TIME 09:40:16;
+FILE_NAME	= untitled;
+VERSION		= 0;
+LINE_COUNT	= 23;
+MEMORY_SIZE	= 2055;
+PROTECT		= READ_WRITE;
+TCD:	STACK_SIZE	= 0,
+	TASK_PRIORITY	= 50,
+	TIME_SLICE	= 0,
+	BUSY_LAMP_OFF	= 0,
+	ABORT_REQUEST	= 0,
+	PAUSE_REQUEST	= 0;
+DEFAULT_GROUP	= 1,*,*,*,*;
+CONTROL_CODE	= 00000000 00000000;
+/APPL
+	ARC Welding Equipment : 1,*,*,*,*;
+/MN
+   1:  OVERRIDE=100% ;
+   2:  UFRAME_NUM=2 ;
+   3:  UTOOL_NUM=1 ;
+   4:  TIMER[1]=RESET ;
+   5:  TIMER[1]=START ;
+   6:  L P[1] 14mm/sec FINE;
+   7:  CALL OPEN_GAS;
+   8:  CALL FEED_ON(1,2.8);
+   9:  WAIT  5.0(sec);
+   10:  L P[2] 14mm/sec CNT100;
+   11:  L P[3] 14mm/sec FINE;
+   12:  CALL LASER_ON(1600);
+   13:  L P[4] 14mm/sec CNT100;
+   14:  CALL LASER_ON(1600);
+   15:  A P[5] 14mm/sec CNT100;
+   16:  CALL LASER_ON(1600);
+   17:  A P[6] 14mm/sec CNT100;
+   18:  CALL LASER_ON(1600);
+   19:  A P[7] 14mm/sec CNT100;
+   20:  CALL LASER_ON(1600);
+   21:  A P[8] 14mm/sec CNT100;
+   22:  CALL LASER_ON(1600);
+   23:  A P[9] 14mm/sec CNT100;
+   24:  CALL LASER_ON(1600);
+   25:  L P[10] 14mm/sec CNT100;
+   26:  CALL LASER_ON(1600);
+   27:  A P[11] 14mm/sec CNT100;
+   28:  CALL LASER_ON(1600);
+   29:  A P[12] 14mm/sec CNT100;
+   30:  CALL LASER_ON(1600);
+   31:  A P[13] 14mm/sec CNT100;
+   32:  CALL LASER_ON(1600);
+   33:  A P[14] 14mm/sec CNT100;
+   34:  CALL LASER_ON(1600);
+   35:  A P[15] 14mm/sec CNT100;
+   36:  CALL LASER_ON(1600);
+   37:  L P[16] 14mm/sec CNT100;
+   38:  CALL LASER_ON(1600);
+   39:  A P[17] 14mm/sec CNT100;
+   40:  CALL LASER_ON(1600);
+   41:  A P[18] 14mm/sec CNT100;
+   42:  CALL LASER_ON(1600);
+   43:  A P[19] 14mm/sec CNT100;
+   44:  CALL LASER_ON(1600);
+   45:  A P[20] 14mm/sec CNT100;
+   46:  CALL LASER_ON(1600);
+   47:  A P[21] 14mm/sec CNT100;
+   48:  CALL LASER_ON(1600);
+   49:  L P[22] 14mm/sec CNT100;
+   50:  CALL LASER_ON(1600);
+   51:  A P[23] 14mm/sec CNT100;
+   52:  CALL LASER_ON(1600);
+   53:  A P[24] 14mm/sec CNT100;
+   54:  CALL LASER_ON(1600);
+   55:  A P[25] 14mm/sec CNT100;
+   56:  CALL LASER_ON(1600);
+   57:  A P[26] 14mm/sec CNT100;
+   58:  CALL LASER_ON(1600);
+   59:  A P[27] 14mm/sec CNT100;
+   60:  L P[3] 14mm/sec CNT100;
+   61:  CALL LASER_OFF;
+   62:  L P[52] 14mm/sec FINE;
+   63:  CALL LASER_ON(1600);
+   64:  L P[53] 14mm/sec CNT100;
+   65:  A P[29] 14mm/sec CNT100;
+   66:  A P[30] 14mm/sec CNT100;
+   67:  A P[31] 14mm/sec CNT100;
+   68:  A P[32] 14mm/sec CNT100;
+   69:  A P[33] 14mm/sec CNT100;
+   70:  L P[34] 14mm/sec CNT100;
+   71:  A P[35] 14mm/sec CNT100;
+   72:  A P[36] 14mm/sec CNT100;
+   73:  A P[37] 14mm/sec CNT100;
+   74:  A P[38] 14mm/sec CNT100;
+   75:  A P[39] 14mm/sec CNT100;
+   76:  L P[40] 14mm/sec CNT100;
+   77:  A P[41] 14mm/sec CNT100;
+   78:  A P[42] 14mm/sec CNT100;
+   79:  A P[43] 14mm/sec CNT100;
+   80:  A P[44] 14mm/sec CNT100;
+   81:  A P[45] 14mm/sec CNT100;
+   82:  L P[46] 14mm/sec CNT100;
+   83:  A P[47] 14mm/sec CNT100;
+   84:  A P[48] 14mm/sec CNT100;
+   85:  A P[49] 14mm/sec CNT100;
+   86:  A P[50] 14mm/sec CNT100;
+   87:  A P[51] 14mm/sec CNT100;
+   88:  L P[52] 14mm/sec CNT100;
+   89:  CALL LASER_OFF;
+   90:  L P[55] 14mm/sec FINE;
+   91:  CALL LASER_ON(1600);
+   92:  L P[56] 14mm/sec CNT100;
+   93:  CALL LASER_ON(1600);
+   94:  A P[57] 14mm/sec CNT100;
+   95:  CALL LASER_ON(1600);
+   96:  A P[58] 14mm/sec CNT100;
+   97:  CALL LASER_ON(1600);
+   98:  A P[59] 14mm/sec CNT100;
+   99:  CALL LASER_ON(1600);
+   100:  A P[60] 14mm/sec CNT100;
+   101:  CALL LASER_ON(1600);
+   102:  A P[61] 14mm/sec CNT100;
+   103:  CALL LASER_ON(1600);
+   104:  L P[62] 14mm/sec CNT100;
+   105:  CALL LASER_ON(1600);
+   106:  A P[63] 14mm/sec CNT100;
+   107:  CALL LASER_ON(1600);
+   108:  A P[64] 14mm/sec CNT100;
+   109:  CALL LASER_ON(1600);
+   110:  A P[65] 14mm/sec CNT100;
+   111:  CALL LASER_ON(1600);
+   112:  A P[66] 14mm/sec CNT100;
+   113:  CALL LASER_ON(1600);
+   114:  A P[67] 14mm/sec CNT100;
+   115:  CALL LASER_ON(1600);
+   116:  L P[68] 14mm/sec CNT100;
+   117:  CALL LASER_ON(1600);
+   118:  A P[69] 14mm/sec CNT100;
+   119:  CALL LASER_ON(1600);
+   120:  A P[70] 14mm/sec CNT100;
+   121:  CALL LASER_ON(1600);
+   122:  A P[71] 14mm/sec CNT100;
+   123:  CALL LASER_ON(1600);
+   124:  A P[72] 14mm/sec CNT100;
+   125:  CALL LASER_ON(1600);
+   126:  A P[73] 14mm/sec CNT100;
+   127:  CALL LASER_ON(1600);
+   128:  L P[74] 14mm/sec CNT100;
+   129:  CALL LASER_ON(1600);
+   130:  A P[75] 14mm/sec CNT100;
+   131:  CALL LASER_ON(1600);
+   132:  A P[76] 14mm/sec CNT100;
+   133:  CALL LASER_ON(1600);
+   134:  A P[77] 14mm/sec CNT100;
+   135:  CALL LASER_ON(1600);
+   136:  A P[78] 14mm/sec CNT100;
+   137:  CALL LASER_ON(1600);
+   138:  A P[79] 14mm/sec CNT100;
+   139:  L P[55] 14mm/sec CNT100;
+   140:  CALL LASER_OFF;
+   141:  L P[104] 14mm/sec FINE;
+   142:  CALL LASER_ON(1600);
+   143:  L P[105] 14mm/sec CNT100;
+   144:  A P[81] 14mm/sec CNT100;
+   145:  A P[82] 14mm/sec CNT100;
+   146:  A P[83] 14mm/sec CNT100;
+   147:  A P[84] 14mm/sec CNT100;
+   148:  A P[85] 14mm/sec CNT100;
+   149:  L P[86] 14mm/sec CNT100;
+   150:  A P[87] 14mm/sec CNT100;
+   151:  A P[88] 14mm/sec CNT100;
+   152:  A P[89] 14mm/sec CNT100;
+   153:  A P[90] 14mm/sec CNT100;
+   154:  A P[91] 14mm/sec CNT100;
+   155:  L P[92] 14mm/sec CNT100;
+   156:  A P[93] 14mm/sec CNT100;
+   157:  A P[94] 14mm/sec CNT100;
+   158:  A P[95] 14mm/sec CNT100;
+   159:  A P[96] 14mm/sec CNT100;
+   160:  A P[97] 14mm/sec CNT100;
+   161:  L P[98] 14mm/sec CNT100;
+   162:  A P[99] 14mm/sec CNT100;
+   163:  A P[100] 14mm/sec CNT100;
+   164:  A P[101] 14mm/sec CNT100;
+   165:  A P[102] 14mm/sec CNT100;
+   166:  A P[103] 14mm/sec CNT100;
+   167:  L P[104] 14mm/sec CNT100;
+   168:  CALL LASER_OFF;
+   169:  L P[107] 14mm/sec FINE;
+   170:  CALL LASER_ON(1600);
+   171:  L P[108] 14mm/sec CNT100;
+   172:  CALL LASER_ON(1600);
+   173:  A P[109] 14mm/sec CNT100;
+   174:  CALL LASER_ON(1600);
+   175:  A P[110] 14mm/sec CNT100;
+   176:  CALL LASER_ON(1600);
+   177:  A P[111] 14mm/sec CNT100;
+   178:  CALL LASER_ON(1600);
+   179:  A P[112] 14mm/sec CNT100;
+   180:  CALL LASER_ON(1600);
+   181:  A P[113] 14mm/sec CNT100;
+   182:  CALL LASER_ON(1600);
+   183:  L P[114] 14mm/sec CNT100;
+   184:  CALL LASER_ON(1600);
+   185:  A P[115] 14mm/sec CNT100;
+   186:  CALL LASER_ON(1600);
+   187:  A P[116] 14mm/sec CNT100;
+   188:  CALL LASER_ON(1600);
+   189:  A P[117] 14mm/sec CNT100;
+   190:  CALL LASER_ON(1600);
+   191:  A P[118] 14mm/sec CNT100;
+   192:  CALL LASER_ON(1600);
+   193:  A P[119] 14mm/sec CNT100;
+   194:  CALL LASER_ON(1600);
+   195:  L P[120] 14mm/sec CNT100;
+   196:  CALL LASER_ON(1600);
+   197:  A P[121] 14mm/sec CNT100;
+   198:  CALL LASER_ON(1600);
+   199:  A P[122] 14mm/sec CNT100;
+   200:  CALL LASER_ON(1600);
+   201:  A P[123] 14mm/sec CNT100;
+   202:  CALL LASER_ON(1600);
+   203:  A P[124] 14mm/sec CNT100;
+   204:  CALL LASER_ON(1600);
+   205:  A P[125] 14mm/sec CNT100;
+   206:  CALL LASER_ON(1600);
+   207:  L P[126] 14mm/sec CNT100;
+   208:  CALL LASER_ON(1600);
+   209:  A P[127] 14mm/sec CNT100;
+   210:  CALL LASER_ON(1600);
+   211:  A P[128] 14mm/sec CNT100;
+   212:  CALL LASER_ON(1600);
+   213:  A P[129] 14mm/sec CNT100;
+   214:  CALL LASER_ON(1600);
+   215:  A P[130] 14mm/sec CNT100;
+   216:  CALL LASER_ON(1600);
+   217:  A P[131] 14mm/sec CNT100;
+   218:  L P[107] 14mm/sec CNT100;
+   219:  CALL LASER_OFF;
+   220:  L P[156] 14mm/sec FINE;
+   221:  CALL LASER_ON(1600);
+   222:  L P[157] 14mm/sec CNT100;
+   223:  A P[133] 14mm/sec CNT100;
+   224:  A P[134] 14mm/sec CNT100;
+   225:  A P[135] 14mm/sec CNT100;
+   226:  A P[136] 14mm/sec CNT100;
+   227:  A P[137] 14mm/sec CNT100;
+   228:  L P[138] 14mm/sec CNT100;
+   229:  A P[139] 14mm/sec CNT100;
+   230:  A P[140] 14mm/sec CNT100;
+   231:  A P[141] 14mm/sec CNT100;
+   232:  A P[142] 14mm/sec CNT100;
+   233:  A P[143] 14mm/sec CNT100;
+   234:  L P[144] 14mm/sec CNT100;
+   235:  A P[145] 14mm/sec CNT100;
+   236:  A P[146] 14mm/sec CNT100;
+   237:  A P[147] 14mm/sec CNT100;
+   238:  A P[148] 14mm/sec CNT100;
+   239:  A P[149] 14mm/sec CNT100;
+   240:  L P[150] 14mm/sec CNT100;
+   241:  A P[151] 14mm/sec CNT100;
+   242:  A P[152] 14mm/sec CNT100;
+   243:  A P[153] 14mm/sec CNT100;
+   244:  A P[154] 14mm/sec CNT100;
+   245:  A P[155] 14mm/sec CNT100;
+   246:  L P[156] 14mm/sec CNT100;
+   247:  CALL LASER_OFF;
+   248:  L P[159] 14mm/sec FINE;
+   249:  CALL LASER_ON(1600);
+   250:  L P[160] 14mm/sec CNT100;
+   251:  CALL LASER_ON(1600);
+   252:  A P[161] 14mm/sec CNT100;
+   253:  CALL LASER_ON(1600);
+   254:  A P[162] 14mm/sec CNT100;
+   255:  CALL LASER_ON(1600);
+   256:  A P[163] 14mm/sec CNT100;
+   257:  CALL LASER_ON(1600);
+   258:  A P[164] 14mm/sec CNT100;
+   259:  CALL LASER_ON(1600);
+   260:  A P[165] 14mm/sec CNT100;
+   261:  CALL LASER_ON(1600);
+   262:  L P[166] 14mm/sec CNT100;
+   263:  CALL LASER_ON(1600);
+   264:  A P[167] 14mm/sec CNT100;
+   265:  CALL LASER_ON(1600);
+   266:  A P[168] 14mm/sec CNT100;
+   267:  CALL LASER_ON(1600);
+   268:  A P[169] 14mm/sec CNT100;
+   269:  CALL LASER_ON(1600);
+   270:  A P[170] 14mm/sec CNT100;
+   271:  CALL LASER_ON(1600);
+   272:  A P[171] 14mm/sec CNT100;
+   273:  CALL LASER_ON(1600);
+   274:  L P[172] 14mm/sec CNT100;
+   275:  CALL LASER_ON(1600);
+   276:  A P[173] 14mm/sec CNT100;
+   277:  CALL LASER_ON(1600);
+   278:  A P[174] 14mm/sec CNT100;
+   279:  CALL LASER_ON(1600);
+   280:  A P[175] 14mm/sec CNT100;
+   281:  CALL LASER_ON(1600);
+   282:  A P[176] 14mm/sec CNT100;
+   283:  CALL LASER_ON(1600);
+   284:  A P[177] 14mm/sec CNT100;
+   285:  CALL LASER_ON(1600);
+   286:  L P[178] 14mm/sec CNT100;
+   287:  CALL LASER_ON(1600);
+   288:  A P[179] 14mm/sec CNT100;
+   289:  CALL LASER_ON(1600);
+   290:  A P[180] 14mm/sec CNT100;
+   291:  CALL LASER_ON(1600);
+   292:  A P[181] 14mm/sec CNT100;
+   293:  CALL LASER_ON(1600);
+   294:  A P[182] 14mm/sec CNT100;
+   295:  CALL LASER_ON(1600);
+   296:  A P[183] 14mm/sec CNT100;
+   297:  L P[159] 14mm/sec CNT100;
+   298:  CALL LASER_OFF;
+   299:  L P[208] 14mm/sec FINE;
+   300:  CALL LASER_ON(1600);
+   301:  L P[209] 14mm/sec CNT100;
+   302:  A P[185] 14mm/sec CNT100;
+   303:  A P[186] 14mm/sec CNT100;
+   304:  A P[187] 14mm/sec CNT100;
+   305:  A P[188] 14mm/sec CNT100;
+   306:  A P[189] 14mm/sec CNT100;
+   307:  L P[190] 14mm/sec CNT100;
+   308:  A P[191] 14mm/sec CNT100;
+   309:  A P[192] 14mm/sec CNT100;
+   310:  A P[193] 14mm/sec CNT100;
+   311:  A P[194] 14mm/sec CNT100;
+   312:  A P[195] 14mm/sec CNT100;
+   313:  L P[196] 14mm/sec CNT100;
+   314:  A P[197] 14mm/sec CNT100;
+   315:  A P[198] 14mm/sec CNT100;
+   316:  A P[199] 14mm/sec CNT100;
+   317:  A P[200] 14mm/sec CNT100;
+   318:  A P[201] 14mm/sec CNT100;
+   319:  L P[202] 14mm/sec CNT100;
+   320:  A P[203] 14mm/sec CNT100;
+   321:  A P[204] 14mm/sec CNT100;
+   322:  A P[205] 14mm/sec CNT100;
+   323:  A P[206] 14mm/sec CNT100;
+   324:  A P[207] 14mm/sec CNT100;
+   325:  L P[208] 14mm/sec CNT100;
+   326:  CALL LASER_OFF;
+   327:  L P[211] 14mm/sec FINE;
+   328:  CALL LASER_ON(1600);
+   329:  L P[212] 14mm/sec CNT100;
+   330:  CALL LASER_ON(1600);
+   331:  A P[213] 14mm/sec CNT100;
+   332:  CALL LASER_ON(1600);
+   333:  A P[214] 14mm/sec CNT100;
+   334:  CALL LASER_ON(1600);
+   335:  A P[215] 14mm/sec CNT100;
+   336:  CALL LASER_ON(1600);
+   337:  A P[216] 14mm/sec CNT100;
+   338:  CALL LASER_ON(1600);
+   339:  A P[217] 14mm/sec CNT100;
+   340:  CALL LASER_ON(1600);
+   341:  L P[218] 14mm/sec CNT100;
+   342:  CALL LASER_ON(1600);
+   343:  A P[219] 14mm/sec CNT100;
+   344:  CALL LASER_ON(1600);
+   345:  A P[220] 14mm/sec CNT100;
+   346:  CALL LASER_ON(1600);
+   347:  A P[221] 14mm/sec CNT100;
+   348:  CALL LASER_ON(1600);
+   349:  A P[222] 14mm/sec CNT100;
+   350:  CALL LASER_ON(1600);
+   351:  A P[223] 14mm/sec CNT100;
+   352:  CALL LASER_ON(1600);
+   353:  L P[224] 14mm/sec CNT100;
+   354:  CALL LASER_ON(1600);
+   355:  A P[225] 14mm/sec CNT100;
+   356:  CALL LASER_ON(1600);
+   357:  A P[226] 14mm/sec CNT100;
+   358:  CALL LASER_ON(1600);
+   359:  A P[227] 14mm/sec CNT100;
+   360:  CALL LASER_ON(1600);
+   361:  A P[228] 14mm/sec CNT100;
+   362:  CALL LASER_ON(1600);
+   363:  A P[229] 14mm/sec CNT100;
+   364:  CALL LASER_ON(1600);
+   365:  L P[230] 14mm/sec CNT100;
+   366:  CALL LASER_ON(1600);
+   367:  A P[231] 14mm/sec CNT100;
+   368:  CALL LASER_ON(1600);
+   369:  A P[232] 14mm/sec CNT100;
+   370:  CALL LASER_ON(1600);
+   371:  A P[233] 14mm/sec CNT100;
+   372:  CALL LASER_ON(1600);
+   373:  A P[234] 14mm/sec CNT100;
+   374:  CALL LASER_ON(1600);
+   375:  A P[235] 14mm/sec CNT100;
+   376:  L P[211] 14mm/sec CNT100;
+   377:  CALL LASER_OFF;
+   378:  L P[260] 14mm/sec FINE;
+   379:  CALL LASER_ON(1600);
+   380:  L P[261] 14mm/sec CNT100;
+   381:  A P[237] 14mm/sec CNT100;
+   382:  A P[238] 14mm/sec CNT100;
+   383:  A P[239] 14mm/sec CNT100;
+   384:  A P[240] 14mm/sec CNT100;
+   385:  A P[241] 14mm/sec CNT100;
+   386:  L P[242] 14mm/sec CNT100;
+   387:  A P[243] 14mm/sec CNT100;
+   388:  A P[244] 14mm/sec CNT100;
+   389:  A P[245] 14mm/sec CNT100;
+   390:  A P[246] 14mm/sec CNT100;
+   391:  A P[247] 14mm/sec CNT100;
+   392:  L P[248] 14mm/sec CNT100;
+   393:  A P[249] 14mm/sec CNT100;
+   394:  A P[250] 14mm/sec CNT100;
+   395:  A P[251] 14mm/sec CNT100;
+   396:  A P[252] 14mm/sec CNT100;
+   397:  A P[253] 14mm/sec CNT100;
+   398:  L P[254] 14mm/sec CNT100;
+   399:  A P[255] 14mm/sec CNT100;
+   400:  A P[256] 14mm/sec CNT100;
+   401:  A P[257] 14mm/sec CNT100;
+   402:  A P[258] 14mm/sec CNT100;
+   403:  A P[259] 14mm/sec CNT100;
+   404:  L P[260] 14mm/sec CNT100;
+   405:  CALL LASER_OFF;
+   406:  L P[263] 14mm/sec FINE;
+   407:  CALL LASER_ON(1600);
+   408:  L P[264] 14mm/sec CNT100;
+   409:  CALL LASER_ON(1600);
+   410:  A P[265] 14mm/sec CNT100;
+   411:  CALL LASER_ON(1600);
+   412:  A P[266] 14mm/sec CNT100;
+   413:  CALL LASER_ON(1600);
+   414:  A P[267] 14mm/sec CNT100;
+   415:  CALL LASER_ON(1600);
+   416:  A P[268] 14mm/sec CNT100;
+   417:  CALL LASER_ON(1600);
+   418:  A P[269] 14mm/sec CNT100;
+   419:  CALL LASER_ON(1600);
+   420:  L P[270] 14mm/sec CNT100;
+   421:  CALL LASER_ON(1600);
+   422:  A P[271] 14mm/sec CNT100;
+   423:  CALL LASER_ON(1600);
+   424:  A P[272] 14mm/sec CNT100;
+   425:  CALL LASER_ON(1600);
+   426:  A P[273] 14mm/sec CNT100;
+   427:  CALL LASER_ON(1600);
+   428:  A P[274] 14mm/sec CNT100;
+   429:  CALL LASER_ON(1600);
+   430:  A P[275] 14mm/sec CNT100;
+   431:  CALL LASER_ON(1600);
+   432:  L P[276] 14mm/sec CNT100;
+   433:  CALL LASER_ON(1600);
+   434:  A P[277] 14mm/sec CNT100;
+   435:  CALL LASER_ON(1600);
+   436:  A P[278] 14mm/sec CNT100;
+   437:  CALL LASER_ON(1600);
+   438:  A P[279] 14mm/sec CNT100;
+   439:  CALL LASER_ON(1600);
+   440:  A P[280] 14mm/sec CNT100;
+   441:  CALL LASER_ON(1600);
+   442:  A P[281] 14mm/sec CNT100;
+   443:  CALL LASER_ON(1600);
+   444:  L P[282] 14mm/sec CNT100;
+   445:  CALL LASER_ON(1600);
+   446:  A P[283] 14mm/sec CNT100;
+   447:  CALL LASER_ON(1600);
+   448:  A P[284] 14mm/sec CNT100;
+   449:  CALL LASER_ON(1600);
+   450:  A P[285] 14mm/sec CNT100;
+   451:  CALL LASER_ON(1600);
+   452:  A P[286] 14mm/sec CNT100;
+   453:  CALL LASER_ON(1600);
+   454:  A P[287] 14mm/sec CNT100;
+   455:  L P[263] 14mm/sec CNT100;
+   456:  CALL LASER_OFF;
+   457:  L P[312] 14mm/sec FINE;
+   458:  CALL LASER_ON(1600);
+   459:  L P[313] 14mm/sec CNT100;
+   460:  A P[289] 14mm/sec CNT100;
+   461:  A P[290] 14mm/sec CNT100;
+   462:  A P[291] 14mm/sec CNT100;
+   463:  A P[292] 14mm/sec CNT100;
+   464:  A P[293] 14mm/sec CNT100;
+   465:  L P[294] 14mm/sec CNT100;
+   466:  A P[295] 14mm/sec CNT100;
+   467:  A P[296] 14mm/sec CNT100;
+   468:  A P[297] 14mm/sec CNT100;
+   469:  A P[298] 14mm/sec CNT100;
+   470:  A P[299] 14mm/sec CNT100;
+   471:  L P[300] 14mm/sec CNT100;
+   472:  A P[301] 14mm/sec CNT100;
+   473:  A P[302] 14mm/sec CNT100;
+   474:  A P[303] 14mm/sec CNT100;
+   475:  A P[304] 14mm/sec CNT100;
+   476:  A P[305] 14mm/sec CNT100;
+   477:  L P[306] 14mm/sec CNT100;
+   478:  A P[307] 14mm/sec CNT100;
+   479:  A P[308] 14mm/sec CNT100;
+   480:  A P[309] 14mm/sec CNT100;
+   481:  A P[310] 14mm/sec CNT100;
+   482:  A P[311] 14mm/sec CNT100;
+   483:  L P[312] 14mm/sec CNT100;
+   484:  CALL LASER_OFF;
+   485:  L P[315] 14mm/sec FINE;
+   486:  CALL LASER_ON(1600);
+   487:  L P[316] 14mm/sec CNT100;
+   488:  CALL LASER_ON(1600);
+   489:  A P[317] 14mm/sec CNT100;
+   490:  CALL LASER_ON(1600);
+   491:  A P[318] 14mm/sec CNT100;
+   492:  CALL LASER_ON(1600);
+   493:  A P[319] 14mm/sec CNT100;
+   494:  CALL LASER_ON(1600);
+   495:  A P[320] 14mm/sec CNT100;
+   496:  CALL LASER_ON(1600);
+   497:  A P[321] 14mm/sec CNT100;
+   498:  CALL LASER_ON(1600);
+   499:  L P[322] 14mm/sec CNT100;
+   500:  CALL LASER_ON(1600);
+   501:  A P[323] 14mm/sec CNT100;
+   502:  CALL LASER_ON(1600);
+   503:  A P[324] 14mm/sec CNT100;
+   504:  CALL LASER_ON(1600);
+   505:  A P[325] 14mm/sec CNT100;
+   506:  CALL LASER_ON(1600);
+   507:  A P[326] 14mm/sec CNT100;
+   508:  CALL LASER_ON(1600);
+   509:  A P[327] 14mm/sec CNT100;
+   510:  CALL LASER_ON(1600);
+   511:  L P[328] 14mm/sec CNT100;
+   512:  CALL LASER_ON(1600);
+   513:  A P[329] 14mm/sec CNT100;
+   514:  CALL LASER_ON(1600);
+   515:  A P[330] 14mm/sec CNT100;
+   516:  CALL LASER_ON(1600);
+   517:  A P[331] 14mm/sec CNT100;
+   518:  CALL LASER_ON(1600);
+   519:  A P[332] 14mm/sec CNT100;
+   520:  CALL LASER_ON(1600);
+   521:  A P[333] 14mm/sec CNT100;
+   522:  CALL LASER_ON(1600);
+   523:  L P[334] 14mm/sec CNT100;
+   524:  CALL LASER_ON(1600);
+   525:  A P[335] 14mm/sec CNT100;
+   526:  CALL LASER_ON(1600);
+   527:  A P[336] 14mm/sec CNT100;
+   528:  CALL LASER_ON(1600);
+   529:  A P[337] 14mm/sec CNT100;
+   530:  CALL LASER_ON(1600);
+   531:  A P[338] 14mm/sec CNT100;
+   532:  CALL LASER_ON(1600);
+   533:  A P[339] 14mm/sec CNT100;
+   534:  L P[315] 14mm/sec CNT100;
+   535:  CALL LASER_OFF;
+   536:  L P[364] 14mm/sec FINE;
+   537:  CALL LASER_ON(1600);
+   538:  L P[365] 14mm/sec CNT100;
+   539:  A P[341] 14mm/sec CNT100;
+   540:  A P[342] 14mm/sec CNT100;
+   541:  A P[343] 14mm/sec CNT100;
+   542:  A P[344] 14mm/sec CNT100;
+   543:  A P[345] 14mm/sec CNT100;
+   544:  L P[346] 14mm/sec CNT100;
+   545:  A P[347] 14mm/sec CNT100;
+   546:  A P[348] 14mm/sec CNT100;
+   547:  A P[349] 14mm/sec CNT100;
+   548:  A P[350] 14mm/sec CNT100;
+   549:  A P[351] 14mm/sec CNT100;
+   550:  L P[352] 14mm/sec CNT100;
+   551:  A P[353] 14mm/sec CNT100;
+   552:  A P[354] 14mm/sec CNT100;
+   553:  A P[355] 14mm/sec CNT100;
+   554:  A P[356] 14mm/sec CNT100;
+   555:  A P[357] 14mm/sec CNT100;
+   556:  L P[358] 14mm/sec CNT100;
+   557:  A P[359] 14mm/sec CNT100;
+   558:  A P[360] 14mm/sec CNT100;
+   559:  A P[361] 14mm/sec CNT100;
+   560:  A P[362] 14mm/sec CNT100;
+   561:  A P[363] 14mm/sec CNT100;
+   562:  L P[364] 14mm/sec CNT100;
+   563:  CALL LASER_OFF;
+   564:  L P[367] 14mm/sec FINE;
+   565:  CALL LASER_ON(1600);
+   566:  L P[368] 14mm/sec CNT100;
+   567:  CALL LASER_ON(1600);
+   568:  A P[369] 14mm/sec CNT100;
+   569:  CALL LASER_ON(1600);
+   570:  A P[370] 14mm/sec CNT100;
+   571:  CALL LASER_ON(1600);
+   572:  A P[371] 14mm/sec CNT100;
+   573:  CALL LASER_ON(1600);
+   574:  A P[372] 14mm/sec CNT100;
+   575:  CALL LASER_ON(1600);
+   576:  A P[373] 14mm/sec CNT100;
+   577:  CALL LASER_ON(1600);
+   578:  L P[374] 14mm/sec CNT100;
+   579:  CALL LASER_ON(1600);
+   580:  A P[375] 14mm/sec CNT100;
+   581:  CALL LASER_ON(1600);
+   582:  A P[376] 14mm/sec CNT100;
+   583:  CALL LASER_ON(1600);
+   584:  A P[377] 14mm/sec CNT100;
+   585:  CALL LASER_ON(1600);
+   586:  A P[378] 14mm/sec CNT100;
+   587:  CALL LASER_ON(1600);
+   588:  A P[379] 14mm/sec CNT100;
+   589:  CALL LASER_ON(1600);
+   590:  L P[380] 14mm/sec CNT100;
+   591:  CALL LASER_ON(1600);
+   592:  A P[381] 14mm/sec CNT100;
+   593:  CALL LASER_ON(1600);
+   594:  A P[382] 14mm/sec CNT100;
+   595:  CALL LASER_ON(1600);
+   596:  A P[383] 14mm/sec CNT100;
+   597:  CALL LASER_ON(1600);
+   598:  A P[384] 14mm/sec CNT100;
+   599:  CALL LASER_ON(1600);
+   600:  A P[385] 14mm/sec CNT100;
+   601:  CALL LASER_ON(1600);
+   602:  L P[386] 14mm/sec CNT100;
+   603:  CALL LASER_ON(1600);
+   604:  A P[387] 14mm/sec CNT100;
+   605:  CALL LASER_ON(1600);
+   606:  A P[388] 14mm/sec CNT100;
+   607:  CALL LASER_ON(1600);
+   608:  A P[389] 14mm/sec CNT100;
+   609:  CALL LASER_ON(1600);
+   610:  A P[390] 14mm/sec CNT100;
+   611:  CALL LASER_ON(1600);
+   612:  A P[391] 14mm/sec CNT100;
+   613:  L P[367] 14mm/sec CNT100;
+   614:  CALL LASER_OFF;
+   615:  L P[416] 14mm/sec FINE;
+   616:  CALL LASER_ON(1600);
+   617:  L P[417] 14mm/sec CNT100;
+   618:  A P[393] 14mm/sec CNT100;
+   619:  A P[394] 14mm/sec CNT100;
+   620:  A P[395] 14mm/sec CNT100;
+   621:  A P[396] 14mm/sec CNT100;
+   622:  A P[397] 14mm/sec CNT100;
+   623:  L P[398] 14mm/sec CNT100;
+   624:  A P[399] 14mm/sec CNT100;
+   625:  A P[400] 14mm/sec CNT100;
+   626:  A P[401] 14mm/sec CNT100;
+   627:  A P[402] 14mm/sec CNT100;
+   628:  A P[403] 14mm/sec CNT100;
+   629:  L P[404] 14mm/sec CNT100;
+   630:  A P[405] 14mm/sec CNT100;
+   631:  A P[406] 14mm/sec CNT100;
+   632:  A P[407] 14mm/sec CNT100;
+   633:  A P[408] 14mm/sec CNT100;
+   634:  A P[409] 14mm/sec CNT100;
+   635:  L P[410] 14mm/sec CNT100;
+   636:  A P[411] 14mm/sec CNT100;
+   637:  A P[412] 14mm/sec CNT100;
+   638:  A P[413] 14mm/sec CNT100;
+   639:  A P[414] 14mm/sec CNT100;
+   640:  A P[415] 14mm/sec CNT100;
+   641:  L P[416] 14mm/sec CNT100;
+   642:  CALL LASER_OFF;
+   643:  L P[419] 14mm/sec FINE;
+   644:  CALL LASER_ON(1600);
+   645:  L P[420] 14mm/sec CNT100;
+   646:  CALL LASER_ON(1600);
+   647:  A P[421] 14mm/sec CNT100;
+   648:  CALL LASER_ON(1600);
+   649:  A P[422] 14mm/sec CNT100;
+   650:  CALL LASER_ON(1600);
+   651:  A P[423] 14mm/sec CNT100;
+   652:  CALL LASER_ON(1600);
+   653:  A P[424] 14mm/sec CNT100;
+   654:  CALL LASER_ON(1600);
+   655:  A P[425] 14mm/sec CNT100;
+   656:  CALL LASER_ON(1600);
+   657:  L P[426] 14mm/sec CNT100;
+   658:  CALL LASER_ON(1600);
+   659:  A P[427] 14mm/sec CNT100;
+   660:  CALL LASER_ON(1600);
+   661:  A P[428] 14mm/sec CNT100;
+   662:  CALL LASER_ON(1600);
+   663:  A P[429] 14mm/sec CNT100;
+   664:  CALL LASER_ON(1600);
+   665:  A P[430] 14mm/sec CNT100;
+   666:  CALL LASER_ON(1600);
+   667:  A P[431] 14mm/sec CNT100;
+   668:  CALL LASER_ON(1600);
+   669:  L P[432] 14mm/sec CNT100;
+   670:  CALL LASER_ON(1600);
+   671:  A P[433] 14mm/sec CNT100;
+   672:  CALL LASER_ON(1600);
+   673:  A P[434] 14mm/sec CNT100;
+   674:  CALL LASER_ON(1600);
+   675:  A P[435] 14mm/sec CNT100;
+   676:  CALL LASER_ON(1600);
+   677:  A P[436] 14mm/sec CNT100;
+   678:  CALL LASER_ON(1600);
+   679:  A P[437] 14mm/sec CNT100;
+   680:  CALL LASER_ON(1600);
+   681:  L P[438] 14mm/sec CNT100;
+   682:  CALL LASER_ON(1600);
+   683:  A P[439] 14mm/sec CNT100;
+   684:  CALL LASER_ON(1600);
+   685:  A P[440] 14mm/sec CNT100;
+   686:  CALL LASER_ON(1600);
+   687:  A P[441] 14mm/sec CNT100;
+   688:  CALL LASER_ON(1600);
+   689:  A P[442] 14mm/sec CNT100;
+   690:  CALL LASER_ON(1600);
+   691:  A P[443] 14mm/sec CNT100;
+   692:  L P[419] 14mm/sec CNT100;
+   693:  CALL LASER_OFF;
+   694:  L P[468] 14mm/sec FINE;
+   695:  CALL LASER_ON(1600);
+   696:  L P[469] 14mm/sec CNT100;
+   697:  A P[445] 14mm/sec CNT100;
+   698:  A P[446] 14mm/sec CNT100;
+   699:  A P[447] 14mm/sec CNT100;
+   700:  A P[448] 14mm/sec CNT100;
+   701:  A P[449] 14mm/sec CNT100;
+   702:  L P[450] 14mm/sec CNT100;
+   703:  A P[451] 14mm/sec CNT100;
+   704:  A P[452] 14mm/sec CNT100;
+   705:  A P[453] 14mm/sec CNT100;
+   706:  A P[454] 14mm/sec CNT100;
+   707:  A P[455] 14mm/sec CNT100;
+   708:  L P[456] 14mm/sec CNT100;
+   709:  A P[457] 14mm/sec CNT100;
+   710:  A P[458] 14mm/sec CNT100;
+   711:  A P[459] 14mm/sec CNT100;
+   712:  A P[460] 14mm/sec CNT100;
+   713:  A P[461] 14mm/sec CNT100;
+   714:  L P[462] 14mm/sec CNT100;
+   715:  A P[463] 14mm/sec CNT100;
+   716:  A P[464] 14mm/sec CNT100;
+   717:  A P[465] 14mm/sec CNT100;
+   718:  A P[466] 14mm/sec CNT100;
+   719:  A P[467] 14mm/sec CNT100;
+   720:  L P[468] 14mm/sec CNT100;
+   721:  CALL LASER_OFF;
+   722:  L P[471] 14mm/sec FINE;
+   723:  CALL LASER_ON(1600);
+   724:  L P[472] 14mm/sec CNT100;
+   725:  CALL LASER_ON(1600);
+   726:  A P[473] 14mm/sec CNT100;
+   727:  CALL LASER_ON(1600);
+   728:  A P[474] 14mm/sec CNT100;
+   729:  CALL LASER_ON(1600);
+   730:  A P[475] 14mm/sec CNT100;
+   731:  CALL LASER_ON(1600);
+   732:  A P[476] 14mm/sec CNT100;
+   733:  CALL LASER_ON(1600);
+   734:  A P[477] 14mm/sec CNT100;
+   735:  CALL LASER_ON(1600);
+   736:  L P[478] 14mm/sec CNT100;
+   737:  CALL LASER_ON(1600);
+   738:  A P[479] 14mm/sec CNT100;
+   739:  CALL LASER_ON(1600);
+   740:  A P[480] 14mm/sec CNT100;
+   741:  CALL LASER_ON(1600);
+   742:  A P[481] 14mm/sec CNT100;
+   743:  CALL LASER_ON(1600);
+   744:  A P[482] 14mm/sec CNT100;
+   745:  CALL LASER_ON(1600);
+   746:  A P[483] 14mm/sec CNT100;
+   747:  CALL LASER_ON(1600);
+   748:  L P[484] 14mm/sec CNT100;
+   749:  CALL LASER_ON(1600);
+   750:  A P[485] 14mm/sec CNT100;
+   751:  CALL LASER_ON(1600);
+   752:  A P[486] 14mm/sec CNT100;
+   753:  CALL LASER_ON(1600);
+   754:  A P[487] 14mm/sec CNT100;
+   755:  CALL LASER_ON(1600);
+   756:  A P[488] 14mm/sec CNT100;
+   757:  CALL LASER_ON(1600);
+   758:  A P[489] 14mm/sec CNT100;
+   759:  CALL LASER_ON(1600);
+   760:  L P[490] 14mm/sec CNT100;
+   761:  CALL LASER_ON(1600);
+   762:  A P[491] 14mm/sec CNT100;
+   763:  CALL LASER_ON(1600);
+   764:  A P[492] 14mm/sec CNT100;
+   765:  CALL LASER_ON(1600);
+   766:  A P[493] 14mm/sec CNT100;
+   767:  CALL LASER_ON(1600);
+   768:  A P[494] 14mm/sec CNT100;
+   769:  CALL LASER_ON(1600);
+   770:  A P[495] 14mm/sec CNT100;
+   771:  L P[471] 14mm/sec CNT100;
+   772:  CALL LASER_OFF;
+   773:  L P[520] 14mm/sec FINE;
+   774:  CALL LASER_ON(1600);
+   775:  L P[521] 14mm/sec CNT100;
+   776:  A P[497] 14mm/sec CNT100;
+   777:  A P[498] 14mm/sec CNT100;
+   778:  A P[499] 14mm/sec CNT100;
+   779:  A P[500] 14mm/sec CNT100;
+   780:  A P[501] 14mm/sec CNT100;
+   781:  L P[502] 14mm/sec CNT100;
+   782:  A P[503] 14mm/sec CNT100;
+   783:  A P[504] 14mm/sec CNT100;
+   784:  A P[505] 14mm/sec CNT100;
+   785:  A P[506] 14mm/sec CNT100;
+   786:  A P[507] 14mm/sec CNT100;
+   787:  L P[508] 14mm/sec CNT100;
+   788:  A P[509] 14mm/sec CNT100;
+   789:  A P[510] 14mm/sec CNT100;
+   790:  A P[511] 14mm/sec CNT100;
+   791:  A P[512] 14mm/sec CNT100;
+   792:  A P[513] 14mm/sec CNT100;
+   793:  L P[514] 14mm/sec CNT100;
+   794:  A P[515] 14mm/sec CNT100;
+   795:  A P[516] 14mm/sec CNT100;
+   796:  A P[517] 14mm/sec CNT100;
+   797:  A P[518] 14mm/sec CNT100;
+   798:  A P[519] 14mm/sec CNT100;
+   799:  L P[520] 14mm/sec CNT100;
+   800:  CALL LASER_OFF;
+   801:  L P[523] 14mm/sec FINE;
+   802:  CALL LASER_ON(1600);
+   803:  L P[524] 14mm/sec CNT100;
+   804:  CALL LASER_ON(1600);
+   805:  A P[525] 14mm/sec CNT100;
+   806:  CALL LASER_ON(1600);
+   807:  A P[526] 14mm/sec CNT100;
+   808:  CALL LASER_ON(1600);
+   809:  A P[527] 14mm/sec CNT100;
+   810:  CALL LASER_ON(1600);
+   811:  A P[528] 14mm/sec CNT100;
+   812:  CALL LASER_ON(1600);
+   813:  A P[529] 14mm/sec CNT100;
+   814:  CALL LASER_ON(1600);
+   815:  L P[530] 14mm/sec CNT100;
+   816:  CALL LASER_ON(1600);
+   817:  A P[531] 14mm/sec CNT100;
+   818:  CALL LASER_ON(1600);
+   819:  A P[532] 14mm/sec CNT100;
+   820:  CALL LASER_ON(1600);
+   821:  A P[533] 14mm/sec CNT100;
+   822:  CALL LASER_ON(1600);
+   823:  A P[534] 14mm/sec CNT100;
+   824:  CALL LASER_ON(1600);
+   825:  A P[535] 14mm/sec CNT100;
+   826:  CALL LASER_ON(1600);
+   827:  L P[536] 14mm/sec CNT100;
+   828:  CALL LASER_ON(1600);
+   829:  A P[537] 14mm/sec CNT100;
+   830:  CALL LASER_ON(1600);
+   831:  A P[538] 14mm/sec CNT100;
+   832:  CALL LASER_ON(1600);
+   833:  A P[539] 14mm/sec CNT100;
+   834:  CALL LASER_ON(1600);
+   835:  A P[540] 14mm/sec CNT100;
+   836:  CALL LASER_ON(1600);
+   837:  A P[541] 14mm/sec CNT100;
+   838:  CALL LASER_ON(1600);
+   839:  L P[542] 14mm/sec CNT100;
+   840:  CALL LASER_ON(1600);
+   841:  A P[543] 14mm/sec CNT100;
+   842:  CALL LASER_ON(1600);
+   843:  A P[544] 14mm/sec CNT100;
+   844:  CALL LASER_ON(1600);
+   845:  A P[545] 14mm/sec CNT100;
+   846:  CALL LASER_ON(1600);
+   847:  A P[546] 14mm/sec CNT100;
+   848:  CALL LASER_ON(1600);
+   849:  A P[547] 14mm/sec CNT100;
+   850:  L P[523] 14mm/sec CNT100;
+   851:  CALL LASER_OFF;
+   852:  L P[572] 14mm/sec FINE;
+   853:  CALL LASER_ON(1600);
+   854:  L P[573] 14mm/sec CNT100;
+   855:  A P[549] 14mm/sec CNT100;
+   856:  A P[550] 14mm/sec CNT100;
+   857:  A P[551] 14mm/sec CNT100;
+   858:  A P[552] 14mm/sec CNT100;
+   859:  A P[553] 14mm/sec CNT100;
+   860:  L P[554] 14mm/sec CNT100;
+   861:  A P[555] 14mm/sec CNT100;
+   862:  A P[556] 14mm/sec CNT100;
+   863:  A P[557] 14mm/sec CNT100;
+   864:  A P[558] 14mm/sec CNT100;
+   865:  A P[559] 14mm/sec CNT100;
+   866:  L P[560] 14mm/sec CNT100;
+   867:  A P[561] 14mm/sec CNT100;
+   868:  A P[562] 14mm/sec CNT100;
+   869:  A P[563] 14mm/sec CNT100;
+   870:  A P[564] 14mm/sec CNT100;
+   871:  A P[565] 14mm/sec CNT100;
+   872:  L P[566] 14mm/sec CNT100;
+   873:  A P[567] 14mm/sec CNT100;
+   874:  A P[568] 14mm/sec CNT100;
+   875:  A P[569] 14mm/sec CNT100;
+   876:  A P[570] 14mm/sec CNT100;
+   877:  A P[571] 14mm/sec CNT100;
+   878:  L P[572] 14mm/sec CNT100;
+   879:  CALL LASER_OFF;
+   880:  L P[575] 14mm/sec FINE;
+   881:  CALL LASER_ON(1600);
+   882:  L P[576] 14mm/sec CNT100;
+   883:  CALL LASER_ON(1600);
+   884:  A P[577] 14mm/sec CNT100;
+   885:  CALL LASER_ON(1600);
+   886:  A P[578] 14mm/sec CNT100;
+   887:  CALL LASER_ON(1600);
+   888:  A P[579] 14mm/sec CNT100;
+   889:  CALL LASER_ON(1600);
+   890:  A P[580] 14mm/sec CNT100;
+   891:  CALL LASER_ON(1600);
+   892:  A P[581] 14mm/sec CNT100;
+   893:  CALL LASER_ON(1600);
+   894:  L P[582] 14mm/sec CNT100;
+   895:  CALL LASER_ON(1600);
+   896:  A P[583] 14mm/sec CNT100;
+   897:  CALL LASER_ON(1600);
+   898:  A P[584] 14mm/sec CNT100;
+   899:  CALL LASER_ON(1600);
+   900:  A P[585] 14mm/sec CNT100;
+   901:  CALL LASER_ON(1600);
+   902:  A P[586] 14mm/sec CNT100;
+   903:  CALL LASER_ON(1600);
+   904:  A P[587] 14mm/sec CNT100;
+   905:  CALL LASER_ON(1600);
+   906:  L P[588] 14mm/sec CNT100;
+   907:  CALL LASER_ON(1600);
+   908:  A P[589] 14mm/sec CNT100;
+   909:  CALL LASER_ON(1600);
+   910:  A P[590] 14mm/sec CNT100;
+   911:  CALL LASER_ON(1600);
+   912:  A P[591] 14mm/sec CNT100;
+   913:  CALL LASER_ON(1600);
+   914:  A P[592] 14mm/sec CNT100;
+   915:  CALL LASER_ON(1600);
+   916:  A P[593] 14mm/sec CNT100;
+   917:  CALL LASER_ON(1600);
+   918:  L P[594] 14mm/sec CNT100;
+   919:  CALL LASER_ON(1600);
+   920:  A P[595] 14mm/sec CNT100;
+   921:  CALL LASER_ON(1600);
+   922:  A P[596] 14mm/sec CNT100;
+   923:  CALL LASER_ON(1600);
+   924:  A P[597] 14mm/sec CNT100;
+   925:  CALL LASER_ON(1600);
+   926:  A P[598] 14mm/sec CNT100;
+   927:  CALL LASER_ON(1600);
+   928:  A P[599] 14mm/sec CNT100;
+   929:  L P[575] 14mm/sec CNT100;
+   930:  CALL LASER_OFF;
+   931:  L P[624] 14mm/sec FINE;
+   932:  CALL LASER_ON(1600);
+   933:  L P[625] 14mm/sec CNT100;
+   934:  A P[601] 14mm/sec CNT100;
+   935:  A P[602] 14mm/sec CNT100;
+   936:  A P[603] 14mm/sec CNT100;
+   937:  A P[604] 14mm/sec CNT100;
+   938:  A P[605] 14mm/sec CNT100;
+   939:  L P[606] 14mm/sec CNT100;
+   940:  A P[607] 14mm/sec CNT100;
+   941:  A P[608] 14mm/sec CNT100;
+   942:  A P[609] 14mm/sec CNT100;
+   943:  A P[610] 14mm/sec CNT100;
+   944:  A P[611] 14mm/sec CNT100;
+   945:  L P[612] 14mm/sec CNT100;
+   946:  A P[613] 14mm/sec CNT100;
+   947:  A P[614] 14mm/sec CNT100;
+   948:  A P[615] 14mm/sec CNT100;
+   949:  A P[616] 14mm/sec CNT100;
+   950:  A P[617] 14mm/sec CNT100;
+   951:  L P[618] 14mm/sec CNT100;
+   952:  A P[619] 14mm/sec CNT100;
+   953:  A P[620] 14mm/sec CNT100;
+   954:  A P[621] 14mm/sec CNT100;
+   955:  A P[622] 14mm/sec CNT100;
+   956:  A P[623] 14mm/sec CNT100;
+   957:  L P[624] 14mm/sec CNT100;
+   958:  CALL LASER_OFF;
+   959:  L P[627] 14mm/sec FINE;
+   960:  CALL LASER_ON(1600);
+   961:  L P[628] 14mm/sec CNT100;
+   962:  CALL LASER_ON(1600);
+   963:  A P[629] 14mm/sec CNT100;
+   964:  CALL LASER_ON(1600);
+   965:  A P[630] 14mm/sec CNT100;
+   966:  CALL LASER_ON(1600);
+   967:  A P[631] 14mm/sec CNT100;
+   968:  CALL LASER_ON(1600);
+   969:  A P[632] 14mm/sec CNT100;
+   970:  CALL LASER_ON(1600);
+   971:  A P[633] 14mm/sec CNT100;
+   972:  CALL LASER_ON(1600);
+   973:  L P[634] 14mm/sec CNT100;
+   974:  CALL LASER_ON(1600);
+   975:  A P[635] 14mm/sec CNT100;
+   976:  CALL LASER_ON(1600);
+   977:  A P[636] 14mm/sec CNT100;
+   978:  CALL LASER_ON(1600);
+   979:  A P[637] 14mm/sec CNT100;
+   980:  CALL LASER_ON(1600);
+   981:  A P[638] 14mm/sec CNT100;
+   982:  CALL LASER_ON(1600);
+   983:  A P[639] 14mm/sec CNT100;
+   984:  CALL LASER_ON(1600);
+   985:  L P[640] 14mm/sec CNT100;
+   986:  CALL LASER_ON(1600);
+   987:  A P[641] 14mm/sec CNT100;
+   988:  CALL LASER_ON(1600);
+   989:  A P[642] 14mm/sec CNT100;
+   990:  CALL LASER_ON(1600);
+   991:  A P[643] 14mm/sec CNT100;
+   992:  CALL LASER_ON(1600);
+   993:  A P[644] 14mm/sec CNT100;
+   994:  CALL LASER_ON(1600);
+   995:  A P[645] 14mm/sec CNT100;
+   996:  CALL LASER_ON(1600);
+   997:  L P[646] 14mm/sec CNT100;
+   998:  CALL LASER_ON(1600);
+   999:  A P[647] 14mm/sec CNT100;
+   1000:  CALL LASER_ON(1600);
+   1001:  A P[648] 14mm/sec CNT100;
+   1002:  CALL LASER_ON(1600);
+   1003:  A P[649] 14mm/sec CNT100;
+   1004:  CALL LASER_ON(1600);
+   1005:  A P[650] 14mm/sec CNT100;
+   1006:  CALL LASER_ON(1600);
+   1007:  A P[651] 14mm/sec CNT100;
+   1008:  L P[627] 14mm/sec CNT100;
+   1009:  CALL LASER_OFF;
+   1010:  L P[676] 14mm/sec FINE;
+   1011:  CALL LASER_ON(1600);
+   1012:  L P[677] 14mm/sec CNT100;
+   1013:  A P[653] 14mm/sec CNT100;
+   1014:  A P[654] 14mm/sec CNT100;
+   1015:  A P[655] 14mm/sec CNT100;
+   1016:  A P[656] 14mm/sec CNT100;
+   1017:  A P[657] 14mm/sec CNT100;
+   1018:  L P[658] 14mm/sec CNT100;
+   1019:  A P[659] 14mm/sec CNT100;
+   1020:  A P[660] 14mm/sec CNT100;
+   1021:  A P[661] 14mm/sec CNT100;
+   1022:  A P[662] 14mm/sec CNT100;
+   1023:  A P[663] 14mm/sec CNT100;
+   1024:  L P[664] 14mm/sec CNT100;
+   1025:  A P[665] 14mm/sec CNT100;
+   1026:  A P[666] 14mm/sec CNT100;
+   1027:  A P[667] 14mm/sec CNT100;
+   1028:  A P[668] 14mm/sec CNT100;
+   1029:  A P[669] 14mm/sec CNT100;
+   1030:  L P[670] 14mm/sec CNT100;
+   1031:  A P[671] 14mm/sec CNT100;
+   1032:  A P[672] 14mm/sec CNT100;
+   1033:  A P[673] 14mm/sec CNT100;
+   1034:  A P[674] 14mm/sec CNT100;
+   1035:  A P[675] 14mm/sec CNT100;
+   1036:  L P[676] 14mm/sec CNT100;
+   1037:  CALL LASER_OFF;
+   1038:  L P[679] 14mm/sec FINE;
+   1039:  CALL LASER_ON(1600);
+   1040:  L P[680] 14mm/sec CNT100;
+   1041:  CALL LASER_ON(1600);
+   1042:  A P[681] 14mm/sec CNT100;
+   1043:  CALL LASER_ON(1600);
+   1044:  A P[682] 14mm/sec CNT100;
+   1045:  CALL LASER_ON(1600);
+   1046:  A P[683] 14mm/sec CNT100;
+   1047:  CALL LASER_ON(1600);
+   1048:  A P[684] 14mm/sec CNT100;
+   1049:  CALL LASER_ON(1600);
+   1050:  A P[685] 14mm/sec CNT100;
+   1051:  CALL LASER_ON(1600);
+   1052:  L P[686] 14mm/sec CNT100;
+   1053:  CALL LASER_ON(1600);
+   1054:  A P[687] 14mm/sec CNT100;
+   1055:  CALL LASER_ON(1600);
+   1056:  A P[688] 14mm/sec CNT100;
+   1057:  CALL LASER_ON(1600);
+   1058:  A P[689] 14mm/sec CNT100;
+   1059:  CALL LASER_ON(1600);
+   1060:  A P[690] 14mm/sec CNT100;
+   1061:  CALL LASER_ON(1600);
+   1062:  A P[691] 14mm/sec CNT100;
+   1063:  CALL LASER_ON(1600);
+   1064:  L P[692] 14mm/sec CNT100;
+   1065:  CALL LASER_ON(1600);
+   1066:  A P[693] 14mm/sec CNT100;
+   1067:  CALL LASER_ON(1600);
+   1068:  A P[694] 14mm/sec CNT100;
+   1069:  CALL LASER_ON(1600);
+   1070:  A P[695] 14mm/sec CNT100;
+   1071:  CALL LASER_ON(1600);
+   1072:  A P[696] 14mm/sec CNT100;
+   1073:  CALL LASER_ON(1600);
+   1074:  A P[697] 14mm/sec CNT100;
+   1075:  CALL LASER_ON(1600);
+   1076:  L P[698] 14mm/sec CNT100;
+   1077:  CALL LASER_ON(1600);
+   1078:  A P[699] 14mm/sec CNT100;
+   1079:  CALL LASER_ON(1600);
+   1080:  A P[700] 14mm/sec CNT100;
+   1081:  CALL LASER_ON(1600);
+   1082:  A P[701] 14mm/sec CNT100;
+   1083:  CALL LASER_ON(1600);
+   1084:  A P[702] 14mm/sec CNT100;
+   1085:  CALL LASER_ON(1600);
+   1086:  A P[703] 14mm/sec CNT100;
+   1087:  L P[679] 14mm/sec CNT100;
+   1088:  CALL LASER_OFF;
+   1089:  L P[728] 14mm/sec FINE;
+   1090:  CALL LASER_ON(1600);
+   1091:  L P[729] 14mm/sec CNT100;
+   1092:  A P[705] 14mm/sec CNT100;
+   1093:  A P[706] 14mm/sec CNT100;
+   1094:  A P[707] 14mm/sec CNT100;
+   1095:  A P[708] 14mm/sec CNT100;
+   1096:  A P[709] 14mm/sec CNT100;
+   1097:  L P[710] 14mm/sec CNT100;
+   1098:  A P[711] 14mm/sec CNT100;
+   1099:  A P[712] 14mm/sec CNT100;
+   1100:  A P[713] 14mm/sec CNT100;
+   1101:  A P[714] 14mm/sec CNT100;
+   1102:  A P[715] 14mm/sec CNT100;
+   1103:  L P[716] 14mm/sec CNT100;
+   1104:  A P[717] 14mm/sec CNT100;
+   1105:  A P[718] 14mm/sec CNT100;
+   1106:  A P[719] 14mm/sec CNT100;
+   1107:  A P[720] 14mm/sec CNT100;
+   1108:  A P[721] 14mm/sec CNT100;
+   1109:  L P[722] 14mm/sec CNT100;
+   1110:  A P[723] 14mm/sec CNT100;
+   1111:  A P[724] 14mm/sec CNT100;
+   1112:  A P[725] 14mm/sec CNT100;
+   1113:  A P[726] 14mm/sec CNT100;
+   1114:  A P[727] 14mm/sec CNT100;
+   1115:  L P[728] 14mm/sec CNT100;
+   1116:  CALL LASER_OFF;
+   1117:  L P[731] 14mm/sec FINE;
+   1118:  CALL LASER_ON(1600);
+   1119:  L P[732] 14mm/sec CNT100;
+   1120:  CALL LASER_ON(1600);
+   1121:  A P[733] 14mm/sec CNT100;
+   1122:  CALL LASER_ON(1600);
+   1123:  A P[734] 14mm/sec CNT100;
+   1124:  CALL LASER_ON(1600);
+   1125:  A P[735] 14mm/sec CNT100;
+   1126:  CALL LASER_ON(1600);
+   1127:  A P[736] 14mm/sec CNT100;
+   1128:  CALL LASER_ON(1600);
+   1129:  A P[737] 14mm/sec CNT100;
+   1130:  CALL LASER_ON(1600);
+   1131:  L P[738] 14mm/sec CNT100;
+   1132:  CALL LASER_ON(1600);
+   1133:  A P[739] 14mm/sec CNT100;
+   1134:  CALL LASER_ON(1600);
+   1135:  A P[740] 14mm/sec CNT100;
+   1136:  CALL LASER_ON(1600);
+   1137:  A P[741] 14mm/sec CNT100;
+   1138:  CALL LASER_ON(1600);
+   1139:  A P[742] 14mm/sec CNT100;
+   1140:  CALL LASER_ON(1600);
+   1141:  A P[743] 14mm/sec CNT100;
+   1142:  CALL LASER_ON(1600);
+   1143:  L P[744] 14mm/sec CNT100;
+   1144:  CALL LASER_ON(1600);
+   1145:  A P[745] 14mm/sec CNT100;
+   1146:  CALL LASER_ON(1600);
+   1147:  A P[746] 14mm/sec CNT100;
+   1148:  CALL LASER_ON(1600);
+   1149:  A P[747] 14mm/sec CNT100;
+   1150:  CALL LASER_ON(1600);
+   1151:  A P[748] 14mm/sec CNT100;
+   1152:  CALL LASER_ON(1600);
+   1153:  A P[749] 14mm/sec CNT100;
+   1154:  CALL LASER_ON(1600);
+   1155:  L P[750] 14mm/sec CNT100;
+   1156:  CALL LASER_ON(1600);
+   1157:  A P[751] 14mm/sec CNT100;
+   1158:  CALL LASER_ON(1600);
+   1159:  A P[752] 14mm/sec CNT100;
+   1160:  CALL LASER_ON(1600);
+   1161:  A P[753] 14mm/sec CNT100;
+   1162:  CALL LASER_ON(1600);
+   1163:  A P[754] 14mm/sec CNT100;
+   1164:  CALL LASER_ON(1600);
+   1165:  A P[755] 14mm/sec CNT100;
+   1166:  L P[731] 14mm/sec CNT100;
+   1167:  CALL LASER_OFF;
+   1168:  L P[780] 14mm/sec FINE;
+   1169:  CALL LASER_ON(1600);
+   1170:  L P[781] 14mm/sec CNT100;
+   1171:  A P[757] 14mm/sec CNT100;
+   1172:  A P[758] 14mm/sec CNT100;
+   1173:  A P[759] 14mm/sec CNT100;
+   1174:  A P[760] 14mm/sec CNT100;
+   1175:  A P[761] 14mm/sec CNT100;
+   1176:  L P[762] 14mm/sec CNT100;
+   1177:  A P[763] 14mm/sec CNT100;
+   1178:  A P[764] 14mm/sec CNT100;
+   1179:  A P[765] 14mm/sec CNT100;
+   1180:  A P[766] 14mm/sec CNT100;
+   1181:  A P[767] 14mm/sec CNT100;
+   1182:  L P[768] 14mm/sec CNT100;
+   1183:  A P[769] 14mm/sec CNT100;
+   1184:  A P[770] 14mm/sec CNT100;
+   1185:  A P[771] 14mm/sec CNT100;
+   1186:  A P[772] 14mm/sec CNT100;
+   1187:  A P[773] 14mm/sec CNT100;
+   1188:  L P[774] 14mm/sec CNT100;
+   1189:  A P[775] 14mm/sec CNT100;
+   1190:  A P[776] 14mm/sec CNT100;
+   1191:  A P[777] 14mm/sec CNT100;
+   1192:  A P[778] 14mm/sec CNT100;
+   1193:  A P[779] 14mm/sec CNT100;
+   1194:  L P[780] 14mm/sec CNT100;
+   1195:  CALL LASER_OFF;
+   1196:  L P[783] 14mm/sec FINE;
+   1197:  CALL LASER_ON(1600);
+   1198:  L P[784] 14mm/sec CNT100;
+   1199:  CALL LASER_ON(1600);
+   1200:  A P[785] 14mm/sec CNT100;
+   1201:  CALL LASER_ON(1600);
+   1202:  A P[786] 14mm/sec CNT100;
+   1203:  CALL LASER_ON(1600);
+   1204:  A P[787] 14mm/sec CNT100;
+   1205:  CALL LASER_ON(1600);
+   1206:  A P[788] 14mm/sec CNT100;
+   1207:  CALL LASER_ON(1600);
+   1208:  A P[789] 14mm/sec CNT100;
+   1209:  CALL LASER_ON(1600);
+   1210:  L P[790] 14mm/sec CNT100;
+   1211:  CALL LASER_ON(1600);
+   1212:  A P[791] 14mm/sec CNT100;
+   1213:  CALL LASER_ON(1600);
+   1214:  A P[792] 14mm/sec CNT100;
+   1215:  CALL LASER_ON(1600);
+   1216:  A P[793] 14mm/sec CNT100;
+   1217:  CALL LASER_ON(1600);
+   1218:  A P[794] 14mm/sec CNT100;
+   1219:  CALL LASER_ON(1600);
+   1220:  A P[795] 14mm/sec CNT100;
+   1221:  CALL LASER_ON(1600);
+   1222:  L P[796] 14mm/sec CNT100;
+   1223:  CALL LASER_ON(1600);
+   1224:  A P[797] 14mm/sec CNT100;
+   1225:  CALL LASER_ON(1600);
+   1226:  A P[798] 14mm/sec CNT100;
+   1227:  CALL LASER_ON(1600);
+   1228:  A P[799] 14mm/sec CNT100;
+   1229:  CALL LASER_ON(1600);
+   1230:  A P[800] 14mm/sec CNT100;
+   1231:  CALL LASER_ON(1600);
+   1232:  A P[801] 14mm/sec CNT100;
+   1233:  CALL LASER_ON(1600);
+   1234:  L P[802] 14mm/sec CNT100;
+   1235:  CALL LASER_ON(1600);
+   1236:  A P[803] 14mm/sec CNT100;
+   1237:  CALL LASER_ON(1600);
+   1238:  A P[804] 14mm/sec CNT100;
+   1239:  CALL LASER_ON(1600);
+   1240:  A P[805] 14mm/sec CNT100;
+   1241:  CALL LASER_ON(1600);
+   1242:  A P[806] 14mm/sec CNT100;
+   1243:  CALL LASER_ON(1600);
+   1244:  A P[807] 14mm/sec CNT100;
+   1245:  L P[783] 14mm/sec CNT100;
+   1246:  CALL LASER_OFF;
+   1247:  L P[832] 14mm/sec FINE;
+   1248:  CALL LASER_ON(1600);
+   1249:  L P[833] 14mm/sec CNT100;
+   1250:  A P[809] 14mm/sec CNT100;
+   1251:  A P[810] 14mm/sec CNT100;
+   1252:  A P[811] 14mm/sec CNT100;
+   1253:  A P[812] 14mm/sec CNT100;
+   1254:  A P[813] 14mm/sec CNT100;
+   1255:  L P[814] 14mm/sec CNT100;
+   1256:  A P[815] 14mm/sec CNT100;
+   1257:  A P[816] 14mm/sec CNT100;
+   1258:  A P[817] 14mm/sec CNT100;
+   1259:  A P[818] 14mm/sec CNT100;
+   1260:  A P[819] 14mm/sec CNT100;
+   1261:  L P[820] 14mm/sec CNT100;
+   1262:  A P[821] 14mm/sec CNT100;
+   1263:  A P[822] 14mm/sec CNT100;
+   1264:  A P[823] 14mm/sec CNT100;
+   1265:  A P[824] 14mm/sec CNT100;
+   1266:  A P[825] 14mm/sec CNT100;
+   1267:  L P[826] 14mm/sec CNT100;
+   1268:  A P[827] 14mm/sec CNT100;
+   1269:  A P[828] 14mm/sec CNT100;
+   1270:  A P[829] 14mm/sec CNT100;
+   1271:  A P[830] 14mm/sec CNT100;
+   1272:  A P[831] 14mm/sec CNT100;
+   1273:  L P[832] 14mm/sec CNT100;
+   1274:  CALL LASER_OFF;
+   1275:  L P[835] 14mm/sec FINE;
+   1276:  CALL LASER_ON(1600);
+   1277:  L P[836] 14mm/sec CNT100;
+   1278:  CALL LASER_ON(1600);
+   1279:  A P[837] 14mm/sec CNT100;
+   1280:  CALL LASER_ON(1600);
+   1281:  A P[838] 14mm/sec CNT100;
+   1282:  CALL LASER_ON(1600);
+   1283:  A P[839] 14mm/sec CNT100;
+   1284:  CALL LASER_ON(1600);
+   1285:  A P[840] 14mm/sec CNT100;
+   1286:  CALL LASER_ON(1600);
+   1287:  A P[841] 14mm/sec CNT100;
+   1288:  CALL LASER_ON(1600);
+   1289:  L P[842] 14mm/sec CNT100;
+   1290:  CALL LASER_ON(1600);
+   1291:  A P[843] 14mm/sec CNT100;
+   1292:  CALL LASER_ON(1600);
+   1293:  A P[844] 14mm/sec CNT100;
+   1294:  CALL LASER_ON(1600);
+   1295:  A P[845] 14mm/sec CNT100;
+   1296:  CALL LASER_ON(1600);
+   1297:  A P[846] 14mm/sec CNT100;
+   1298:  CALL LASER_ON(1600);
+   1299:  A P[847] 14mm/sec CNT100;
+   1300:  CALL LASER_ON(1600);
+   1301:  L P[848] 14mm/sec CNT100;
+   1302:  CALL LASER_ON(1600);
+   1303:  A P[849] 14mm/sec CNT100;
+   1304:  CALL LASER_ON(1600);
+   1305:  A P[850] 14mm/sec CNT100;
+   1306:  CALL LASER_ON(1600);
+   1307:  A P[851] 14mm/sec CNT100;
+   1308:  CALL LASER_ON(1600);
+   1309:  A P[852] 14mm/sec CNT100;
+   1310:  CALL LASER_ON(1600);
+   1311:  A P[853] 14mm/sec CNT100;
+   1312:  CALL LASER_ON(1600);
+   1313:  L P[854] 14mm/sec CNT100;
+   1314:  CALL LASER_ON(1600);
+   1315:  A P[855] 14mm/sec CNT100;
+   1316:  CALL LASER_ON(1600);
+   1317:  A P[856] 14mm/sec CNT100;
+   1318:  CALL LASER_ON(1600);
+   1319:  A P[857] 14mm/sec CNT100;
+   1320:  CALL LASER_ON(1600);
+   1321:  A P[858] 14mm/sec CNT100;
+   1322:  CALL LASER_ON(1600);
+   1323:  A P[859] 14mm/sec CNT100;
+   1324:  L P[835] 14mm/sec CNT100;
+   1325:  CALL LASER_OFF;
+   1326:  L P[884] 14mm/sec FINE;
+   1327:  CALL LASER_ON(1600);
+   1328:  L P[885] 14mm/sec CNT100;
+   1329:  A P[861] 14mm/sec CNT100;
+   1330:  A P[862] 14mm/sec CNT100;
+   1331:  A P[863] 14mm/sec CNT100;
+   1332:  A P[864] 14mm/sec CNT100;
+   1333:  A P[865] 14mm/sec CNT100;
+   1334:  L P[866] 14mm/sec CNT100;
+   1335:  A P[867] 14mm/sec CNT100;
+   1336:  A P[868] 14mm/sec CNT100;
+   1337:  A P[869] 14mm/sec CNT100;
+   1338:  A P[870] 14mm/sec CNT100;
+   1339:  A P[871] 14mm/sec CNT100;
+   1340:  L P[872] 14mm/sec CNT100;
+   1341:  A P[873] 14mm/sec CNT100;
+   1342:  A P[874] 14mm/sec CNT100;
+   1343:  A P[875] 14mm/sec CNT100;
+   1344:  A P[876] 14mm/sec CNT100;
+   1345:  A P[877] 14mm/sec CNT100;
+   1346:  L P[878] 14mm/sec CNT100;
+   1347:  A P[879] 14mm/sec CNT100;
+   1348:  A P[880] 14mm/sec CNT100;
+   1349:  A P[881] 14mm/sec CNT100;
+   1350:  A P[882] 14mm/sec CNT100;
+   1351:  A P[883] 14mm/sec CNT100;
+   1352:  L P[884] 14mm/sec CNT100;
+   1353:  CALL LASER_OFF;
+   1354:  L P[887] 14mm/sec FINE;
+   1355:  CALL LASER_ON(1600);
+   1356:  L P[888] 14mm/sec CNT100;
+   1357:  CALL LASER_ON(1600);
+   1358:  A P[889] 14mm/sec CNT100;
+   1359:  CALL LASER_ON(1600);
+   1360:  A P[890] 14mm/sec CNT100;
+   1361:  CALL LASER_ON(1600);
+   1362:  A P[891] 14mm/sec CNT100;
+   1363:  CALL LASER_ON(1600);
+   1364:  A P[892] 14mm/sec CNT100;
+   1365:  CALL LASER_ON(1600);
+   1366:  A P[893] 14mm/sec CNT100;
+   1367:  CALL LASER_ON(1600);
+   1368:  L P[894] 14mm/sec CNT100;
+   1369:  CALL LASER_ON(1600);
+   1370:  A P[895] 14mm/sec CNT100;
+   1371:  CALL LASER_ON(1600);
+   1372:  A P[896] 14mm/sec CNT100;
+   1373:  CALL LASER_ON(1600);
+   1374:  A P[897] 14mm/sec CNT100;
+   1375:  CALL LASER_ON(1600);
+   1376:  A P[898] 14mm/sec CNT100;
+   1377:  CALL LASER_ON(1600);
+   1378:  A P[899] 14mm/sec CNT100;
+   1379:  CALL LASER_ON(1600);
+   1380:  L P[900] 14mm/sec CNT100;
+   1381:  CALL LASER_ON(1600);
+   1382:  A P[901] 14mm/sec CNT100;
+   1383:  CALL LASER_ON(1600);
+   1384:  A P[902] 14mm/sec CNT100;
+   1385:  CALL LASER_ON(1600);
+   1386:  A P[903] 14mm/sec CNT100;
+   1387:  CALL LASER_ON(1600);
+   1388:  A P[904] 14mm/sec CNT100;
+   1389:  CALL LASER_ON(1600);
+   1390:  A P[905] 14mm/sec CNT100;
+   1391:  CALL LASER_ON(1600);
+   1392:  L P[906] 14mm/sec CNT100;
+   1393:  CALL LASER_ON(1600);
+   1394:  A P[907] 14mm/sec CNT100;
+   1395:  CALL LASER_ON(1600);
+   1396:  A P[908] 14mm/sec CNT100;
+   1397:  CALL LASER_ON(1600);
+   1398:  A P[909] 14mm/sec CNT100;
+   1399:  CALL LASER_ON(1600);
+   1400:  A P[910] 14mm/sec CNT100;
+   1401:  CALL LASER_ON(1600);
+   1402:  A P[911] 14mm/sec CNT100;
+   1403:  L P[887] 14mm/sec CNT100;
+   1404:  CALL LASER_OFF;
+   1405:  L P[936] 14mm/sec FINE;
+   1406:  CALL LASER_ON(1600);
+   1407:  L P[937] 14mm/sec CNT100;
+   1408:  A P[913] 14mm/sec CNT100;
+   1409:  A P[914] 14mm/sec CNT100;
+   1410:  A P[915] 14mm/sec CNT100;
+   1411:  A P[916] 14mm/sec CNT100;
+   1412:  A P[917] 14mm/sec CNT100;
+   1413:  L P[918] 14mm/sec CNT100;
+   1414:  A P[919] 14mm/sec CNT100;
+   1415:  A P[920] 14mm/sec CNT100;
+   1416:  A P[921] 14mm/sec CNT100;
+   1417:  A P[922] 14mm/sec CNT100;
+   1418:  A P[923] 14mm/sec CNT100;
+   1419:  L P[924] 14mm/sec CNT100;
+   1420:  A P[925] 14mm/sec CNT100;
+   1421:  A P[926] 14mm/sec CNT100;
+   1422:  A P[927] 14mm/sec CNT100;
+   1423:  A P[928] 14mm/sec CNT100;
+   1424:  A P[929] 14mm/sec CNT100;
+   1425:  L P[930] 14mm/sec CNT100;
+   1426:  A P[931] 14mm/sec CNT100;
+   1427:  A P[932] 14mm/sec CNT100;
+   1428:  A P[933] 14mm/sec CNT100;
+   1429:  A P[934] 14mm/sec CNT100;
+   1430:  A P[935] 14mm/sec CNT100;
+   1431:  L P[936] 14mm/sec CNT100;
+   1432:  CALL LASER_OFF;
+   1433:  L P[939] 14mm/sec FINE;
+   1434:  CALL LASER_ON(1600);
+   1435:  L P[940] 14mm/sec CNT100;
+   1436:  CALL LASER_ON(1600);
+   1437:  A P[941] 14mm/sec CNT100;
+   1438:  CALL LASER_ON(1600);
+   1439:  A P[942] 14mm/sec CNT100;
+   1440:  CALL LASER_ON(1600);
+   1441:  A P[943] 14mm/sec CNT100;
+   1442:  CALL LASER_ON(1600);
+   1443:  A P[944] 14mm/sec CNT100;
+   1444:  CALL LASER_ON(1600);
+   1445:  A P[945] 14mm/sec CNT100;
+   1446:  CALL LASER_ON(1600);
+   1447:  L P[946] 14mm/sec CNT100;
+   1448:  CALL LASER_ON(1600);
+   1449:  A P[947] 14mm/sec CNT100;
+   1450:  CALL LASER_ON(1600);
+   1451:  A P[948] 14mm/sec CNT100;
+   1452:  CALL LASER_ON(1600);
+   1453:  A P[949] 14mm/sec CNT100;
+   1454:  CALL LASER_ON(1600);
+   1455:  A P[950] 14mm/sec CNT100;
+   1456:  CALL LASER_ON(1600);
+   1457:  A P[951] 14mm/sec CNT100;
+   1458:  CALL LASER_ON(1600);
+   1459:  L P[952] 14mm/sec CNT100;
+   1460:  CALL LASER_ON(1600);
+   1461:  A P[953] 14mm/sec CNT100;
+   1462:  CALL LASER_ON(1600);
+   1463:  A P[954] 14mm/sec CNT100;
+   1464:  CALL LASER_ON(1600);
+   1465:  A P[955] 14mm/sec CNT100;
+   1466:  CALL LASER_ON(1600);
+   1467:  A P[956] 14mm/sec CNT100;
+   1468:  CALL LASER_ON(1600);
+   1469:  A P[957] 14mm/sec CNT100;
+   1470:  CALL LASER_ON(1600);
+   1471:  L P[958] 14mm/sec CNT100;
+   1472:  CALL LASER_ON(1600);
+   1473:  A P[959] 14mm/sec CNT100;
+   1474:  CALL LASER_ON(1600);
+   1475:  A P[960] 14mm/sec CNT100;
+   1476:  CALL LASER_ON(1600);
+   1477:  A P[961] 14mm/sec CNT100;
+   1478:  CALL LASER_ON(1600);
+   1479:  A P[962] 14mm/sec CNT100;
+   1480:  CALL LASER_ON(1600);
+   1481:  A P[963] 14mm/sec CNT100;
+   1482:  L P[939] 14mm/sec CNT100;
+   1483:  CALL LASER_OFF;
+   1484:  L P[988] 14mm/sec FINE;
+   1485:  CALL LASER_ON(1600);
+   1486:  L P[989] 14mm/sec CNT100;
+   1487:  A P[965] 14mm/sec CNT100;
+   1488:  A P[966] 14mm/sec CNT100;
+   1489:  A P[967] 14mm/sec CNT100;
+   1490:  A P[968] 14mm/sec CNT100;
+   1491:  A P[969] 14mm/sec CNT100;
+   1492:  L P[970] 14mm/sec CNT100;
+   1493:  A P[971] 14mm/sec CNT100;
+   1494:  A P[972] 14mm/sec CNT100;
+   1495:  A P[973] 14mm/sec CNT100;
+   1496:  A P[974] 14mm/sec CNT100;
+   1497:  A P[975] 14mm/sec CNT100;
+   1498:  L P[976] 14mm/sec CNT100;
+   1499:  A P[977] 14mm/sec CNT100;
+   1500:  A P[978] 14mm/sec CNT100;
+   1501:  A P[979] 14mm/sec CNT100;
+   1502:  A P[980] 14mm/sec CNT100;
+   1503:  A P[981] 14mm/sec CNT100;
+   1504:  L P[982] 14mm/sec CNT100;
+   1505:  A P[983] 14mm/sec CNT100;
+   1506:  A P[984] 14mm/sec CNT100;
+   1507:  A P[985] 14mm/sec CNT100;
+   1508:  A P[986] 14mm/sec CNT100;
+   1509:  A P[987] 14mm/sec CNT100;
+   1510:  L P[988] 14mm/sec CNT100;
+   1511:  CALL LASER_OFF;
+   1512:  L P[991] 14mm/sec FINE;
+   1513:  CALL LASER_ON(1600);
+   1514:  L P[992] 14mm/sec CNT100;
+   1515:  CALL LASER_ON(1600);
+   1516:  A P[993] 14mm/sec CNT100;
+   1517:  CALL LASER_ON(1600);
+   1518:  A P[994] 14mm/sec CNT100;
+   1519:  CALL LASER_ON(1600);
+   1520:  A P[995] 14mm/sec CNT100;
+   1521:  CALL LASER_ON(1600);
+   1522:  A P[996] 14mm/sec CNT100;
+   1523:  CALL LASER_ON(1600);
+   1524:  A P[997] 14mm/sec CNT100;
+   1525:  CALL LASER_ON(1600);
+   1526:  L P[998] 14mm/sec CNT100;
+   1527:  CALL LASER_ON(1600);
+   1528:  A P[999] 14mm/sec CNT100;
+   1529:  CALL LASER_ON(1600);
+   1530:  A P[1000] 14mm/sec CNT100;
+   1531:  CALL LASER_ON(1600);
+   1532:  A P[1001] 14mm/sec CNT100;
+   1533:  CALL LASER_ON(1600);
+   1534:  A P[1002] 14mm/sec CNT100;
+   1535:  CALL LASER_ON(1600);
+   1536:  A P[1003] 14mm/sec CNT100;
+   1537:  CALL LASER_ON(1600);
+   1538:  L P[1004] 14mm/sec CNT100;
+   1539:  CALL LASER_ON(1600);
+   1540:  A P[1005] 14mm/sec CNT100;
+   1541:  CALL LASER_ON(1600);
+   1542:  A P[1006] 14mm/sec CNT100;
+   1543:  CALL LASER_ON(1600);
+   1544:  A P[1007] 14mm/sec CNT100;
+   1545:  CALL LASER_ON(1600);
+   1546:  A P[1008] 14mm/sec CNT100;
+   1547:  CALL LASER_ON(1600);
+   1548:  A P[1009] 14mm/sec CNT100;
+   1549:  CALL LASER_ON(1600);
+   1550:  L P[1010] 14mm/sec CNT100;
+   1551:  CALL LASER_ON(1600);
+   1552:  A P[1011] 14mm/sec CNT100;
+   1553:  CALL LASER_ON(1600);
+   1554:  A P[1012] 14mm/sec CNT100;
+   1555:  CALL LASER_ON(1600);
+   1556:  A P[1013] 14mm/sec CNT100;
+   1557:  CALL LASER_ON(1600);
+   1558:  A P[1014] 14mm/sec CNT100;
+   1559:  CALL LASER_ON(1600);
+   1560:  A P[1015] 14mm/sec CNT100;
+   1561:  L P[991] 14mm/sec CNT100;
+   1562:  CALL LASER_OFF;
+   1563:  L P[1040] 14mm/sec FINE;
+   1564:  CALL LASER_ON(1600);
+   1565:  L P[1041] 14mm/sec CNT100;
+   1566:  A P[1017] 14mm/sec CNT100;
+   1567:  A P[1018] 14mm/sec CNT100;
+   1568:  A P[1019] 14mm/sec CNT100;
+   1569:  A P[1020] 14mm/sec CNT100;
+   1570:  A P[1021] 14mm/sec CNT100;
+   1571:  L P[1022] 14mm/sec CNT100;
+   1572:  A P[1023] 14mm/sec CNT100;
+   1573:  A P[1024] 14mm/sec CNT100;
+   1574:  A P[1025] 14mm/sec CNT100;
+   1575:  A P[1026] 14mm/sec CNT100;
+   1576:  A P[1027] 14mm/sec CNT100;
+   1577:  L P[1028] 14mm/sec CNT100;
+   1578:  A P[1029] 14mm/sec CNT100;
+   1579:  A P[1030] 14mm/sec CNT100;
+   1580:  A P[1031] 14mm/sec CNT100;
+   1581:  A P[1032] 14mm/sec CNT100;
+   1582:  A P[1033] 14mm/sec CNT100;
+   1583:  L P[1034] 14mm/sec CNT100;
+   1584:  A P[1035] 14mm/sec CNT100;
+   1585:  A P[1036] 14mm/sec CNT100;
+   1586:  A P[1037] 14mm/sec CNT100;
+   1587:  A P[1038] 14mm/sec CNT100;
+   1588:  A P[1039] 14mm/sec CNT100;
+   1589:  L P[1040] 14mm/sec CNT100;
+   1590:  CALL LASER_OFF;
+   1591:  L P[1043] 14mm/sec FINE;
+   1592:  CALL LASER_ON(1600);
+   1593:  L P[1044] 14mm/sec CNT100;
+   1594:  CALL LASER_ON(1600);
+   1595:  A P[1045] 14mm/sec CNT100;
+   1596:  CALL LASER_ON(1600);
+   1597:  A P[1046] 14mm/sec CNT100;
+   1598:  CALL LASER_ON(1600);
+   1599:  A P[1047] 14mm/sec CNT100;
+   1600:  CALL LASER_ON(1600);
+   1601:  A P[1048] 14mm/sec CNT100;
+   1602:  CALL LASER_ON(1600);
+   1603:  A P[1049] 14mm/sec CNT100;
+   1604:  CALL LASER_ON(1600);
+   1605:  L P[1050] 14mm/sec CNT100;
+   1606:  CALL LASER_ON(1600);
+   1607:  A P[1051] 14mm/sec CNT100;
+   1608:  CALL LASER_ON(1600);
+   1609:  A P[1052] 14mm/sec CNT100;
+   1610:  CALL LASER_ON(1600);
+   1611:  A P[1053] 14mm/sec CNT100;
+   1612:  CALL LASER_ON(1600);
+   1613:  A P[1054] 14mm/sec CNT100;
+   1614:  CALL LASER_ON(1600);
+   1615:  A P[1055] 14mm/sec CNT100;
+   1616:  CALL LASER_ON(1600);
+   1617:  L P[1056] 14mm/sec CNT100;
+   1618:  CALL LASER_ON(1600);
+   1619:  A P[1057] 14mm/sec CNT100;
+   1620:  CALL LASER_ON(1600);
+   1621:  A P[1058] 14mm/sec CNT100;
+   1622:  CALL LASER_ON(1600);
+   1623:  A P[1059] 14mm/sec CNT100;
+   1624:  CALL LASER_ON(1600);
+   1625:  A P[1060] 14mm/sec CNT100;
+   1626:  CALL LASER_ON(1600);
+   1627:  A P[1061] 14mm/sec CNT100;
+   1628:  CALL LASER_ON(1600);
+   1629:  L P[1062] 14mm/sec CNT100;
+   1630:  CALL LASER_ON(1600);
+   1631:  A P[1063] 14mm/sec CNT100;
+   1632:  CALL LASER_ON(1600);
+   1633:  A P[1064] 14mm/sec CNT100;
+   1634:  CALL LASER_ON(1600);
+   1635:  A P[1065] 14mm/sec CNT100;
+   1636:  CALL LASER_ON(1600);
+   1637:  A P[1066] 14mm/sec CNT100;
+   1638:  CALL LASER_ON(1600);
+   1639:  A P[1067] 14mm/sec CNT100;
+   1640:  L P[1043] 14mm/sec CNT100;
+   1641:  CALL LASER_OFF;
+   1642:  L P[1092] 14mm/sec FINE;
+   1643:  CALL LASER_ON(1600);
+   1644:  L P[1093] 14mm/sec CNT100;
+   1645:  A P[1069] 14mm/sec CNT100;
+   1646:  A P[1070] 14mm/sec CNT100;
+   1647:  A P[1071] 14mm/sec CNT100;
+   1648:  A P[1072] 14mm/sec CNT100;
+   1649:  A P[1073] 14mm/sec CNT100;
+   1650:  L P[1074] 14mm/sec CNT100;
+   1651:  A P[1075] 14mm/sec CNT100;
+   1652:  A P[1076] 14mm/sec CNT100;
+   1653:  A P[1077] 14mm/sec CNT100;
+   1654:  A P[1078] 14mm/sec CNT100;
+   1655:  A P[1079] 14mm/sec CNT100;
+   1656:  L P[1080] 14mm/sec CNT100;
+   1657:  A P[1081] 14mm/sec CNT100;
+   1658:  A P[1082] 14mm/sec CNT100;
+   1659:  A P[1083] 14mm/sec CNT100;
+   1660:  A P[1084] 14mm/sec CNT100;
+   1661:  A P[1085] 14mm/sec CNT100;
+   1662:  L P[1086] 14mm/sec CNT100;
+   1663:  A P[1087] 14mm/sec CNT100;
+   1664:  A P[1088] 14mm/sec CNT100;
+   1665:  A P[1089] 14mm/sec CNT100;
+   1666:  A P[1090] 14mm/sec CNT100;
+   1667:  A P[1091] 14mm/sec CNT100;
+   1668:  L P[1092] 14mm/sec CNT100;
+   1669:  CALL LASER_OFF;
+   1670:  L P[1095] 14mm/sec FINE;
+   1671:  CALL LASER_ON(1600);
+   1672:  L P[1096] 14mm/sec CNT100;
+   1673:  CALL LASER_ON(1600);
+   1674:  A P[1097] 14mm/sec CNT100;
+   1675:  CALL LASER_ON(1600);
+   1676:  A P[1098] 14mm/sec CNT100;
+   1677:  CALL LASER_ON(1600);
+   1678:  A P[1099] 14mm/sec CNT100;
+   1679:  CALL LASER_ON(1600);
+   1680:  A P[1100] 14mm/sec CNT100;
+   1681:  CALL LASER_ON(1600);
+   1682:  A P[1101] 14mm/sec CNT100;
+   1683:  CALL LASER_ON(1600);
+   1684:  L P[1102] 14mm/sec CNT100;
+   1685:  CALL LASER_ON(1600);
+   1686:  A P[1103] 14mm/sec CNT100;
+   1687:  CALL LASER_ON(1600);
+   1688:  A P[1104] 14mm/sec CNT100;
+   1689:  CALL LASER_ON(1600);
+   1690:  A P[1105] 14mm/sec CNT100;
+   1691:  CALL LASER_ON(1600);
+   1692:  A P[1106] 14mm/sec CNT100;
+   1693:  CALL LASER_ON(1600);
+   1694:  A P[1107] 14mm/sec CNT100;
+   1695:  CALL LASER_ON(1600);
+   1696:  L P[1108] 14mm/sec CNT100;
+   1697:  CALL LASER_ON(1600);
+   1698:  A P[1109] 14mm/sec CNT100;
+   1699:  CALL LASER_ON(1600);
+   1700:  A P[1110] 14mm/sec CNT100;
+   1701:  CALL LASER_ON(1600);
+   1702:  A P[1111] 14mm/sec CNT100;
+   1703:  CALL LASER_ON(1600);
+   1704:  A P[1112] 14mm/sec CNT100;
+   1705:  CALL LASER_ON(1600);
+   1706:  A P[1113] 14mm/sec CNT100;
+   1707:  CALL LASER_ON(1600);
+   1708:  L P[1114] 14mm/sec CNT100;
+   1709:  CALL LASER_ON(1600);
+   1710:  A P[1115] 14mm/sec CNT100;
+   1711:  CALL LASER_ON(1600);
+   1712:  A P[1116] 14mm/sec CNT100;
+   1713:  CALL LASER_ON(1600);
+   1714:  A P[1117] 14mm/sec CNT100;
+   1715:  CALL LASER_ON(1600);
+   1716:  A P[1118] 14mm/sec CNT100;
+   1717:  CALL LASER_ON(1600);
+   1718:  A P[1119] 14mm/sec CNT100;
+   1719:  L P[1095] 14mm/sec CNT100;
+   1720:  CALL LASER_OFF;
+   1721:  L P[1144] 14mm/sec FINE;
+   1722:  CALL LASER_ON(1600);
+   1723:  L P[1145] 14mm/sec CNT100;
+   1724:  A P[1121] 14mm/sec CNT100;
+   1725:  A P[1122] 14mm/sec CNT100;
+   1726:  A P[1123] 14mm/sec CNT100;
+   1727:  A P[1124] 14mm/sec CNT100;
+   1728:  A P[1125] 14mm/sec CNT100;
+   1729:  L P[1126] 14mm/sec CNT100;
+   1730:  A P[1127] 14mm/sec CNT100;
+   1731:  A P[1128] 14mm/sec CNT100;
+   1732:  A P[1129] 14mm/sec CNT100;
+   1733:  A P[1130] 14mm/sec CNT100;
+   1734:  A P[1131] 14mm/sec CNT100;
+   1735:  L P[1132] 14mm/sec CNT100;
+   1736:  A P[1133] 14mm/sec CNT100;
+   1737:  A P[1134] 14mm/sec CNT100;
+   1738:  A P[1135] 14mm/sec CNT100;
+   1739:  A P[1136] 14mm/sec CNT100;
+   1740:  A P[1137] 14mm/sec CNT100;
+   1741:  L P[1138] 14mm/sec CNT100;
+   1742:  A P[1139] 14mm/sec CNT100;
+   1743:  A P[1140] 14mm/sec CNT100;
+   1744:  A P[1141] 14mm/sec CNT100;
+   1745:  A P[1142] 14mm/sec CNT100;
+   1746:  A P[1143] 14mm/sec CNT100;
+   1747:  L P[1144] 14mm/sec CNT100;
+   1748:  CALL LASER_OFF;
+   1749:  L P[1147] 14mm/sec FINE;
+   1750:  CALL LASER_ON(1600);
+   1751:  L P[1148] 14mm/sec CNT100;
+   1752:  CALL LASER_ON(1600);
+   1753:  A P[1149] 14mm/sec CNT100;
+   1754:  CALL LASER_ON(1600);
+   1755:  A P[1150] 14mm/sec CNT100;
+   1756:  CALL LASER_ON(1600);
+   1757:  A P[1151] 14mm/sec CNT100;
+   1758:  CALL LASER_ON(1600);
+   1759:  A P[1152] 14mm/sec CNT100;
+   1760:  CALL LASER_ON(1600);
+   1761:  A P[1153] 14mm/sec CNT100;
+   1762:  CALL LASER_ON(1600);
+   1763:  L P[1154] 14mm/sec CNT100;
+   1764:  CALL LASER_ON(1600);
+   1765:  A P[1155] 14mm/sec CNT100;
+   1766:  CALL LASER_ON(1600);
+   1767:  A P[1156] 14mm/sec CNT100;
+   1768:  CALL LASER_ON(1600);
+   1769:  A P[1157] 14mm/sec CNT100;
+   1770:  CALL LASER_ON(1600);
+   1771:  A P[1158] 14mm/sec CNT100;
+   1772:  CALL LASER_ON(1600);
+   1773:  A P[1159] 14mm/sec CNT100;
+   1774:  CALL LASER_ON(1600);
+   1775:  L P[1160] 14mm/sec CNT100;
+   1776:  CALL LASER_ON(1600);
+   1777:  A P[1161] 14mm/sec CNT100;
+   1778:  CALL LASER_ON(1600);
+   1779:  A P[1162] 14mm/sec CNT100;
+   1780:  CALL LASER_ON(1600);
+   1781:  A P[1163] 14mm/sec CNT100;
+   1782:  CALL LASER_ON(1600);
+   1783:  A P[1164] 14mm/sec CNT100;
+   1784:  CALL LASER_ON(1600);
+   1785:  A P[1165] 14mm/sec CNT100;
+   1786:  CALL LASER_ON(1600);
+   1787:  L P[1166] 14mm/sec CNT100;
+   1788:  CALL LASER_ON(1600);
+   1789:  A P[1167] 14mm/sec CNT100;
+   1790:  CALL LASER_ON(1600);
+   1791:  A P[1168] 14mm/sec CNT100;
+   1792:  CALL LASER_ON(1600);
+   1793:  A P[1169] 14mm/sec CNT100;
+   1794:  CALL LASER_ON(1600);
+   1795:  A P[1170] 14mm/sec CNT100;
+   1796:  CALL LASER_ON(1600);
+   1797:  A P[1171] 14mm/sec CNT100;
+   1798:  L P[1147] 14mm/sec CNT100;
+   1799:  CALL LASER_OFF;
+   1800:  L P[1196] 14mm/sec FINE;
+   1801:  CALL LASER_ON(1600);
+   1802:  L P[1197] 14mm/sec CNT100;
+   1803:  A P[1173] 14mm/sec CNT100;
+   1804:  A P[1174] 14mm/sec CNT100;
+   1805:  A P[1175] 14mm/sec CNT100;
+   1806:  A P[1176] 14mm/sec CNT100;
+   1807:  A P[1177] 14mm/sec CNT100;
+   1808:  L P[1178] 14mm/sec CNT100;
+   1809:  A P[1179] 14mm/sec CNT100;
+   1810:  A P[1180] 14mm/sec CNT100;
+   1811:  A P[1181] 14mm/sec CNT100;
+   1812:  A P[1182] 14mm/sec CNT100;
+   1813:  A P[1183] 14mm/sec CNT100;
+   1814:  L P[1184] 14mm/sec CNT100;
+   1815:  A P[1185] 14mm/sec CNT100;
+   1816:  A P[1186] 14mm/sec CNT100;
+   1817:  A P[1187] 14mm/sec CNT100;
+   1818:  A P[1188] 14mm/sec CNT100;
+   1819:  A P[1189] 14mm/sec CNT100;
+   1820:  L P[1190] 14mm/sec CNT100;
+   1821:  A P[1191] 14mm/sec CNT100;
+   1822:  A P[1192] 14mm/sec CNT100;
+   1823:  A P[1193] 14mm/sec CNT100;
+   1824:  A P[1194] 14mm/sec CNT100;
+   1825:  A P[1195] 14mm/sec CNT100;
+   1826:  L P[1196] 14mm/sec CNT100;
+   1827:  CALL LASER_OFF;
+   1828:  L P[1199] 14mm/sec FINE;
+   1829:  CALL LASER_ON(1600);
+   1830:  L P[1200] 14mm/sec CNT100;
+   1831:  CALL LASER_ON(1600);
+   1832:  A P[1201] 14mm/sec CNT100;
+   1833:  CALL LASER_ON(1600);
+   1834:  A P[1202] 14mm/sec CNT100;
+   1835:  CALL LASER_ON(1600);
+   1836:  A P[1203] 14mm/sec CNT100;
+   1837:  CALL LASER_ON(1600);
+   1838:  A P[1204] 14mm/sec CNT100;
+   1839:  CALL LASER_ON(1600);
+   1840:  A P[1205] 14mm/sec CNT100;
+   1841:  CALL LASER_ON(1600);
+   1842:  L P[1206] 14mm/sec CNT100;
+   1843:  CALL LASER_ON(1600);
+   1844:  A P[1207] 14mm/sec CNT100;
+   1845:  CALL LASER_ON(1600);
+   1846:  A P[1208] 14mm/sec CNT100;
+   1847:  CALL LASER_ON(1600);
+   1848:  A P[1209] 14mm/sec CNT100;
+   1849:  CALL LASER_ON(1600);
+   1850:  A P[1210] 14mm/sec CNT100;
+   1851:  CALL LASER_ON(1600);
+   1852:  A P[1211] 14mm/sec CNT100;
+   1853:  CALL LASER_ON(1600);
+   1854:  L P[1212] 14mm/sec CNT100;
+   1855:  CALL LASER_ON(1600);
+   1856:  A P[1213] 14mm/sec CNT100;
+   1857:  CALL LASER_ON(1600);
+   1858:  A P[1214] 14mm/sec CNT100;
+   1859:  CALL LASER_ON(1600);
+   1860:  A P[1215] 14mm/sec CNT100;
+   1861:  CALL LASER_ON(1600);
+   1862:  A P[1216] 14mm/sec CNT100;
+   1863:  CALL LASER_ON(1600);
+   1864:  A P[1217] 14mm/sec CNT100;
+   1865:  CALL LASER_ON(1600);
+   1866:  L P[1218] 14mm/sec CNT100;
+   1867:  CALL LASER_ON(1600);
+   1868:  A P[1219] 14mm/sec CNT100;
+   1869:  CALL LASER_ON(1600);
+   1870:  A P[1220] 14mm/sec CNT100;
+   1871:  CALL LASER_ON(1600);
+   1872:  A P[1221] 14mm/sec CNT100;
+   1873:  CALL LASER_ON(1600);
+   1874:  A P[1222] 14mm/sec CNT100;
+   1875:  CALL LASER_ON(1600);
+   1876:  A P[1223] 14mm/sec CNT100;
+   1877:  L P[1199] 14mm/sec CNT100;
+   1878:  CALL LASER_OFF;
+   1879:  L P[1248] 14mm/sec FINE;
+   1880:  CALL LASER_ON(1600);
+   1881:  L P[1249] 14mm/sec CNT100;
+   1882:  A P[1225] 14mm/sec CNT100;
+   1883:  A P[1226] 14mm/sec CNT100;
+   1884:  A P[1227] 14mm/sec CNT100;
+   1885:  A P[1228] 14mm/sec CNT100;
+   1886:  A P[1229] 14mm/sec CNT100;
+   1887:  L P[1230] 14mm/sec CNT100;
+   1888:  A P[1231] 14mm/sec CNT100;
+   1889:  A P[1232] 14mm/sec CNT100;
+   1890:  A P[1233] 14mm/sec CNT100;
+   1891:  A P[1234] 14mm/sec CNT100;
+   1892:  A P[1235] 14mm/sec CNT100;
+   1893:  L P[1236] 14mm/sec CNT100;
+   1894:  A P[1237] 14mm/sec CNT100;
+   1895:  A P[1238] 14mm/sec CNT100;
+   1896:  A P[1239] 14mm/sec CNT100;
+   1897:  A P[1240] 14mm/sec CNT100;
+   1898:  A P[1241] 14mm/sec CNT100;
+   1899:  L P[1242] 14mm/sec CNT100;
+   1900:  A P[1243] 14mm/sec CNT100;
+   1901:  A P[1244] 14mm/sec CNT100;
+   1902:  A P[1245] 14mm/sec CNT100;
+   1903:  A P[1246] 14mm/sec CNT100;
+   1904:  A P[1247] 14mm/sec CNT100;
+   1905:  L P[1248] 14mm/sec CNT100;
+   1906:  CALL LASER_OFF;
+   1907:  L P[1251] 14mm/sec FINE;
+   1908:  CALL LASER_ON(1600);
+   1909:  L P[1252] 14mm/sec CNT100;
+   1910:  CALL LASER_ON(1600);
+   1911:  A P[1253] 14mm/sec CNT100;
+   1912:  CALL LASER_ON(1600);
+   1913:  A P[1254] 14mm/sec CNT100;
+   1914:  CALL LASER_ON(1600);
+   1915:  A P[1255] 14mm/sec CNT100;
+   1916:  CALL LASER_ON(1600);
+   1917:  A P[1256] 14mm/sec CNT100;
+   1918:  CALL LASER_ON(1600);
+   1919:  A P[1257] 14mm/sec CNT100;
+   1920:  CALL LASER_ON(1600);
+   1921:  L P[1258] 14mm/sec CNT100;
+   1922:  CALL LASER_ON(1600);
+   1923:  A P[1259] 14mm/sec CNT100;
+   1924:  CALL LASER_ON(1600);
+   1925:  A P[1260] 14mm/sec CNT100;
+   1926:  CALL LASER_ON(1600);
+   1927:  A P[1261] 14mm/sec CNT100;
+   1928:  CALL LASER_ON(1600);
+   1929:  A P[1262] 14mm/sec CNT100;
+   1930:  CALL LASER_ON(1600);
+   1931:  A P[1263] 14mm/sec CNT100;
+   1932:  CALL LASER_ON(1600);
+   1933:  L P[1264] 14mm/sec CNT100;
+   1934:  CALL LASER_ON(1600);
+   1935:  A P[1265] 14mm/sec CNT100;
+   1936:  CALL LASER_ON(1600);
+   1937:  A P[1266] 14mm/sec CNT100;
+   1938:  CALL LASER_ON(1600);
+   1939:  A P[1267] 14mm/sec CNT100;
+   1940:  CALL LASER_ON(1600);
+   1941:  A P[1268] 14mm/sec CNT100;
+   1942:  CALL LASER_ON(1600);
+   1943:  A P[1269] 14mm/sec CNT100;
+   1944:  CALL LASER_ON(1600);
+   1945:  L P[1270] 14mm/sec CNT100;
+   1946:  CALL LASER_ON(1600);
+   1947:  A P[1271] 14mm/sec CNT100;
+   1948:  CALL LASER_ON(1600);
+   1949:  A P[1272] 14mm/sec CNT100;
+   1950:  CALL LASER_ON(1600);
+   1951:  A P[1273] 14mm/sec CNT100;
+   1952:  CALL LASER_ON(1600);
+   1953:  A P[1274] 14mm/sec CNT100;
+   1954:  CALL LASER_ON(1600);
+   1955:  A P[1275] 14mm/sec CNT100;
+   1956:  L P[1251] 14mm/sec CNT100;
+   1957:  CALL LASER_OFF;
+   1958:  L P[1300] 14mm/sec FINE;
+   1959:  CALL LASER_ON(1600);
+   1960:  L P[1301] 14mm/sec CNT100;
+   1961:  A P[1277] 14mm/sec CNT100;
+   1962:  A P[1278] 14mm/sec CNT100;
+   1963:  A P[1279] 14mm/sec CNT100;
+   1964:  A P[1280] 14mm/sec CNT100;
+   1965:  A P[1281] 14mm/sec CNT100;
+   1966:  L P[1282] 14mm/sec CNT100;
+   1967:  A P[1283] 14mm/sec CNT100;
+   1968:  A P[1284] 14mm/sec CNT100;
+   1969:  A P[1285] 14mm/sec CNT100;
+   1970:  A P[1286] 14mm/sec CNT100;
+   1971:  A P[1287] 14mm/sec CNT100;
+   1972:  L P[1288] 14mm/sec CNT100;
+   1973:  A P[1289] 14mm/sec CNT100;
+   1974:  A P[1290] 14mm/sec CNT100;
+   1975:  A P[1291] 14mm/sec CNT100;
+   1976:  A P[1292] 14mm/sec CNT100;
+   1977:  A P[1293] 14mm/sec CNT100;
+   1978:  L P[1294] 14mm/sec CNT100;
+   1979:  A P[1295] 14mm/sec CNT100;
+   1980:  A P[1296] 14mm/sec CNT100;
+   1981:  A P[1297] 14mm/sec CNT100;
+   1982:  A P[1298] 14mm/sec CNT100;
+   1983:  A P[1299] 14mm/sec CNT100;
+   1984:  L P[1300] 14mm/sec CNT100;
+   1985:  CALL LASER_OFF;
+   1986:  L P[1303] 14mm/sec FINE;
+   1987:  CALL LASER_ON(1600);
+   1988:  L P[1304] 14mm/sec CNT100;
+   1989:  CALL LASER_ON(1600);
+   1990:  A P[1305] 14mm/sec CNT100;
+   1991:  CALL LASER_ON(1600);
+   1992:  A P[1306] 14mm/sec CNT100;
+   1993:  CALL LASER_ON(1600);
+   1994:  A P[1307] 14mm/sec CNT100;
+   1995:  CALL LASER_ON(1600);
+   1996:  A P[1308] 14mm/sec CNT100;
+   1997:  CALL LASER_ON(1600);
+   1998:  A P[1309] 14mm/sec CNT100;
+   1999:  CALL LASER_ON(1600);
+   2000:  L P[1310] 14mm/sec CNT100;
+   2001:  CALL LASER_ON(1600);
+   2002:  A P[1311] 14mm/sec CNT100;
+   2003:  CALL LASER_ON(1600);
+   2004:  A P[1312] 14mm/sec CNT100;
+   2005:  CALL LASER_ON(1600);
+   2006:  A P[1313] 14mm/sec CNT100;
+   2007:  CALL LASER_ON(1600);
+   2008:  A P[1314] 14mm/sec CNT100;
+   2009:  CALL LASER_ON(1600);
+   2010:  A P[1315] 14mm/sec CNT100;
+   2011:  CALL LASER_ON(1600);
+   2012:  L P[1316] 14mm/sec CNT100;
+   2013:  CALL LASER_ON(1600);
+   2014:  A P[1317] 14mm/sec CNT100;
+   2015:  CALL LASER_ON(1600);
+   2016:  A P[1318] 14mm/sec CNT100;
+   2017:  CALL LASER_ON(1600);
+   2018:  A P[1319] 14mm/sec CNT100;
+   2019:  CALL LASER_ON(1600);
+   2020:  A P[1320] 14mm/sec CNT100;
+   2021:  CALL LASER_ON(1600);
+   2022:  A P[1321] 14mm/sec CNT100;
+   2023:  CALL LASER_ON(1600);
+   2024:  L P[1322] 14mm/sec CNT100;
+   2025:  CALL LASER_ON(1600);
+   2026:  A P[1323] 14mm/sec CNT100;
+   2027:  CALL LASER_ON(1600);
+   2028:  A P[1324] 14mm/sec CNT100;
+   2029:  CALL LASER_ON(1600);
+   2030:  A P[1325] 14mm/sec CNT100;
+   2031:  CALL LASER_ON(1600);
+   2032:  A P[1326] 14mm/sec CNT100;
+   2033:  CALL LASER_ON(1600);
+   2034:  A P[1327] 14mm/sec CNT100;
+   2035:  L P[1303] 14mm/sec CNT100;
+   2036:  CALL LASER_OFF;
+   2037:  L P[1352] 14mm/sec FINE;
+   2038:  CALL LASER_ON(1600);
+   2039:  L P[1353] 14mm/sec CNT100;
+   2040:  A P[1329] 14mm/sec CNT100;
+   2041:  A P[1330] 14mm/sec CNT100;
+   2042:  A P[1331] 14mm/sec CNT100;
+   2043:  A P[1332] 14mm/sec CNT100;
+   2044:  A P[1333] 14mm/sec CNT100;
+   2045:  L P[1334] 14mm/sec CNT100;
+   2046:  A P[1335] 14mm/sec CNT100;
+   2047:  A P[1336] 14mm/sec CNT100;
+   2048:  A P[1337] 14mm/sec CNT100;
+   2049:  A P[1338] 14mm/sec CNT100;
+   2050:  A P[1339] 14mm/sec CNT100;
+   2051:  L P[1340] 14mm/sec CNT100;
+   2052:  A P[1341] 14mm/sec CNT100;
+   2053:  A P[1342] 14mm/sec CNT100;
+   2054:  A P[1343] 14mm/sec CNT100;
+   2055:  A P[1344] 14mm/sec CNT100;
+   2056:  A P[1345] 14mm/sec CNT100;
+   2057:  L P[1346] 14mm/sec CNT100;
+   2058:  A P[1347] 14mm/sec CNT100;
+   2059:  A P[1348] 14mm/sec CNT100;
+   2060:  A P[1349] 14mm/sec CNT100;
+   2061:  A P[1350] 14mm/sec CNT100;
+   2062:  A P[1351] 14mm/sec CNT100;
+   2063:  L P[1352] 14mm/sec CNT100;
+   2064:  CALL LASER_OFF;
+   2065:  L P[1355] 14mm/sec FINE;
+   2066:  CALL LASER_ON(1600);
+   2067:  L P[1356] 14mm/sec CNT100;
+   2068:  CALL LASER_ON(1600);
+   2069:  A P[1357] 14mm/sec CNT100;
+   2070:  CALL LASER_ON(1600);
+   2071:  A P[1358] 14mm/sec CNT100;
+   2072:  CALL LASER_ON(1600);
+   2073:  A P[1359] 14mm/sec CNT100;
+   2074:  CALL LASER_ON(1600);
+   2075:  A P[1360] 14mm/sec CNT100;
+   2076:  CALL LASER_ON(1600);
+   2077:  A P[1361] 14mm/sec CNT100;
+   2078:  CALL LASER_ON(1600);
+   2079:  L P[1362] 14mm/sec CNT100;
+   2080:  CALL LASER_ON(1600);
+   2081:  A P[1363] 14mm/sec CNT100;
+   2082:  CALL LASER_ON(1600);
+   2083:  A P[1364] 14mm/sec CNT100;
+   2084:  CALL LASER_ON(1600);
+   2085:  A P[1365] 14mm/sec CNT100;
+   2086:  CALL LASER_ON(1600);
+   2087:  A P[1366] 14mm/sec CNT100;
+   2088:  CALL LASER_ON(1600);
+   2089:  A P[1367] 14mm/sec CNT100;
+   2090:  CALL LASER_ON(1600);
+   2091:  L P[1368] 14mm/sec CNT100;
+   2092:  CALL LASER_ON(1600);
+   2093:  A P[1369] 14mm/sec CNT100;
+   2094:  CALL LASER_ON(1600);
+   2095:  A P[1370] 14mm/sec CNT100;
+   2096:  CALL LASER_ON(1600);
+   2097:  A P[1371] 14mm/sec CNT100;
+   2098:  CALL LASER_ON(1600);
+   2099:  A P[1372] 14mm/sec CNT100;
+   2100:  CALL LASER_ON(1600);
+   2101:  A P[1373] 14mm/sec CNT100;
+   2102:  CALL LASER_ON(1600);
+   2103:  L P[1374] 14mm/sec CNT100;
+   2104:  CALL LASER_ON(1600);
+   2105:  A P[1375] 14mm/sec CNT100;
+   2106:  CALL LASER_ON(1600);
+   2107:  A P[1376] 14mm/sec CNT100;
+   2108:  CALL LASER_ON(1600);
+   2109:  A P[1377] 14mm/sec CNT100;
+   2110:  CALL LASER_ON(1600);
+   2111:  A P[1378] 14mm/sec CNT100;
+   2112:  CALL LASER_ON(1600);
+   2113:  A P[1379] 14mm/sec CNT100;
+   2114:  L P[1355] 14mm/sec CNT100;
+   2115:  CALL LASER_OFF;
+   2116:  L P[1404] 14mm/sec FINE;
+   2117:  CALL LASER_ON(1600);
+   2118:  L P[1405] 14mm/sec CNT100;
+   2119:  A P[1381] 14mm/sec CNT100;
+   2120:  A P[1382] 14mm/sec CNT100;
+   2121:  A P[1383] 14mm/sec CNT100;
+   2122:  A P[1384] 14mm/sec CNT100;
+   2123:  A P[1385] 14mm/sec CNT100;
+   2124:  L P[1386] 14mm/sec CNT100;
+   2125:  A P[1387] 14mm/sec CNT100;
+   2126:  A P[1388] 14mm/sec CNT100;
+   2127:  A P[1389] 14mm/sec CNT100;
+   2128:  A P[1390] 14mm/sec CNT100;
+   2129:  A P[1391] 14mm/sec CNT100;
+   2130:  L P[1392] 14mm/sec CNT100;
+   2131:  A P[1393] 14mm/sec CNT100;
+   2132:  A P[1394] 14mm/sec CNT100;
+   2133:  A P[1395] 14mm/sec CNT100;
+   2134:  A P[1396] 14mm/sec CNT100;
+   2135:  A P[1397] 14mm/sec CNT100;
+   2136:  L P[1398] 14mm/sec CNT100;
+   2137:  A P[1399] 14mm/sec CNT100;
+   2138:  A P[1400] 14mm/sec CNT100;
+   2139:  A P[1401] 14mm/sec CNT100;
+   2140:  A P[1402] 14mm/sec CNT100;
+   2141:  A P[1403] 14mm/sec CNT100;
+   2142:  L P[1404] 14mm/sec CNT100;
+   2143:  CALL LASER_OFF;
+   2144:  L P[1407] 14mm/sec FINE;
+   2145:  CALL LASER_ON(1600);
+   2146:  L P[1408] 14mm/sec CNT100;
+   2147:  CALL LASER_ON(1600);
+   2148:  A P[1409] 14mm/sec CNT100;
+   2149:  CALL LASER_ON(1600);
+   2150:  A P[1410] 14mm/sec CNT100;
+   2151:  CALL LASER_ON(1600);
+   2152:  A P[1411] 14mm/sec CNT100;
+   2153:  CALL LASER_ON(1600);
+   2154:  A P[1412] 14mm/sec CNT100;
+   2155:  CALL LASER_ON(1600);
+   2156:  A P[1413] 14mm/sec CNT100;
+   2157:  CALL LASER_ON(1600);
+   2158:  L P[1414] 14mm/sec CNT100;
+   2159:  CALL LASER_ON(1600);
+   2160:  A P[1415] 14mm/sec CNT100;
+   2161:  CALL LASER_ON(1600);
+   2162:  A P[1416] 14mm/sec CNT100;
+   2163:  CALL LASER_ON(1600);
+   2164:  A P[1417] 14mm/sec CNT100;
+   2165:  CALL LASER_ON(1600);
+   2166:  A P[1418] 14mm/sec CNT100;
+   2167:  CALL LASER_ON(1600);
+   2168:  A P[1419] 14mm/sec CNT100;
+   2169:  CALL LASER_ON(1600);
+   2170:  L P[1420] 14mm/sec CNT100;
+   2171:  CALL LASER_ON(1600);
+   2172:  A P[1421] 14mm/sec CNT100;
+   2173:  CALL LASER_ON(1600);
+   2174:  A P[1422] 14mm/sec CNT100;
+   2175:  CALL LASER_ON(1600);
+   2176:  A P[1423] 14mm/sec CNT100;
+   2177:  CALL LASER_ON(1600);
+   2178:  A P[1424] 14mm/sec CNT100;
+   2179:  CALL LASER_ON(1600);
+   2180:  A P[1425] 14mm/sec CNT100;
+   2181:  CALL LASER_ON(1600);
+   2182:  L P[1426] 14mm/sec CNT100;
+   2183:  CALL LASER_ON(1600);
+   2184:  A P[1427] 14mm/sec CNT100;
+   2185:  CALL LASER_ON(1600);
+   2186:  A P[1428] 14mm/sec CNT100;
+   2187:  CALL LASER_ON(1600);
+   2188:  A P[1429] 14mm/sec CNT100;
+   2189:  CALL LASER_ON(1600);
+   2190:  A P[1430] 14mm/sec CNT100;
+   2191:  CALL LASER_ON(1600);
+   2192:  A P[1431] 14mm/sec CNT100;
+   2193:  L P[1407] 14mm/sec CNT100;
+   2194:  CALL LASER_OFF;
+   2195:  L P[1456] 14mm/sec FINE;
+   2196:  CALL LASER_ON(1600);
+   2197:  L P[1457] 14mm/sec CNT100;
+   2198:  A P[1433] 14mm/sec CNT100;
+   2199:  A P[1434] 14mm/sec CNT100;
+   2200:  A P[1435] 14mm/sec CNT100;
+   2201:  A P[1436] 14mm/sec CNT100;
+   2202:  A P[1437] 14mm/sec CNT100;
+   2203:  L P[1438] 14mm/sec CNT100;
+   2204:  A P[1439] 14mm/sec CNT100;
+   2205:  A P[1440] 14mm/sec CNT100;
+   2206:  A P[1441] 14mm/sec CNT100;
+   2207:  A P[1442] 14mm/sec CNT100;
+   2208:  A P[1443] 14mm/sec CNT100;
+   2209:  L P[1444] 14mm/sec CNT100;
+   2210:  A P[1445] 14mm/sec CNT100;
+   2211:  A P[1446] 14mm/sec CNT100;
+   2212:  A P[1447] 14mm/sec CNT100;
+   2213:  A P[1448] 14mm/sec CNT100;
+   2214:  A P[1449] 14mm/sec CNT100;
+   2215:  L P[1450] 14mm/sec CNT100;
+   2216:  A P[1451] 14mm/sec CNT100;
+   2217:  A P[1452] 14mm/sec CNT100;
+   2218:  A P[1453] 14mm/sec CNT100;
+   2219:  A P[1454] 14mm/sec CNT100;
+   2220:  A P[1455] 14mm/sec CNT100;
+   2221:  L P[1456] 14mm/sec CNT100;
+   2222:  CALL LASER_OFF;
+   2223:  L P[1459] 14mm/sec FINE;
+   2224:  CALL LASER_ON(1600);
+   2225:  L P[1460] 14mm/sec CNT100;
+   2226:  CALL LASER_ON(1600);
+   2227:  A P[1461] 14mm/sec CNT100;
+   2228:  CALL LASER_ON(1600);
+   2229:  A P[1462] 14mm/sec CNT100;
+   2230:  CALL LASER_ON(1600);
+   2231:  A P[1463] 14mm/sec CNT100;
+   2232:  CALL LASER_ON(1600);
+   2233:  A P[1464] 14mm/sec CNT100;
+   2234:  CALL LASER_ON(1600);
+   2235:  A P[1465] 14mm/sec CNT100;
+   2236:  CALL LASER_ON(1600);
+   2237:  L P[1466] 14mm/sec CNT100;
+   2238:  CALL LASER_ON(1600);
+   2239:  A P[1467] 14mm/sec CNT100;
+   2240:  CALL LASER_ON(1600);
+   2241:  A P[1468] 14mm/sec CNT100;
+   2242:  CALL LASER_ON(1600);
+   2243:  A P[1469] 14mm/sec CNT100;
+   2244:  CALL LASER_ON(1600);
+   2245:  A P[1470] 14mm/sec CNT100;
+   2246:  CALL LASER_ON(1600);
+   2247:  A P[1471] 14mm/sec CNT100;
+   2248:  CALL LASER_ON(1600);
+   2249:  L P[1472] 14mm/sec CNT100;
+   2250:  CALL LASER_ON(1600);
+   2251:  A P[1473] 14mm/sec CNT100;
+   2252:  CALL LASER_ON(1600);
+   2253:  A P[1474] 14mm/sec CNT100;
+   2254:  CALL LASER_ON(1600);
+   2255:  A P[1475] 14mm/sec CNT100;
+   2256:  CALL LASER_ON(1600);
+   2257:  A P[1476] 14mm/sec CNT100;
+   2258:  CALL LASER_ON(1600);
+   2259:  A P[1477] 14mm/sec CNT100;
+   2260:  CALL LASER_ON(1600);
+   2261:  L P[1478] 14mm/sec CNT100;
+   2262:  CALL LASER_ON(1600);
+   2263:  A P[1479] 14mm/sec CNT100;
+   2264:  CALL LASER_ON(1600);
+   2265:  A P[1480] 14mm/sec CNT100;
+   2266:  CALL LASER_ON(1600);
+   2267:  A P[1481] 14mm/sec CNT100;
+   2268:  CALL LASER_ON(1600);
+   2269:  A P[1482] 14mm/sec CNT100;
+   2270:  CALL LASER_ON(1600);
+   2271:  A P[1483] 14mm/sec CNT100;
+   2272:  L P[1459] 14mm/sec CNT100;
+   2273:  CALL LASER_OFF;
+   2274:  L P[1508] 14mm/sec FINE;
+   2275:  CALL LASER_ON(1600);
+   2276:  L P[1509] 14mm/sec CNT100;
+   2277:  A P[1485] 14mm/sec CNT100;
+   2278:  A P[1486] 14mm/sec CNT100;
+   2279:  A P[1487] 14mm/sec CNT100;
+   2280:  A P[1488] 14mm/sec CNT100;
+   2281:  A P[1489] 14mm/sec CNT100;
+   2282:  L P[1490] 14mm/sec CNT100;
+   2283:  A P[1491] 14mm/sec CNT100;
+   2284:  A P[1492] 14mm/sec CNT100;
+   2285:  A P[1493] 14mm/sec CNT100;
+   2286:  A P[1494] 14mm/sec CNT100;
+   2287:  A P[1495] 14mm/sec CNT100;
+   2288:  L P[1496] 14mm/sec CNT100;
+   2289:  A P[1497] 14mm/sec CNT100;
+   2290:  A P[1498] 14mm/sec CNT100;
+   2291:  A P[1499] 14mm/sec CNT100;
+   2292:  A P[1500] 14mm/sec CNT100;
+   2293:  A P[1501] 14mm/sec CNT100;
+   2294:  L P[1502] 14mm/sec CNT100;
+   2295:  A P[1503] 14mm/sec CNT100;
+   2296:  A P[1504] 14mm/sec CNT100;
+   2297:  A P[1505] 14mm/sec CNT100;
+   2298:  A P[1506] 14mm/sec CNT100;
+   2299:  A P[1507] 14mm/sec CNT100;
+   2300:  L P[1508] 14mm/sec CNT100;
+   2301:  CALL LASER_OFF;
+   2302:  L P[1511] 14mm/sec FINE;
+   2303:  CALL LASER_ON(1600);
+   2304:  L P[1512] 14mm/sec CNT100;
+   2305:  CALL LASER_ON(1600);
+   2306:  A P[1513] 14mm/sec CNT100;
+   2307:  CALL LASER_ON(1600);
+   2308:  A P[1514] 14mm/sec CNT100;
+   2309:  CALL LASER_ON(1600);
+   2310:  A P[1515] 14mm/sec CNT100;
+   2311:  CALL LASER_ON(1600);
+   2312:  A P[1516] 14mm/sec CNT100;
+   2313:  CALL LASER_ON(1600);
+   2314:  A P[1517] 14mm/sec CNT100;
+   2315:  CALL LASER_ON(1600);
+   2316:  L P[1518] 14mm/sec CNT100;
+   2317:  CALL LASER_ON(1600);
+   2318:  A P[1519] 14mm/sec CNT100;
+   2319:  CALL LASER_ON(1600);
+   2320:  A P[1520] 14mm/sec CNT100;
+   2321:  CALL LASER_ON(1600);
+   2322:  A P[1521] 14mm/sec CNT100;
+   2323:  CALL LASER_ON(1600);
+   2324:  A P[1522] 14mm/sec CNT100;
+   2325:  CALL LASER_ON(1600);
+   2326:  A P[1523] 14mm/sec CNT100;
+   2327:  CALL LASER_ON(1600);
+   2328:  L P[1524] 14mm/sec CNT100;
+   2329:  CALL LASER_ON(1600);
+   2330:  A P[1525] 14mm/sec CNT100;
+   2331:  CALL LASER_ON(1600);
+   2332:  A P[1526] 14mm/sec CNT100;
+   2333:  CALL LASER_ON(1600);
+   2334:  A P[1527] 14mm/sec CNT100;
+   2335:  CALL LASER_ON(1600);
+   2336:  A P[1528] 14mm/sec CNT100;
+   2337:  CALL LASER_ON(1600);
+   2338:  A P[1529] 14mm/sec CNT100;
+   2339:  CALL LASER_ON(1600);
+   2340:  L P[1530] 14mm/sec CNT100;
+   2341:  CALL LASER_ON(1600);
+   2342:  A P[1531] 14mm/sec CNT100;
+   2343:  CALL LASER_ON(1600);
+   2344:  A P[1532] 14mm/sec CNT100;
+   2345:  CALL LASER_ON(1600);
+   2346:  A P[1533] 14mm/sec CNT100;
+   2347:  CALL LASER_ON(1600);
+   2348:  A P[1534] 14mm/sec CNT100;
+   2349:  CALL LASER_ON(1600);
+   2350:  A P[1535] 14mm/sec CNT100;
+   2351:  L P[1511] 14mm/sec CNT100;
+   2352:  CALL LASER_OFF;
+   2353:  L P[1560] 14mm/sec FINE;
+   2354:  CALL LASER_ON(1600);
+   2355:  L P[1561] 14mm/sec CNT100;
+   2356:  A P[1537] 14mm/sec CNT100;
+   2357:  A P[1538] 14mm/sec CNT100;
+   2358:  A P[1539] 14mm/sec CNT100;
+   2359:  A P[1540] 14mm/sec CNT100;
+   2360:  A P[1541] 14mm/sec CNT100;
+   2361:  L P[1542] 14mm/sec CNT100;
+   2362:  A P[1543] 14mm/sec CNT100;
+   2363:  A P[1544] 14mm/sec CNT100;
+   2364:  A P[1545] 14mm/sec CNT100;
+   2365:  A P[1546] 14mm/sec CNT100;
+   2366:  A P[1547] 14mm/sec CNT100;
+   2367:  L P[1548] 14mm/sec CNT100;
+   2368:  A P[1549] 14mm/sec CNT100;
+   2369:  A P[1550] 14mm/sec CNT100;
+   2370:  A P[1551] 14mm/sec CNT100;
+   2371:  A P[1552] 14mm/sec CNT100;
+   2372:  A P[1553] 14mm/sec CNT100;
+   2373:  L P[1554] 14mm/sec CNT100;
+   2374:  A P[1555] 14mm/sec CNT100;
+   2375:  A P[1556] 14mm/sec CNT100;
+   2376:  A P[1557] 14mm/sec CNT100;
+   2377:  A P[1558] 14mm/sec CNT100;
+   2378:  A P[1559] 14mm/sec CNT100;
+   2379:  L P[1560] 14mm/sec CNT100;
+   2380:  CALL LASER_OFF;
+   2381:  L P[1563] 14mm/sec FINE;
+   2382:  CALL LASER_ON(1600);
+   2383:  L P[1564] 14mm/sec CNT100;
+   2384:  CALL LASER_ON(1600);
+   2385:  A P[1565] 14mm/sec CNT100;
+   2386:  CALL LASER_ON(1600);
+   2387:  A P[1566] 14mm/sec CNT100;
+   2388:  CALL LASER_ON(1600);
+   2389:  A P[1567] 14mm/sec CNT100;
+   2390:  CALL LASER_ON(1600);
+   2391:  A P[1568] 14mm/sec CNT100;
+   2392:  CALL LASER_ON(1600);
+   2393:  A P[1569] 14mm/sec CNT100;
+   2394:  CALL LASER_ON(1600);
+   2395:  L P[1570] 14mm/sec CNT100;
+   2396:  CALL LASER_ON(1600);
+   2397:  A P[1571] 14mm/sec CNT100;
+   2398:  CALL LASER_ON(1600);
+   2399:  A P[1572] 14mm/sec CNT100;
+   2400:  CALL LASER_ON(1600);
+   2401:  A P[1573] 14mm/sec CNT100;
+   2402:  CALL LASER_ON(1600);
+   2403:  A P[1574] 14mm/sec CNT100;
+   2404:  CALL LASER_ON(1600);
+   2405:  A P[1575] 14mm/sec CNT100;
+   2406:  CALL LASER_ON(1600);
+   2407:  L P[1576] 14mm/sec CNT100;
+   2408:  CALL LASER_ON(1600);
+   2409:  A P[1577] 14mm/sec CNT100;
+   2410:  CALL LASER_ON(1600);
+   2411:  A P[1578] 14mm/sec CNT100;
+   2412:  CALL LASER_ON(1600);
+   2413:  A P[1579] 14mm/sec CNT100;
+   2414:  CALL LASER_ON(1600);
+   2415:  A P[1580] 14mm/sec CNT100;
+   2416:  CALL LASER_ON(1600);
+   2417:  A P[1581] 14mm/sec CNT100;
+   2418:  CALL LASER_ON(1600);
+   2419:  L P[1582] 14mm/sec CNT100;
+   2420:  CALL LASER_ON(1600);
+   2421:  A P[1583] 14mm/sec CNT100;
+   2422:  CALL LASER_ON(1600);
+   2423:  A P[1584] 14mm/sec CNT100;
+   2424:  CALL LASER_ON(1600);
+   2425:  A P[1585] 14mm/sec CNT100;
+   2426:  CALL LASER_ON(1600);
+   2427:  A P[1586] 14mm/sec CNT100;
+   2428:  CALL LASER_ON(1600);
+   2429:  A P[1587] 14mm/sec CNT100;
+   2430:  L P[1563] 14mm/sec CNT100;
+   2431:  CALL LASER_OFF;
+   2432:  L P[1612] 14mm/sec FINE;
+   2433:  CALL LASER_ON(1600);
+   2434:  L P[1613] 14mm/sec CNT100;
+   2435:  A P[1589] 14mm/sec CNT100;
+   2436:  A P[1590] 14mm/sec CNT100;
+   2437:  A P[1591] 14mm/sec CNT100;
+   2438:  A P[1592] 14mm/sec CNT100;
+   2439:  A P[1593] 14mm/sec CNT100;
+   2440:  L P[1594] 14mm/sec CNT100;
+   2441:  A P[1595] 14mm/sec CNT100;
+   2442:  A P[1596] 14mm/sec CNT100;
+   2443:  A P[1597] 14mm/sec CNT100;
+   2444:  A P[1598] 14mm/sec CNT100;
+   2445:  A P[1599] 14mm/sec CNT100;
+   2446:  L P[1600] 14mm/sec CNT100;
+   2447:  A P[1601] 14mm/sec CNT100;
+   2448:  A P[1602] 14mm/sec CNT100;
+   2449:  A P[1603] 14mm/sec CNT100;
+   2450:  A P[1604] 14mm/sec CNT100;
+   2451:  A P[1605] 14mm/sec CNT100;
+   2452:  L P[1606] 14mm/sec CNT100;
+   2453:  A P[1607] 14mm/sec CNT100;
+   2454:  A P[1608] 14mm/sec CNT100;
+   2455:  A P[1609] 14mm/sec CNT100;
+   2456:  A P[1610] 14mm/sec CNT100;
+   2457:  A P[1611] 14mm/sec CNT100;
+   2458:  L P[1612] 14mm/sec CNT100;
+   2459:  CALL LASER_OFF;
+   2460:  L P[1615] 14mm/sec FINE;
+   2461:  CALL LASER_ON(1600);
+   2462:  L P[1616] 14mm/sec CNT100;
+   2463:  CALL LASER_ON(1600);
+   2464:  A P[1617] 14mm/sec CNT100;
+   2465:  CALL LASER_ON(1600);
+   2466:  A P[1618] 14mm/sec CNT100;
+   2467:  CALL LASER_ON(1600);
+   2468:  A P[1619] 14mm/sec CNT100;
+   2469:  CALL LASER_ON(1600);
+   2470:  A P[1620] 14mm/sec CNT100;
+   2471:  CALL LASER_ON(1600);
+   2472:  A P[1621] 14mm/sec CNT100;
+   2473:  CALL LASER_ON(1600);
+   2474:  L P[1622] 14mm/sec CNT100;
+   2475:  CALL LASER_ON(1600);
+   2476:  A P[1623] 14mm/sec CNT100;
+   2477:  CALL LASER_ON(1600);
+   2478:  A P[1624] 14mm/sec CNT100;
+   2479:  CALL LASER_ON(1600);
+   2480:  A P[1625] 14mm/sec CNT100;
+   2481:  CALL LASER_ON(1600);
+   2482:  A P[1626] 14mm/sec CNT100;
+   2483:  CALL LASER_ON(1600);
+   2484:  A P[1627] 14mm/sec CNT100;
+   2485:  CALL LASER_ON(1600);
+   2486:  L P[1628] 14mm/sec CNT100;
+   2487:  CALL LASER_ON(1600);
+   2488:  A P[1629] 14mm/sec CNT100;
+   2489:  CALL LASER_ON(1600);
+   2490:  A P[1630] 14mm/sec CNT100;
+   2491:  CALL LASER_ON(1600);
+   2492:  A P[1631] 14mm/sec CNT100;
+   2493:  CALL LASER_ON(1600);
+   2494:  A P[1632] 14mm/sec CNT100;
+   2495:  CALL LASER_ON(1600);
+   2496:  A P[1633] 14mm/sec CNT100;
+   2497:  CALL LASER_ON(1600);
+   2498:  L P[1634] 14mm/sec CNT100;
+   2499:  CALL LASER_ON(1600);
+   2500:  A P[1635] 14mm/sec CNT100;
+   2501:  CALL LASER_ON(1600);
+   2502:  A P[1636] 14mm/sec CNT100;
+   2503:  CALL LASER_ON(1600);
+   2504:  A P[1637] 14mm/sec CNT100;
+   2505:  CALL LASER_ON(1600);
+   2506:  A P[1638] 14mm/sec CNT100;
+   2507:  CALL LASER_ON(1600);
+   2508:  A P[1639] 14mm/sec CNT100;
+   2509:  L P[1615] 14mm/sec CNT100;
+   2510:  CALL LASER_OFF;
+   2511:  L P[1664] 14mm/sec FINE;
+   2512:  CALL LASER_ON(1600);
+   2513:  L P[1665] 14mm/sec CNT100;
+   2514:  A P[1641] 14mm/sec CNT100;
+   2515:  A P[1642] 14mm/sec CNT100;
+   2516:  A P[1643] 14mm/sec CNT100;
+   2517:  A P[1644] 14mm/sec CNT100;
+   2518:  A P[1645] 14mm/sec CNT100;
+   2519:  L P[1646] 14mm/sec CNT100;
+   2520:  A P[1647] 14mm/sec CNT100;
+   2521:  A P[1648] 14mm/sec CNT100;
+   2522:  A P[1649] 14mm/sec CNT100;
+   2523:  A P[1650] 14mm/sec CNT100;
+   2524:  A P[1651] 14mm/sec CNT100;
+   2525:  L P[1652] 14mm/sec CNT100;
+   2526:  A P[1653] 14mm/sec CNT100;
+   2527:  A P[1654] 14mm/sec CNT100;
+   2528:  A P[1655] 14mm/sec CNT100;
+   2529:  A P[1656] 14mm/sec CNT100;
+   2530:  A P[1657] 14mm/sec CNT100;
+   2531:  L P[1658] 14mm/sec CNT100;
+   2532:  A P[1659] 14mm/sec CNT100;
+   2533:  A P[1660] 14mm/sec CNT100;
+   2534:  A P[1661] 14mm/sec CNT100;
+   2535:  A P[1662] 14mm/sec CNT100;
+   2536:  A P[1663] 14mm/sec CNT100;
+   2537:  L P[1664] 14mm/sec CNT100;
+   2538:  CALL LASER_OFF;
+   2539:  L P[1667] 14mm/sec FINE;
+   2540:  CALL LASER_ON(1600);
+   2541:  L P[1668] 14mm/sec CNT100;
+   2542:  CALL LASER_ON(1600);
+   2543:  A P[1669] 14mm/sec CNT100;
+   2544:  CALL LASER_ON(1600);
+   2545:  A P[1670] 14mm/sec CNT100;
+   2546:  CALL LASER_ON(1600);
+   2547:  A P[1671] 14mm/sec CNT100;
+   2548:  CALL LASER_ON(1600);
+   2549:  A P[1672] 14mm/sec CNT100;
+   2550:  CALL LASER_ON(1600);
+   2551:  A P[1673] 14mm/sec CNT100;
+   2552:  CALL LASER_ON(1600);
+   2553:  L P[1674] 14mm/sec CNT100;
+   2554:  CALL LASER_ON(1600);
+   2555:  A P[1675] 14mm/sec CNT100;
+   2556:  CALL LASER_ON(1600);
+   2557:  A P[1676] 14mm/sec CNT100;
+   2558:  CALL LASER_ON(1600);
+   2559:  A P[1677] 14mm/sec CNT100;
+   2560:  CALL LASER_ON(1600);
+   2561:  A P[1678] 14mm/sec CNT100;
+   2562:  CALL LASER_ON(1600);
+   2563:  A P[1679] 14mm/sec CNT100;
+   2564:  CALL LASER_ON(1600);
+   2565:  L P[1680] 14mm/sec CNT100;
+   2566:  CALL LASER_ON(1600);
+   2567:  A P[1681] 14mm/sec CNT100;
+   2568:  CALL LASER_ON(1600);
+   2569:  A P[1682] 14mm/sec CNT100;
+   2570:  CALL LASER_ON(1600);
+   2571:  A P[1683] 14mm/sec CNT100;
+   2572:  CALL LASER_ON(1600);
+   2573:  A P[1684] 14mm/sec CNT100;
+   2574:  CALL LASER_ON(1600);
+   2575:  A P[1685] 14mm/sec CNT100;
+   2576:  CALL LASER_ON(1600);
+   2577:  L P[1686] 14mm/sec CNT100;
+   2578:  CALL LASER_ON(1600);
+   2579:  A P[1687] 14mm/sec CNT100;
+   2580:  CALL LASER_ON(1600);
+   2581:  A P[1688] 14mm/sec CNT100;
+   2582:  CALL LASER_ON(1600);
+   2583:  A P[1689] 14mm/sec CNT100;
+   2584:  CALL LASER_ON(1600);
+   2585:  A P[1690] 14mm/sec CNT100;
+   2586:  CALL LASER_ON(1600);
+   2587:  A P[1691] 14mm/sec CNT100;
+   2588:  L P[1667] 14mm/sec CNT100;
+   2589:  CALL LASER_OFF;
+   2590:  L P[1716] 14mm/sec FINE;
+   2591:  CALL LASER_ON(1600);
+   2592:  L P[1717] 14mm/sec CNT100;
+   2593:  A P[1693] 14mm/sec CNT100;
+   2594:  A P[1694] 14mm/sec CNT100;
+   2595:  A P[1695] 14mm/sec CNT100;
+   2596:  A P[1696] 14mm/sec CNT100;
+   2597:  A P[1697] 14mm/sec CNT100;
+   2598:  L P[1698] 14mm/sec CNT100;
+   2599:  A P[1699] 14mm/sec CNT100;
+   2600:  A P[1700] 14mm/sec CNT100;
+   2601:  A P[1701] 14mm/sec CNT100;
+   2602:  A P[1702] 14mm/sec CNT100;
+   2603:  A P[1703] 14mm/sec CNT100;
+   2604:  L P[1704] 14mm/sec CNT100;
+   2605:  A P[1705] 14mm/sec CNT100;
+   2606:  A P[1706] 14mm/sec CNT100;
+   2607:  A P[1707] 14mm/sec CNT100;
+   2608:  A P[1708] 14mm/sec CNT100;
+   2609:  A P[1709] 14mm/sec CNT100;
+   2610:  L P[1710] 14mm/sec CNT100;
+   2611:  A P[1711] 14mm/sec CNT100;
+   2612:  A P[1712] 14mm/sec CNT100;
+   2613:  A P[1713] 14mm/sec CNT100;
+   2614:  A P[1714] 14mm/sec CNT100;
+   2615:  A P[1715] 14mm/sec CNT100;
+   2616:  L P[1716] 14mm/sec CNT100;
+   2617:  CALL LASER_OFF;
+   2618:  L P[1719] 14mm/sec FINE;
+   2619:  CALL LASER_ON(1600);
+   2620:  L P[1720] 14mm/sec CNT100;
+   2621:  CALL LASER_ON(1600);
+   2622:  A P[1721] 14mm/sec CNT100;
+   2623:  CALL LASER_ON(1600);
+   2624:  A P[1722] 14mm/sec CNT100;
+   2625:  CALL LASER_ON(1600);
+   2626:  A P[1723] 14mm/sec CNT100;
+   2627:  CALL LASER_ON(1600);
+   2628:  A P[1724] 14mm/sec CNT100;
+   2629:  CALL LASER_ON(1600);
+   2630:  A P[1725] 14mm/sec CNT100;
+   2631:  CALL LASER_ON(1600);
+   2632:  L P[1726] 14mm/sec CNT100;
+   2633:  CALL LASER_ON(1600);
+   2634:  A P[1727] 14mm/sec CNT100;
+   2635:  CALL LASER_ON(1600);
+   2636:  A P[1728] 14mm/sec CNT100;
+   2637:  CALL LASER_ON(1600);
+   2638:  A P[1729] 14mm/sec CNT100;
+   2639:  CALL LASER_ON(1600);
+   2640:  A P[1730] 14mm/sec CNT100;
+   2641:  CALL LASER_ON(1600);
+   2642:  A P[1731] 14mm/sec CNT100;
+   2643:  CALL LASER_ON(1600);
+   2644:  L P[1732] 14mm/sec CNT100;
+   2645:  CALL LASER_ON(1600);
+   2646:  A P[1733] 14mm/sec CNT100;
+   2647:  CALL LASER_ON(1600);
+   2648:  A P[1734] 14mm/sec CNT100;
+   2649:  CALL LASER_ON(1600);
+   2650:  A P[1735] 14mm/sec CNT100;
+   2651:  CALL LASER_ON(1600);
+   2652:  A P[1736] 14mm/sec CNT100;
+   2653:  CALL LASER_ON(1600);
+   2654:  A P[1737] 14mm/sec CNT100;
+   2655:  CALL LASER_ON(1600);
+   2656:  L P[1738] 14mm/sec CNT100;
+   2657:  CALL LASER_ON(1600);
+   2658:  A P[1739] 14mm/sec CNT100;
+   2659:  CALL LASER_ON(1600);
+   2660:  A P[1740] 14mm/sec CNT100;
+   2661:  CALL LASER_ON(1600);
+   2662:  A P[1741] 14mm/sec CNT100;
+   2663:  CALL LASER_ON(1600);
+   2664:  A P[1742] 14mm/sec CNT100;
+   2665:  CALL LASER_ON(1600);
+   2666:  A P[1743] 14mm/sec CNT100;
+   2667:  L P[1719] 14mm/sec CNT100;
+   2668:  CALL LASER_OFF;
+   2669:  L P[1768] 14mm/sec FINE;
+   2670:  CALL LASER_ON(1600);
+   2671:  L P[1769] 14mm/sec CNT100;
+   2672:  A P[1745] 14mm/sec CNT100;
+   2673:  A P[1746] 14mm/sec CNT100;
+   2674:  A P[1747] 14mm/sec CNT100;
+   2675:  A P[1748] 14mm/sec CNT100;
+   2676:  A P[1749] 14mm/sec CNT100;
+   2677:  L P[1750] 14mm/sec CNT100;
+   2678:  A P[1751] 14mm/sec CNT100;
+   2679:  A P[1752] 14mm/sec CNT100;
+   2680:  A P[1753] 14mm/sec CNT100;
+   2681:  A P[1754] 14mm/sec CNT100;
+   2682:  A P[1755] 14mm/sec CNT100;
+   2683:  L P[1756] 14mm/sec CNT100;
+   2684:  A P[1757] 14mm/sec CNT100;
+   2685:  A P[1758] 14mm/sec CNT100;
+   2686:  A P[1759] 14mm/sec CNT100;
+   2687:  A P[1760] 14mm/sec CNT100;
+   2688:  A P[1761] 14mm/sec CNT100;
+   2689:  L P[1762] 14mm/sec CNT100;
+   2690:  A P[1763] 14mm/sec CNT100;
+   2691:  A P[1764] 14mm/sec CNT100;
+   2692:  A P[1765] 14mm/sec CNT100;
+   2693:  A P[1766] 14mm/sec CNT100;
+   2694:  A P[1767] 14mm/sec CNT100;
+   2695:  L P[1768] 14mm/sec CNT100;
+   2696:  CALL LASER_OFF;
+   2697:  L P[1771] 14mm/sec FINE;
+   2698:  CALL LASER_ON(1600);
+   2699:  L P[1772] 14mm/sec CNT100;
+   2700:  CALL LASER_ON(1600);
+   2701:  A P[1773] 14mm/sec CNT100;
+   2702:  CALL LASER_ON(1600);
+   2703:  A P[1774] 14mm/sec CNT100;
+   2704:  CALL LASER_ON(1600);
+   2705:  A P[1775] 14mm/sec CNT100;
+   2706:  CALL LASER_ON(1600);
+   2707:  A P[1776] 14mm/sec CNT100;
+   2708:  CALL LASER_ON(1600);
+   2709:  A P[1777] 14mm/sec CNT100;
+   2710:  CALL LASER_ON(1600);
+   2711:  L P[1778] 14mm/sec CNT100;
+   2712:  CALL LASER_ON(1600);
+   2713:  A P[1779] 14mm/sec CNT100;
+   2714:  CALL LASER_ON(1600);
+   2715:  A P[1780] 14mm/sec CNT100;
+   2716:  CALL LASER_ON(1600);
+   2717:  A P[1781] 14mm/sec CNT100;
+   2718:  CALL LASER_ON(1600);
+   2719:  A P[1782] 14mm/sec CNT100;
+   2720:  CALL LASER_ON(1600);
+   2721:  A P[1783] 14mm/sec CNT100;
+   2722:  CALL LASER_ON(1600);
+   2723:  L P[1784] 14mm/sec CNT100;
+   2724:  CALL LASER_ON(1600);
+   2725:  A P[1785] 14mm/sec CNT100;
+   2726:  CALL LASER_ON(1600);
+   2727:  A P[1786] 14mm/sec CNT100;
+   2728:  CALL LASER_ON(1600);
+   2729:  A P[1787] 14mm/sec CNT100;
+   2730:  CALL LASER_ON(1600);
+   2731:  A P[1788] 14mm/sec CNT100;
+   2732:  CALL LASER_ON(1600);
+   2733:  A P[1789] 14mm/sec CNT100;
+   2734:  CALL LASER_ON(1600);
+   2735:  L P[1790] 14mm/sec CNT100;
+   2736:  CALL LASER_ON(1600);
+   2737:  A P[1791] 14mm/sec CNT100;
+   2738:  CALL LASER_ON(1600);
+   2739:  A P[1792] 14mm/sec CNT100;
+   2740:  CALL LASER_ON(1600);
+   2741:  A P[1793] 14mm/sec CNT100;
+   2742:  CALL LASER_ON(1600);
+   2743:  A P[1794] 14mm/sec CNT100;
+   2744:  CALL LASER_ON(1600);
+   2745:  A P[1795] 14mm/sec CNT100;
+   2746:  L P[1771] 14mm/sec CNT100;
+   2747:  CALL LASER_OFF;
+   2748:  L P[1820] 14mm/sec FINE;
+   2749:  CALL LASER_ON(1600);
+   2750:  L P[1821] 14mm/sec CNT100;
+   2751:  A P[1797] 14mm/sec CNT100;
+   2752:  A P[1798] 14mm/sec CNT100;
+   2753:  A P[1799] 14mm/sec CNT100;
+   2754:  A P[1800] 14mm/sec CNT100;
+   2755:  A P[1801] 14mm/sec CNT100;
+   2756:  L P[1802] 14mm/sec CNT100;
+   2757:  A P[1803] 14mm/sec CNT100;
+   2758:  A P[1804] 14mm/sec CNT100;
+   2759:  A P[1805] 14mm/sec CNT100;
+   2760:  A P[1806] 14mm/sec CNT100;
+   2761:  A P[1807] 14mm/sec CNT100;
+   2762:  L P[1808] 14mm/sec CNT100;
+   2763:  A P[1809] 14mm/sec CNT100;
+   2764:  A P[1810] 14mm/sec CNT100;
+   2765:  A P[1811] 14mm/sec CNT100;
+   2766:  A P[1812] 14mm/sec CNT100;
+   2767:  A P[1813] 14mm/sec CNT100;
+   2768:  L P[1814] 14mm/sec CNT100;
+   2769:  A P[1815] 14mm/sec CNT100;
+   2770:  A P[1816] 14mm/sec CNT100;
+   2771:  A P[1817] 14mm/sec CNT100;
+   2772:  A P[1818] 14mm/sec CNT100;
+   2773:  A P[1819] 14mm/sec CNT100;
+   2774:  L P[1820] 14mm/sec CNT100;
+   2775:  CALL LASER_OFF;
+   2776:  L P[1823] 14mm/sec FINE;
+   2777:  CALL LASER_ON(1600);
+   2778:  L P[1824] 14mm/sec CNT100;
+   2779:  CALL LASER_ON(1600);
+   2780:  A P[1825] 14mm/sec CNT100;
+   2781:  CALL LASER_ON(1600);
+   2782:  A P[1826] 14mm/sec CNT100;
+   2783:  CALL LASER_ON(1600);
+   2784:  A P[1827] 14mm/sec CNT100;
+   2785:  CALL LASER_ON(1600);
+   2786:  A P[1828] 14mm/sec CNT100;
+   2787:  CALL LASER_ON(1600);
+   2788:  A P[1829] 14mm/sec CNT100;
+   2789:  CALL LASER_ON(1600);
+   2790:  L P[1830] 14mm/sec CNT100;
+   2791:  CALL LASER_ON(1600);
+   2792:  A P[1831] 14mm/sec CNT100;
+   2793:  CALL LASER_ON(1600);
+   2794:  A P[1832] 14mm/sec CNT100;
+   2795:  CALL LASER_ON(1600);
+   2796:  A P[1833] 14mm/sec CNT100;
+   2797:  CALL LASER_ON(1600);
+   2798:  A P[1834] 14mm/sec CNT100;
+   2799:  CALL LASER_ON(1600);
+   2800:  A P[1835] 14mm/sec CNT100;
+   2801:  CALL LASER_ON(1600);
+   2802:  L P[1836] 14mm/sec CNT100;
+   2803:  CALL LASER_ON(1600);
+   2804:  A P[1837] 14mm/sec CNT100;
+   2805:  CALL LASER_ON(1600);
+   2806:  A P[1838] 14mm/sec CNT100;
+   2807:  CALL LASER_ON(1600);
+   2808:  A P[1839] 14mm/sec CNT100;
+   2809:  CALL LASER_ON(1600);
+   2810:  A P[1840] 14mm/sec CNT100;
+   2811:  CALL LASER_ON(1600);
+   2812:  A P[1841] 14mm/sec CNT100;
+   2813:  CALL LASER_ON(1600);
+   2814:  L P[1842] 14mm/sec CNT100;
+   2815:  CALL LASER_ON(1600);
+   2816:  A P[1843] 14mm/sec CNT100;
+   2817:  CALL LASER_ON(1600);
+   2818:  A P[1844] 14mm/sec CNT100;
+   2819:  CALL LASER_ON(1600);
+   2820:  A P[1845] 14mm/sec CNT100;
+   2821:  CALL LASER_ON(1600);
+   2822:  A P[1846] 14mm/sec CNT100;
+   2823:  CALL LASER_ON(1600);
+   2824:  A P[1847] 14mm/sec CNT100;
+   2825:  L P[1823] 14mm/sec CNT100;
+   2826:  CALL LASER_OFF;
+   2827:  L P[1872] 14mm/sec FINE;
+   2828:  CALL LASER_ON(1600);
+   2829:  L P[1873] 14mm/sec CNT100;
+   2830:  A P[1849] 14mm/sec CNT100;
+   2831:  A P[1850] 14mm/sec CNT100;
+   2832:  A P[1851] 14mm/sec CNT100;
+   2833:  A P[1852] 14mm/sec CNT100;
+   2834:  A P[1853] 14mm/sec CNT100;
+   2835:  L P[1854] 14mm/sec CNT100;
+   2836:  A P[1855] 14mm/sec CNT100;
+   2837:  A P[1856] 14mm/sec CNT100;
+   2838:  A P[1857] 14mm/sec CNT100;
+   2839:  A P[1858] 14mm/sec CNT100;
+   2840:  A P[1859] 14mm/sec CNT100;
+   2841:  L P[1860] 14mm/sec CNT100;
+   2842:  A P[1861] 14mm/sec CNT100;
+   2843:  A P[1862] 14mm/sec CNT100;
+   2844:  A P[1863] 14mm/sec CNT100;
+   2845:  A P[1864] 14mm/sec CNT100;
+   2846:  A P[1865] 14mm/sec CNT100;
+   2847:  L P[1866] 14mm/sec CNT100;
+   2848:  A P[1867] 14mm/sec CNT100;
+   2849:  A P[1868] 14mm/sec CNT100;
+   2850:  A P[1869] 14mm/sec CNT100;
+   2851:  A P[1870] 14mm/sec CNT100;
+   2852:  A P[1871] 14mm/sec CNT100;
+   2853:  L P[1872] 14mm/sec CNT100;
+   2854:  CALL LASER_OFF;
+   2855:  L P[1875] 14mm/sec FINE;
+   2856:  CALL LASER_ON(1600);
+   2857:  L P[1876] 14mm/sec CNT100;
+   2858:  CALL LASER_ON(1600);
+   2859:  A P[1877] 14mm/sec CNT100;
+   2860:  CALL LASER_ON(1600);
+   2861:  A P[1878] 14mm/sec CNT100;
+   2862:  CALL LASER_ON(1600);
+   2863:  A P[1879] 14mm/sec CNT100;
+   2864:  CALL LASER_ON(1600);
+   2865:  A P[1880] 14mm/sec CNT100;
+   2866:  CALL LASER_ON(1600);
+   2867:  A P[1881] 14mm/sec CNT100;
+   2868:  CALL LASER_ON(1600);
+   2869:  L P[1882] 14mm/sec CNT100;
+   2870:  CALL LASER_ON(1600);
+   2871:  A P[1883] 14mm/sec CNT100;
+   2872:  CALL LASER_ON(1600);
+   2873:  A P[1884] 14mm/sec CNT100;
+   2874:  CALL LASER_ON(1600);
+   2875:  A P[1885] 14mm/sec CNT100;
+   2876:  CALL LASER_ON(1600);
+   2877:  A P[1886] 14mm/sec CNT100;
+   2878:  CALL LASER_ON(1600);
+   2879:  A P[1887] 14mm/sec CNT100;
+   2880:  CALL LASER_ON(1600);
+   2881:  L P[1888] 14mm/sec CNT100;
+   2882:  CALL LASER_ON(1600);
+   2883:  A P[1889] 14mm/sec CNT100;
+   2884:  CALL LASER_ON(1600);
+   2885:  A P[1890] 14mm/sec CNT100;
+   2886:  CALL LASER_ON(1600);
+   2887:  A P[1891] 14mm/sec CNT100;
+   2888:  CALL LASER_ON(1600);
+   2889:  A P[1892] 14mm/sec CNT100;
+   2890:  CALL LASER_ON(1600);
+   2891:  A P[1893] 14mm/sec CNT100;
+   2892:  CALL LASER_ON(1600);
+   2893:  L P[1894] 14mm/sec CNT100;
+   2894:  CALL LASER_ON(1600);
+   2895:  A P[1895] 14mm/sec CNT100;
+   2896:  CALL LASER_ON(1600);
+   2897:  A P[1896] 14mm/sec CNT100;
+   2898:  CALL LASER_ON(1600);
+   2899:  A P[1897] 14mm/sec CNT100;
+   2900:  CALL LASER_ON(1600);
+   2901:  A P[1898] 14mm/sec CNT100;
+   2902:  CALL LASER_ON(1600);
+   2903:  A P[1899] 14mm/sec CNT100;
+   2904:  L P[1875] 14mm/sec CNT100;
+   2905:  CALL LASER_OFF;
+   2906:  L P[1924] 14mm/sec FINE;
+   2907:  CALL LASER_ON(1600);
+   2908:  L P[1925] 14mm/sec CNT100;
+   2909:  A P[1901] 14mm/sec CNT100;
+   2910:  A P[1902] 14mm/sec CNT100;
+   2911:  A P[1903] 14mm/sec CNT100;
+   2912:  A P[1904] 14mm/sec CNT100;
+   2913:  A P[1905] 14mm/sec CNT100;
+   2914:  L P[1906] 14mm/sec CNT100;
+   2915:  A P[1907] 14mm/sec CNT100;
+   2916:  A P[1908] 14mm/sec CNT100;
+   2917:  A P[1909] 14mm/sec CNT100;
+   2918:  A P[1910] 14mm/sec CNT100;
+   2919:  A P[1911] 14mm/sec CNT100;
+   2920:  L P[1912] 14mm/sec CNT100;
+   2921:  A P[1913] 14mm/sec CNT100;
+   2922:  A P[1914] 14mm/sec CNT100;
+   2923:  A P[1915] 14mm/sec CNT100;
+   2924:  A P[1916] 14mm/sec CNT100;
+   2925:  A P[1917] 14mm/sec CNT100;
+   2926:  L P[1918] 14mm/sec CNT100;
+   2927:  A P[1919] 14mm/sec CNT100;
+   2928:  A P[1920] 14mm/sec CNT100;
+   2929:  A P[1921] 14mm/sec CNT100;
+   2930:  A P[1922] 14mm/sec CNT100;
+   2931:  A P[1923] 14mm/sec CNT100;
+   2932:  L P[1924] 14mm/sec CNT100;
+   2933:  CALL LASER_OFF;
+   2934:  L P[1927] 14mm/sec FINE;
+   2935:  CALL LASER_ON(1600);
+   2936:  L P[1928] 14mm/sec CNT100;
+   2937:  CALL LASER_ON(1600);
+   2938:  A P[1929] 14mm/sec CNT100;
+   2939:  CALL LASER_ON(1600);
+   2940:  A P[1930] 14mm/sec CNT100;
+   2941:  CALL LASER_ON(1600);
+   2942:  A P[1931] 14mm/sec CNT100;
+   2943:  CALL LASER_ON(1600);
+   2944:  A P[1932] 14mm/sec CNT100;
+   2945:  CALL LASER_ON(1600);
+   2946:  A P[1933] 14mm/sec CNT100;
+   2947:  CALL LASER_ON(1600);
+   2948:  L P[1934] 14mm/sec CNT100;
+   2949:  CALL LASER_ON(1600);
+   2950:  A P[1935] 14mm/sec CNT100;
+   2951:  CALL LASER_ON(1600);
+   2952:  A P[1936] 14mm/sec CNT100;
+   2953:  CALL LASER_ON(1600);
+   2954:  A P[1937] 14mm/sec CNT100;
+   2955:  CALL LASER_ON(1600);
+   2956:  A P[1938] 14mm/sec CNT100;
+   2957:  CALL LASER_ON(1600);
+   2958:  A P[1939] 14mm/sec CNT100;
+   2959:  CALL LASER_ON(1600);
+   2960:  L P[1940] 14mm/sec CNT100;
+   2961:  CALL LASER_ON(1600);
+   2962:  A P[1941] 14mm/sec CNT100;
+   2963:  CALL LASER_ON(1600);
+   2964:  A P[1942] 14mm/sec CNT100;
+   2965:  CALL LASER_ON(1600);
+   2966:  A P[1943] 14mm/sec CNT100;
+   2967:  CALL LASER_ON(1600);
+   2968:  A P[1944] 14mm/sec CNT100;
+   2969:  CALL LASER_ON(1600);
+   2970:  A P[1945] 14mm/sec CNT100;
+   2971:  CALL LASER_ON(1600);
+   2972:  L P[1946] 14mm/sec CNT100;
+   2973:  CALL LASER_ON(1600);
+   2974:  A P[1947] 14mm/sec CNT100;
+   2975:  CALL LASER_ON(1600);
+   2976:  A P[1948] 14mm/sec CNT100;
+   2977:  CALL LASER_ON(1600);
+   2978:  A P[1949] 14mm/sec CNT100;
+   2979:  CALL LASER_ON(1600);
+   2980:  A P[1950] 14mm/sec CNT100;
+   2981:  CALL LASER_ON(1600);
+   2982:  A P[1951] 14mm/sec CNT100;
+   2983:  L P[1927] 14mm/sec CNT100;
+   2984:  CALL LASER_OFF;
+   2985:  L P[1976] 14mm/sec FINE;
+   2986:  CALL LASER_ON(1600);
+   2987:  L P[1977] 14mm/sec CNT100;
+   2988:  A P[1953] 14mm/sec CNT100;
+   2989:  A P[1954] 14mm/sec CNT100;
+   2990:  A P[1955] 14mm/sec CNT100;
+   2991:  A P[1956] 14mm/sec CNT100;
+   2992:  A P[1957] 14mm/sec CNT100;
+   2993:  L P[1958] 14mm/sec CNT100;
+   2994:  A P[1959] 14mm/sec CNT100;
+   2995:  A P[1960] 14mm/sec CNT100;
+   2996:  A P[1961] 14mm/sec CNT100;
+   2997:  A P[1962] 14mm/sec CNT100;
+   2998:  A P[1963] 14mm/sec CNT100;
+   2999:  L P[1964] 14mm/sec CNT100;
+   3000:  A P[1965] 14mm/sec CNT100;
+   3001:  A P[1966] 14mm/sec CNT100;
+   3002:  A P[1967] 14mm/sec CNT100;
+   3003:  A P[1968] 14mm/sec CNT100;
+   3004:  A P[1969] 14mm/sec CNT100;
+   3005:  L P[1970] 14mm/sec CNT100;
+   3006:  A P[1971] 14mm/sec CNT100;
+   3007:  A P[1972] 14mm/sec CNT100;
+   3008:  A P[1973] 14mm/sec CNT100;
+   3009:  A P[1974] 14mm/sec CNT100;
+   3010:  A P[1975] 14mm/sec CNT100;
+   3011:  L P[1976] 14mm/sec CNT100;
+   3012:  CALL LASER_OFF;
+   3013:  L P[1979] 14mm/sec FINE;
+   3014:  CALL LASER_ON(1600);
+   3015:  L P[1980] 14mm/sec CNT100;
+   3016:  CALL LASER_ON(1600);
+   3017:  A P[1981] 14mm/sec CNT100;
+   3018:  CALL LASER_ON(1600);
+   3019:  A P[1982] 14mm/sec CNT100;
+   3020:  CALL LASER_ON(1600);
+   3021:  A P[1983] 14mm/sec CNT100;
+   3022:  CALL LASER_ON(1600);
+   3023:  A P[1984] 14mm/sec CNT100;
+   3024:  CALL LASER_ON(1600);
+   3025:  A P[1985] 14mm/sec CNT100;
+   3026:  CALL LASER_ON(1600);
+   3027:  L P[1986] 14mm/sec CNT100;
+   3028:  CALL LASER_ON(1600);
+   3029:  A P[1987] 14mm/sec CNT100;
+   3030:  CALL LASER_ON(1600);
+   3031:  A P[1988] 14mm/sec CNT100;
+   3032:  CALL LASER_ON(1600);
+   3033:  A P[1989] 14mm/sec CNT100;
+   3034:  CALL LASER_ON(1600);
+   3035:  A P[1990] 14mm/sec CNT100;
+   3036:  CALL LASER_ON(1600);
+   3037:  A P[1991] 14mm/sec CNT100;
+   3038:  CALL LASER_ON(1600);
+   3039:  L P[1992] 14mm/sec CNT100;
+   3040:  CALL LASER_ON(1600);
+   3041:  A P[1993] 14mm/sec CNT100;
+   3042:  CALL LASER_ON(1600);
+   3043:  A P[1994] 14mm/sec CNT100;
+   3044:  CALL LASER_ON(1600);
+   3045:  A P[1995] 14mm/sec CNT100;
+   3046:  CALL LASER_ON(1600);
+   3047:  A P[1996] 14mm/sec CNT100;
+   3048:  CALL LASER_ON(1600);
+   3049:  A P[1997] 14mm/sec CNT100;
+   3050:  CALL LASER_ON(1600);
+   3051:  L P[1998] 14mm/sec CNT100;
+   3052:  CALL LASER_ON(1600);
+   3053:  A P[1999] 14mm/sec CNT100;
+   3054:  CALL LASER_ON(1600);
+   3055:  A P[2000] 14mm/sec CNT100;
+   3056:  CALL LASER_ON(1600);
+   3057:  A P[2001] 14mm/sec CNT100;
+   3058:  CALL LASER_ON(1600);
+   3059:  A P[2002] 14mm/sec CNT100;
+   3060:  CALL LASER_ON(1600);
+   3061:  A P[2003] 14mm/sec CNT100;
+   3062:  L P[1979] 14mm/sec CNT100;
+   3063:  CALL LASER_OFF;
+   3064:  L P[2028] 14mm/sec FINE;
+   3065:  CALL LASER_ON(1600);
+   3066:  L P[2029] 14mm/sec CNT100;
+   3067:  A P[2005] 14mm/sec CNT100;
+   3068:  A P[2006] 14mm/sec CNT100;
+   3069:  A P[2007] 14mm/sec CNT100;
+   3070:  A P[2008] 14mm/sec CNT100;
+   3071:  A P[2009] 14mm/sec CNT100;
+   3072:  L P[2010] 14mm/sec CNT100;
+   3073:  A P[2011] 14mm/sec CNT100;
+   3074:  A P[2012] 14mm/sec CNT100;
+   3075:  A P[2013] 14mm/sec CNT100;
+   3076:  A P[2014] 14mm/sec CNT100;
+   3077:  A P[2015] 14mm/sec CNT100;
+   3078:  L P[2016] 14mm/sec CNT100;
+   3079:  A P[2017] 14mm/sec CNT100;
+   3080:  A P[2018] 14mm/sec CNT100;
+   3081:  A P[2019] 14mm/sec CNT100;
+   3082:  A P[2020] 14mm/sec CNT100;
+   3083:  A P[2021] 14mm/sec CNT100;
+   3084:  L P[2022] 14mm/sec CNT100;
+   3085:  A P[2023] 14mm/sec CNT100;
+   3086:  A P[2024] 14mm/sec CNT100;
+   3087:  A P[2025] 14mm/sec CNT100;
+   3088:  A P[2026] 14mm/sec CNT100;
+   3089:  A P[2027] 14mm/sec CNT100;
+   3090:  L P[2028] 14mm/sec CNT100;
+   3091:  CALL LASER_OFF;
+   3092:  L P[2031] 14mm/sec FINE;
+   3093:  CALL LASER_ON(1600);
+   3094:  L P[2032] 14mm/sec CNT100;
+   3095:  CALL LASER_ON(1600);
+   3096:  A P[2033] 14mm/sec CNT100;
+   3097:  CALL LASER_ON(1600);
+   3098:  A P[2034] 14mm/sec CNT100;
+   3099:  CALL LASER_ON(1600);
+   3100:  A P[2035] 14mm/sec CNT100;
+   3101:  CALL LASER_ON(1600);
+   3102:  A P[2036] 14mm/sec CNT100;
+   3103:  CALL LASER_ON(1600);
+   3104:  A P[2037] 14mm/sec CNT100;
+   3105:  CALL LASER_ON(1600);
+   3106:  L P[2038] 14mm/sec CNT100;
+   3107:  CALL LASER_ON(1600);
+   3108:  A P[2039] 14mm/sec CNT100;
+   3109:  CALL LASER_ON(1600);
+   3110:  A P[2040] 14mm/sec CNT100;
+   3111:  CALL LASER_ON(1600);
+   3112:  A P[2041] 14mm/sec CNT100;
+   3113:  CALL LASER_ON(1600);
+   3114:  A P[2042] 14mm/sec CNT100;
+   3115:  CALL LASER_ON(1600);
+   3116:  A P[2043] 14mm/sec CNT100;
+   3117:  CALL LASER_ON(1600);
+   3118:  L P[2044] 14mm/sec CNT100;
+   3119:  CALL LASER_ON(1600);
+   3120:  A P[2045] 14mm/sec CNT100;
+   3121:  CALL LASER_ON(1600);
+   3122:  A P[2046] 14mm/sec CNT100;
+   3123:  CALL LASER_ON(1600);
+   3124:  A P[2047] 14mm/sec CNT100;
+   3125:  CALL LASER_ON(1600);
+   3126:  A P[2048] 14mm/sec CNT100;
+   3127:  CALL LASER_ON(1600);
+   3128:  A P[2049] 14mm/sec CNT100;
+   3129:  CALL LASER_ON(1600);
+   3130:  L P[2050] 14mm/sec CNT100;
+   3131:  CALL LASER_ON(1600);
+   3132:  A P[2051] 14mm/sec CNT100;
+   3133:  CALL LASER_ON(1600);
+   3134:  A P[2052] 14mm/sec CNT100;
+   3135:  CALL LASER_ON(1600);
+   3136:  A P[2053] 14mm/sec CNT100;
+   3137:  CALL LASER_ON(1600);
+   3138:  A P[2054] 14mm/sec CNT100;
+   3139:  CALL LASER_ON(1600);
+   3140:  A P[2055] 14mm/sec CNT100;
+   3141:  L P[2031] 14mm/sec CNT100;
+   3142:  CALL LASER_OFF;
+   3143:  L P[2080] 14mm/sec FINE;
+   3144:  CALL LASER_ON(1600);
+   3145:  L P[2081] 14mm/sec CNT100;
+   3146:  A P[2057] 14mm/sec CNT100;
+   3147:  A P[2058] 14mm/sec CNT100;
+   3148:  A P[2059] 14mm/sec CNT100;
+   3149:  A P[2060] 14mm/sec CNT100;
+   3150:  A P[2061] 14mm/sec CNT100;
+   3151:  L P[2062] 14mm/sec CNT100;
+   3152:  A P[2063] 14mm/sec CNT100;
+   3153:  A P[2064] 14mm/sec CNT100;
+   3154:  A P[2065] 14mm/sec CNT100;
+   3155:  A P[2066] 14mm/sec CNT100;
+   3156:  A P[2067] 14mm/sec CNT100;
+   3157:  L P[2068] 14mm/sec CNT100;
+   3158:  A P[2069] 14mm/sec CNT100;
+   3159:  A P[2070] 14mm/sec CNT100;
+   3160:  A P[2071] 14mm/sec CNT100;
+   3161:  A P[2072] 14mm/sec CNT100;
+   3162:  A P[2073] 14mm/sec CNT100;
+   3163:  L P[2074] 14mm/sec CNT100;
+   3164:  A P[2075] 14mm/sec CNT100;
+   3165:  A P[2076] 14mm/sec CNT100;
+   3166:  A P[2077] 14mm/sec CNT100;
+   3167:  A P[2078] 14mm/sec CNT100;
+   3168:  A P[2079] 14mm/sec CNT100;
+   3169:  L P[2080] 14mm/sec CNT100;
+   3170:  CALL LASER_OFF;
+   3171:  L P[2083] 14mm/sec FINE;
+   3172:  CALL LASER_ON(1600);
+   3173:  L P[2084] 14mm/sec CNT100;
+   3174:  CALL LASER_ON(1600);
+   3175:  A P[2085] 14mm/sec CNT100;
+   3176:  CALL LASER_ON(1600);
+   3177:  A P[2086] 14mm/sec CNT100;
+   3178:  CALL LASER_ON(1600);
+   3179:  A P[2087] 14mm/sec CNT100;
+   3180:  CALL LASER_ON(1600);
+   3181:  A P[2088] 14mm/sec CNT100;
+   3182:  CALL LASER_ON(1600);
+   3183:  A P[2089] 14mm/sec CNT100;
+   3184:  CALL LASER_ON(1600);
+   3185:  L P[2090] 14mm/sec CNT100;
+   3186:  CALL LASER_ON(1600);
+   3187:  A P[2091] 14mm/sec CNT100;
+   3188:  CALL LASER_ON(1600);
+   3189:  A P[2092] 14mm/sec CNT100;
+   3190:  CALL LASER_ON(1600);
+   3191:  A P[2093] 14mm/sec CNT100;
+   3192:  CALL LASER_ON(1600);
+   3193:  A P[2094] 14mm/sec CNT100;
+   3194:  CALL LASER_ON(1600);
+   3195:  A P[2095] 14mm/sec CNT100;
+   3196:  CALL LASER_ON(1600);
+   3197:  L P[2096] 14mm/sec CNT100;
+   3198:  CALL LASER_ON(1600);
+   3199:  A P[2097] 14mm/sec CNT100;
+   3200:  CALL LASER_ON(1600);
+   3201:  A P[2098] 14mm/sec CNT100;
+   3202:  CALL LASER_ON(1600);
+   3203:  A P[2099] 14mm/sec CNT100;
+   3204:  CALL LASER_ON(1600);
+   3205:  A P[2100] 14mm/sec CNT100;
+   3206:  CALL LASER_ON(1600);
+   3207:  A P[2101] 14mm/sec CNT100;
+   3208:  CALL LASER_ON(1600);
+   3209:  L P[2102] 14mm/sec CNT100;
+   3210:  CALL LASER_ON(1600);
+   3211:  A P[2103] 14mm/sec CNT100;
+   3212:  CALL LASER_ON(1600);
+   3213:  A P[2104] 14mm/sec CNT100;
+   3214:  CALL LASER_ON(1600);
+   3215:  A P[2105] 14mm/sec CNT100;
+   3216:  CALL LASER_ON(1600);
+   3217:  A P[2106] 14mm/sec CNT100;
+   3218:  CALL LASER_ON(1600);
+   3219:  A P[2107] 14mm/sec CNT100;
+   3220:  L P[2083] 14mm/sec CNT100;
+   3221:  CALL LASER_OFF;
+   3222:  L P[2132] 14mm/sec FINE;
+   3223:  CALL LASER_ON(1600);
+   3224:  L P[2133] 14mm/sec CNT100;
+   3225:  A P[2109] 14mm/sec CNT100;
+   3226:  A P[2110] 14mm/sec CNT100;
+   3227:  A P[2111] 14mm/sec CNT100;
+   3228:  A P[2112] 14mm/sec CNT100;
+   3229:  A P[2113] 14mm/sec CNT100;
+   3230:  L P[2114] 14mm/sec CNT100;
+   3231:  A P[2115] 14mm/sec CNT100;
+   3232:  A P[2116] 14mm/sec CNT100;
+   3233:  A P[2117] 14mm/sec CNT100;
+   3234:  A P[2118] 14mm/sec CNT100;
+   3235:  A P[2119] 14mm/sec CNT100;
+   3236:  L P[2120] 14mm/sec CNT100;
+   3237:  A P[2121] 14mm/sec CNT100;
+   3238:  A P[2122] 14mm/sec CNT100;
+   3239:  A P[2123] 14mm/sec CNT100;
+   3240:  A P[2124] 14mm/sec CNT100;
+   3241:  A P[2125] 14mm/sec CNT100;
+   3242:  L P[2126] 14mm/sec CNT100;
+   3243:  A P[2127] 14mm/sec CNT100;
+   3244:  A P[2128] 14mm/sec CNT100;
+   3245:  A P[2129] 14mm/sec CNT100;
+   3246:  A P[2130] 14mm/sec CNT100;
+   3247:  A P[2131] 14mm/sec CNT100;
+   3248:  L P[2132] 14mm/sec CNT100;
+   3249:  CALL LASER_OFF;
+   3250:  L P[2135] 14mm/sec FINE;
+   3251:  CALL LASER_ON(1600);
+   3252:  L P[2136] 14mm/sec CNT100;
+   3253:  CALL LASER_ON(1600);
+   3254:  A P[2137] 14mm/sec CNT100;
+   3255:  CALL LASER_ON(1600);
+   3256:  A P[2138] 14mm/sec CNT100;
+   3257:  CALL LASER_ON(1600);
+   3258:  A P[2139] 14mm/sec CNT100;
+   3259:  CALL LASER_ON(1600);
+   3260:  A P[2140] 14mm/sec CNT100;
+   3261:  CALL LASER_ON(1600);
+   3262:  A P[2141] 14mm/sec CNT100;
+   3263:  CALL LASER_ON(1600);
+   3264:  L P[2142] 14mm/sec CNT100;
+   3265:  CALL LASER_ON(1600);
+   3266:  A P[2143] 14mm/sec CNT100;
+   3267:  CALL LASER_ON(1600);
+   3268:  A P[2144] 14mm/sec CNT100;
+   3269:  CALL LASER_ON(1600);
+   3270:  A P[2145] 14mm/sec CNT100;
+   3271:  CALL LASER_ON(1600);
+   3272:  A P[2146] 14mm/sec CNT100;
+   3273:  CALL LASER_ON(1600);
+   3274:  A P[2147] 14mm/sec CNT100;
+   3275:  CALL LASER_ON(1600);
+   3276:  L P[2148] 14mm/sec CNT100;
+   3277:  CALL LASER_ON(1600);
+   3278:  A P[2149] 14mm/sec CNT100;
+   3279:  CALL LASER_ON(1600);
+   3280:  A P[2150] 14mm/sec CNT100;
+   3281:  CALL LASER_ON(1600);
+   3282:  A P[2151] 14mm/sec CNT100;
+   3283:  CALL LASER_ON(1600);
+   3284:  A P[2152] 14mm/sec CNT100;
+   3285:  CALL LASER_ON(1600);
+   3286:  A P[2153] 14mm/sec CNT100;
+   3287:  CALL LASER_ON(1600);
+   3288:  L P[2154] 14mm/sec CNT100;
+   3289:  CALL LASER_ON(1600);
+   3290:  A P[2155] 14mm/sec CNT100;
+   3291:  CALL LASER_ON(1600);
+   3292:  A P[2156] 14mm/sec CNT100;
+   3293:  CALL LASER_ON(1600);
+   3294:  A P[2157] 14mm/sec CNT100;
+   3295:  CALL LASER_ON(1600);
+   3296:  A P[2158] 14mm/sec CNT100;
+   3297:  CALL LASER_ON(1600);
+   3298:  A P[2159] 14mm/sec CNT100;
+   3299:  L P[2135] 14mm/sec CNT100;
+   3300:  CALL LASER_OFF;
+   3301:  L P[2184] 14mm/sec FINE;
+   3302:  CALL LASER_ON(1600);
+   3303:  L P[2185] 14mm/sec CNT100;
+   3304:  A P[2161] 14mm/sec CNT100;
+   3305:  A P[2162] 14mm/sec CNT100;
+   3306:  A P[2163] 14mm/sec CNT100;
+   3307:  A P[2164] 14mm/sec CNT100;
+   3308:  A P[2165] 14mm/sec CNT100;
+   3309:  L P[2166] 14mm/sec CNT100;
+   3310:  A P[2167] 14mm/sec CNT100;
+   3311:  A P[2168] 14mm/sec CNT100;
+   3312:  A P[2169] 14mm/sec CNT100;
+   3313:  A P[2170] 14mm/sec CNT100;
+   3314:  A P[2171] 14mm/sec CNT100;
+   3315:  L P[2172] 14mm/sec CNT100;
+   3316:  A P[2173] 14mm/sec CNT100;
+   3317:  A P[2174] 14mm/sec CNT100;
+   3318:  A P[2175] 14mm/sec CNT100;
+   3319:  A P[2176] 14mm/sec CNT100;
+   3320:  A P[2177] 14mm/sec CNT100;
+   3321:  L P[2178] 14mm/sec CNT100;
+   3322:  A P[2179] 14mm/sec CNT100;
+   3323:  A P[2180] 14mm/sec CNT100;
+   3324:  A P[2181] 14mm/sec CNT100;
+   3325:  A P[2182] 14mm/sec CNT100;
+   3326:  A P[2183] 14mm/sec CNT100;
+   3327:  L P[2184] 14mm/sec CNT100;
+   3328:  CALL LASER_OFF;
+   3329:  L P[2187] 14mm/sec FINE;
+   3330:  CALL LASER_ON(1600);
+   3331:  L P[2188] 14mm/sec CNT100;
+   3332:  CALL LASER_ON(1600);
+   3333:  A P[2189] 14mm/sec CNT100;
+   3334:  CALL LASER_ON(1600);
+   3335:  A P[2190] 14mm/sec CNT100;
+   3336:  CALL LASER_ON(1600);
+   3337:  A P[2191] 14mm/sec CNT100;
+   3338:  CALL LASER_ON(1600);
+   3339:  A P[2192] 14mm/sec CNT100;
+   3340:  CALL LASER_ON(1600);
+   3341:  A P[2193] 14mm/sec CNT100;
+   3342:  CALL LASER_ON(1600);
+   3343:  L P[2194] 14mm/sec CNT100;
+   3344:  CALL LASER_ON(1600);
+   3345:  A P[2195] 14mm/sec CNT100;
+   3346:  CALL LASER_ON(1600);
+   3347:  A P[2196] 14mm/sec CNT100;
+   3348:  CALL LASER_ON(1600);
+   3349:  A P[2197] 14mm/sec CNT100;
+   3350:  CALL LASER_ON(1600);
+   3351:  A P[2198] 14mm/sec CNT100;
+   3352:  CALL LASER_ON(1600);
+   3353:  A P[2199] 14mm/sec CNT100;
+   3354:  CALL LASER_ON(1600);
+   3355:  L P[2200] 14mm/sec CNT100;
+   3356:  CALL LASER_ON(1600);
+   3357:  A P[2201] 14mm/sec CNT100;
+   3358:  CALL LASER_ON(1600);
+   3359:  A P[2202] 14mm/sec CNT100;
+   3360:  CALL LASER_ON(1600);
+   3361:  A P[2203] 14mm/sec CNT100;
+   3362:  CALL LASER_ON(1600);
+   3363:  A P[2204] 14mm/sec CNT100;
+   3364:  CALL LASER_ON(1600);
+   3365:  A P[2205] 14mm/sec CNT100;
+   3366:  CALL LASER_ON(1600);
+   3367:  L P[2206] 14mm/sec CNT100;
+   3368:  CALL LASER_ON(1600);
+   3369:  A P[2207] 14mm/sec CNT100;
+   3370:  CALL LASER_ON(1600);
+   3371:  A P[2208] 14mm/sec CNT100;
+   3372:  CALL LASER_ON(1600);
+   3373:  A P[2209] 14mm/sec CNT100;
+   3374:  CALL LASER_ON(1600);
+   3375:  A P[2210] 14mm/sec CNT100;
+   3376:  CALL LASER_ON(1600);
+   3377:  A P[2211] 14mm/sec CNT100;
+   3378:  L P[2187] 14mm/sec CNT100;
+   3379:  CALL LASER_OFF;
+   3380:  L P[2236] 14mm/sec FINE;
+   3381:  CALL LASER_ON(1600);
+   3382:  L P[2237] 14mm/sec CNT100;
+   3383:  A P[2213] 14mm/sec CNT100;
+   3384:  A P[2214] 14mm/sec CNT100;
+   3385:  A P[2215] 14mm/sec CNT100;
+   3386:  A P[2216] 14mm/sec CNT100;
+   3387:  A P[2217] 14mm/sec CNT100;
+   3388:  L P[2218] 14mm/sec CNT100;
+   3389:  A P[2219] 14mm/sec CNT100;
+   3390:  A P[2220] 14mm/sec CNT100;
+   3391:  A P[2221] 14mm/sec CNT100;
+   3392:  A P[2222] 14mm/sec CNT100;
+   3393:  A P[2223] 14mm/sec CNT100;
+   3394:  L P[2224] 14mm/sec CNT100;
+   3395:  A P[2225] 14mm/sec CNT100;
+   3396:  A P[2226] 14mm/sec CNT100;
+   3397:  A P[2227] 14mm/sec CNT100;
+   3398:  A P[2228] 14mm/sec CNT100;
+   3399:  A P[2229] 14mm/sec CNT100;
+   3400:  L P[2230] 14mm/sec CNT100;
+   3401:  A P[2231] 14mm/sec CNT100;
+   3402:  A P[2232] 14mm/sec CNT100;
+   3403:  A P[2233] 14mm/sec CNT100;
+   3404:  A P[2234] 14mm/sec CNT100;
+   3405:  A P[2235] 14mm/sec CNT100;
+   3406:  L P[2236] 14mm/sec CNT100;
+   3407:  CALL LASER_OFF;
+   3408:  L P[2239] 14mm/sec FINE;
+   3409:  CALL LASER_ON(1600);
+   3410:  L P[2240] 14mm/sec CNT100;
+   3411:  CALL LASER_ON(1600);
+   3412:  A P[2241] 14mm/sec CNT100;
+   3413:  CALL LASER_ON(1600);
+   3414:  A P[2242] 14mm/sec CNT100;
+   3415:  CALL LASER_ON(1600);
+   3416:  A P[2243] 14mm/sec CNT100;
+   3417:  CALL LASER_ON(1600);
+   3418:  A P[2244] 14mm/sec CNT100;
+   3419:  CALL LASER_ON(1600);
+   3420:  A P[2245] 14mm/sec CNT100;
+   3421:  CALL LASER_ON(1600);
+   3422:  L P[2246] 14mm/sec CNT100;
+   3423:  CALL LASER_ON(1600);
+   3424:  A P[2247] 14mm/sec CNT100;
+   3425:  CALL LASER_ON(1600);
+   3426:  A P[2248] 14mm/sec CNT100;
+   3427:  CALL LASER_ON(1600);
+   3428:  A P[2249] 14mm/sec CNT100;
+   3429:  CALL LASER_ON(1600);
+   3430:  A P[2250] 14mm/sec CNT100;
+   3431:  CALL LASER_ON(1600);
+   3432:  A P[2251] 14mm/sec CNT100;
+   3433:  CALL LASER_ON(1600);
+   3434:  L P[2252] 14mm/sec CNT100;
+   3435:  CALL LASER_ON(1600);
+   3436:  A P[2253] 14mm/sec CNT100;
+   3437:  CALL LASER_ON(1600);
+   3438:  A P[2254] 14mm/sec CNT100;
+   3439:  CALL LASER_ON(1600);
+   3440:  A P[2255] 14mm/sec CNT100;
+   3441:  CALL LASER_ON(1600);
+   3442:  A P[2256] 14mm/sec CNT100;
+   3443:  CALL LASER_ON(1600);
+   3444:  A P[2257] 14mm/sec CNT100;
+   3445:  CALL LASER_ON(1600);
+   3446:  L P[2258] 14mm/sec CNT100;
+   3447:  CALL LASER_ON(1600);
+   3448:  A P[2259] 14mm/sec CNT100;
+   3449:  CALL LASER_ON(1600);
+   3450:  A P[2260] 14mm/sec CNT100;
+   3451:  CALL LASER_ON(1600);
+   3452:  A P[2261] 14mm/sec CNT100;
+   3453:  CALL LASER_ON(1600);
+   3454:  A P[2262] 14mm/sec CNT100;
+   3455:  CALL LASER_ON(1600);
+   3456:  A P[2263] 14mm/sec CNT100;
+   3457:  L P[2239] 14mm/sec CNT100;
+   3458:  CALL LASER_OFF;
+   3459:  L P[2288] 14mm/sec FINE;
+   3460:  CALL LASER_ON(1600);
+   3461:  L P[2289] 14mm/sec CNT100;
+   3462:  A P[2265] 14mm/sec CNT100;
+   3463:  A P[2266] 14mm/sec CNT100;
+   3464:  A P[2267] 14mm/sec CNT100;
+   3465:  A P[2268] 14mm/sec CNT100;
+   3466:  A P[2269] 14mm/sec CNT100;
+   3467:  L P[2270] 14mm/sec CNT100;
+   3468:  A P[2271] 14mm/sec CNT100;
+   3469:  A P[2272] 14mm/sec CNT100;
+   3470:  A P[2273] 14mm/sec CNT100;
+   3471:  A P[2274] 14mm/sec CNT100;
+   3472:  A P[2275] 14mm/sec CNT100;
+   3473:  L P[2276] 14mm/sec CNT100;
+   3474:  A P[2277] 14mm/sec CNT100;
+   3475:  A P[2278] 14mm/sec CNT100;
+   3476:  A P[2279] 14mm/sec CNT100;
+   3477:  A P[2280] 14mm/sec CNT100;
+   3478:  A P[2281] 14mm/sec CNT100;
+   3479:  L P[2282] 14mm/sec CNT100;
+   3480:  A P[2283] 14mm/sec CNT100;
+   3481:  A P[2284] 14mm/sec CNT100;
+   3482:  A P[2285] 14mm/sec CNT100;
+   3483:  A P[2286] 14mm/sec CNT100;
+   3484:  A P[2287] 14mm/sec CNT100;
+   3485:  L P[2288] 14mm/sec CNT100;
+   3486:  CALL LASER_OFF;
+   3487:  L P[2291] 14mm/sec FINE;
+   3488:  CALL LASER_ON(1600);
+   3489:  L P[2292] 14mm/sec CNT100;
+   3490:  CALL LASER_ON(1600);
+   3491:  A P[2293] 14mm/sec CNT100;
+   3492:  CALL LASER_ON(1600);
+   3493:  A P[2294] 14mm/sec CNT100;
+   3494:  CALL LASER_ON(1600);
+   3495:  A P[2295] 14mm/sec CNT100;
+   3496:  CALL LASER_ON(1600);
+   3497:  A P[2296] 14mm/sec CNT100;
+   3498:  CALL LASER_ON(1600);
+   3499:  A P[2297] 14mm/sec CNT100;
+   3500:  CALL LASER_ON(1600);
+   3501:  L P[2298] 14mm/sec CNT100;
+   3502:  CALL LASER_ON(1600);
+   3503:  A P[2299] 14mm/sec CNT100;
+   3504:  CALL LASER_ON(1600);
+   3505:  A P[2300] 14mm/sec CNT100;
+   3506:  CALL LASER_ON(1600);
+   3507:  A P[2301] 14mm/sec CNT100;
+   3508:  CALL LASER_ON(1600);
+   3509:  A P[2302] 14mm/sec CNT100;
+   3510:  CALL LASER_ON(1600);
+   3511:  A P[2303] 14mm/sec CNT100;
+   3512:  CALL LASER_ON(1600);
+   3513:  L P[2304] 14mm/sec CNT100;
+   3514:  CALL LASER_ON(1600);
+   3515:  A P[2305] 14mm/sec CNT100;
+   3516:  CALL LASER_ON(1600);
+   3517:  A P[2306] 14mm/sec CNT100;
+   3518:  CALL LASER_ON(1600);
+   3519:  A P[2307] 14mm/sec CNT100;
+   3520:  CALL LASER_ON(1600);
+   3521:  A P[2308] 14mm/sec CNT100;
+   3522:  CALL LASER_ON(1600);
+   3523:  A P[2309] 14mm/sec CNT100;
+   3524:  CALL LASER_ON(1600);
+   3525:  L P[2310] 14mm/sec CNT100;
+   3526:  CALL LASER_ON(1600);
+   3527:  A P[2311] 14mm/sec CNT100;
+   3528:  CALL LASER_ON(1600);
+   3529:  A P[2312] 14mm/sec CNT100;
+   3530:  CALL LASER_ON(1600);
+   3531:  A P[2313] 14mm/sec CNT100;
+   3532:  CALL LASER_ON(1600);
+   3533:  A P[2314] 14mm/sec CNT100;
+   3534:  CALL LASER_ON(1600);
+   3535:  A P[2315] 14mm/sec CNT100;
+   3536:  L P[2291] 14mm/sec CNT100;
+   3537:  CALL LASER_OFF;
+   3538:  L P[2340] 14mm/sec FINE;
+   3539:  CALL LASER_ON(1600);
+   3540:  L P[2341] 14mm/sec CNT100;
+   3541:  A P[2317] 14mm/sec CNT100;
+   3542:  A P[2318] 14mm/sec CNT100;
+   3543:  A P[2319] 14mm/sec CNT100;
+   3544:  A P[2320] 14mm/sec CNT100;
+   3545:  A P[2321] 14mm/sec CNT100;
+   3546:  L P[2322] 14mm/sec CNT100;
+   3547:  A P[2323] 14mm/sec CNT100;
+   3548:  A P[2324] 14mm/sec CNT100;
+   3549:  A P[2325] 14mm/sec CNT100;
+   3550:  A P[2326] 14mm/sec CNT100;
+   3551:  A P[2327] 14mm/sec CNT100;
+   3552:  L P[2328] 14mm/sec CNT100;
+   3553:  A P[2329] 14mm/sec CNT100;
+   3554:  A P[2330] 14mm/sec CNT100;
+   3555:  A P[2331] 14mm/sec CNT100;
+   3556:  A P[2332] 14mm/sec CNT100;
+   3557:  A P[2333] 14mm/sec CNT100;
+   3558:  L P[2334] 14mm/sec CNT100;
+   3559:  A P[2335] 14mm/sec CNT100;
+   3560:  A P[2336] 14mm/sec CNT100;
+   3561:  A P[2337] 14mm/sec CNT100;
+   3562:  A P[2338] 14mm/sec CNT100;
+   3563:  A P[2339] 14mm/sec CNT100;
+   3564:  L P[2340] 14mm/sec CNT100;
+   3565:  CALL LASER_OFF;
+   3566:  L P[2343] 14mm/sec FINE;
+   3567:  CALL LASER_ON(1600);
+   3568:  L P[2344] 14mm/sec CNT100;
+   3569:  CALL LASER_ON(1600);
+   3570:  A P[2345] 14mm/sec CNT100;
+   3571:  CALL LASER_ON(1600);
+   3572:  A P[2346] 14mm/sec CNT100;
+   3573:  CALL LASER_ON(1600);
+   3574:  A P[2347] 14mm/sec CNT100;
+   3575:  CALL LASER_ON(1600);
+   3576:  A P[2348] 14mm/sec CNT100;
+   3577:  CALL LASER_ON(1600);
+   3578:  A P[2349] 14mm/sec CNT100;
+   3579:  CALL LASER_ON(1600);
+   3580:  L P[2350] 14mm/sec CNT100;
+   3581:  CALL LASER_ON(1600);
+   3582:  A P[2351] 14mm/sec CNT100;
+   3583:  CALL LASER_ON(1600);
+   3584:  A P[2352] 14mm/sec CNT100;
+   3585:  CALL LASER_ON(1600);
+   3586:  A P[2353] 14mm/sec CNT100;
+   3587:  CALL LASER_ON(1600);
+   3588:  A P[2354] 14mm/sec CNT100;
+   3589:  CALL LASER_ON(1600);
+   3590:  A P[2355] 14mm/sec CNT100;
+   3591:  CALL LASER_ON(1600);
+   3592:  L P[2356] 14mm/sec CNT100;
+   3593:  CALL LASER_ON(1600);
+   3594:  A P[2357] 14mm/sec CNT100;
+   3595:  CALL LASER_ON(1600);
+   3596:  A P[2358] 14mm/sec CNT100;
+   3597:  CALL LASER_ON(1600);
+   3598:  A P[2359] 14mm/sec CNT100;
+   3599:  CALL LASER_ON(1600);
+   3600:  A P[2360] 14mm/sec CNT100;
+   3601:  CALL LASER_ON(1600);
+   3602:  A P[2361] 14mm/sec CNT100;
+   3603:  CALL LASER_ON(1600);
+   3604:  L P[2362] 14mm/sec CNT100;
+   3605:  CALL LASER_ON(1600);
+   3606:  A P[2363] 14mm/sec CNT100;
+   3607:  CALL LASER_ON(1600);
+   3608:  A P[2364] 14mm/sec CNT100;
+   3609:  CALL LASER_ON(1600);
+   3610:  A P[2365] 14mm/sec CNT100;
+   3611:  CALL LASER_ON(1600);
+   3612:  A P[2366] 14mm/sec CNT100;
+   3613:  CALL LASER_ON(1600);
+   3614:  A P[2367] 14mm/sec CNT100;
+   3615:  L P[2343] 14mm/sec CNT100;
+   3616:  CALL LASER_OFF;
+   3617:  L P[2392] 14mm/sec FINE;
+   3618:  CALL LASER_ON(1600);
+   3619:  L P[2393] 14mm/sec CNT100;
+   3620:  A P[2369] 14mm/sec CNT100;
+   3621:  A P[2370] 14mm/sec CNT100;
+   3622:  A P[2371] 14mm/sec CNT100;
+   3623:  A P[2372] 14mm/sec CNT100;
+   3624:  A P[2373] 14mm/sec CNT100;
+   3625:  L P[2374] 14mm/sec CNT100;
+   3626:  A P[2375] 14mm/sec CNT100;
+   3627:  A P[2376] 14mm/sec CNT100;
+   3628:  A P[2377] 14mm/sec CNT100;
+   3629:  A P[2378] 14mm/sec CNT100;
+   3630:  A P[2379] 14mm/sec CNT100;
+   3631:  L P[2380] 14mm/sec CNT100;
+   3632:  A P[2381] 14mm/sec CNT100;
+   3633:  A P[2382] 14mm/sec CNT100;
+   3634:  A P[2383] 14mm/sec CNT100;
+   3635:  A P[2384] 14mm/sec CNT100;
+   3636:  A P[2385] 14mm/sec CNT100;
+   3637:  L P[2386] 14mm/sec CNT100;
+   3638:  A P[2387] 14mm/sec CNT100;
+   3639:  A P[2388] 14mm/sec CNT100;
+   3640:  A P[2389] 14mm/sec CNT100;
+   3641:  A P[2390] 14mm/sec CNT100;
+   3642:  A P[2391] 14mm/sec CNT100;
+   3643:  L P[2392] 14mm/sec CNT100;
+   3644:  CALL LASER_OFF;
+   3645:  L P[2395] 14mm/sec FINE;
+   3646:  CALL LASER_ON(1600);
+   3647:  L P[2396] 14mm/sec CNT100;
+   3648:  CALL LASER_ON(1600);
+   3649:  A P[2397] 14mm/sec CNT100;
+   3650:  CALL LASER_ON(1600);
+   3651:  A P[2398] 14mm/sec CNT100;
+   3652:  CALL LASER_ON(1600);
+   3653:  A P[2399] 14mm/sec CNT100;
+   3654:  CALL LASER_ON(1600);
+   3655:  A P[2400] 14mm/sec CNT100;
+   3656:  CALL LASER_ON(1600);
+   3657:  A P[2401] 14mm/sec CNT100;
+   3658:  CALL LASER_ON(1600);
+   3659:  L P[2402] 14mm/sec CNT100;
+   3660:  CALL LASER_ON(1600);
+   3661:  A P[2403] 14mm/sec CNT100;
+   3662:  CALL LASER_ON(1600);
+   3663:  A P[2404] 14mm/sec CNT100;
+   3664:  CALL LASER_ON(1600);
+   3665:  A P[2405] 14mm/sec CNT100;
+   3666:  CALL LASER_ON(1600);
+   3667:  A P[2406] 14mm/sec CNT100;
+   3668:  CALL LASER_ON(1600);
+   3669:  A P[2407] 14mm/sec CNT100;
+   3670:  CALL LASER_ON(1600);
+   3671:  L P[2408] 14mm/sec CNT100;
+   3672:  CALL LASER_ON(1600);
+   3673:  A P[2409] 14mm/sec CNT100;
+   3674:  CALL LASER_ON(1600);
+   3675:  A P[2410] 14mm/sec CNT100;
+   3676:  CALL LASER_ON(1600);
+   3677:  A P[2411] 14mm/sec CNT100;
+   3678:  CALL LASER_ON(1600);
+   3679:  A P[2412] 14mm/sec CNT100;
+   3680:  CALL LASER_ON(1600);
+   3681:  A P[2413] 14mm/sec CNT100;
+   3682:  CALL LASER_ON(1600);
+   3683:  L P[2414] 14mm/sec CNT100;
+   3684:  CALL LASER_ON(1600);
+   3685:  A P[2415] 14mm/sec CNT100;
+   3686:  CALL LASER_ON(1600);
+   3687:  A P[2416] 14mm/sec CNT100;
+   3688:  CALL LASER_ON(1600);
+   3689:  A P[2417] 14mm/sec CNT100;
+   3690:  CALL LASER_ON(1600);
+   3691:  A P[2418] 14mm/sec CNT100;
+   3692:  CALL LASER_ON(1600);
+   3693:  A P[2419] 14mm/sec CNT100;
+   3694:  L P[2395] 14mm/sec CNT100;
+   3695:  CALL LASER_OFF;
+   3696:  L P[2444] 14mm/sec FINE;
+   3697:  CALL LASER_ON(1600);
+   3698:  L P[2445] 14mm/sec CNT100;
+   3699:  A P[2421] 14mm/sec CNT100;
+   3700:  A P[2422] 14mm/sec CNT100;
+   3701:  A P[2423] 14mm/sec CNT100;
+   3702:  A P[2424] 14mm/sec CNT100;
+   3703:  A P[2425] 14mm/sec CNT100;
+   3704:  L P[2426] 14mm/sec CNT100;
+   3705:  A P[2427] 14mm/sec CNT100;
+   3706:  A P[2428] 14mm/sec CNT100;
+   3707:  A P[2429] 14mm/sec CNT100;
+   3708:  A P[2430] 14mm/sec CNT100;
+   3709:  A P[2431] 14mm/sec CNT100;
+   3710:  L P[2432] 14mm/sec CNT100;
+   3711:  A P[2433] 14mm/sec CNT100;
+   3712:  A P[2434] 14mm/sec CNT100;
+   3713:  A P[2435] 14mm/sec CNT100;
+   3714:  A P[2436] 14mm/sec CNT100;
+   3715:  A P[2437] 14mm/sec CNT100;
+   3716:  L P[2438] 14mm/sec CNT100;
+   3717:  A P[2439] 14mm/sec CNT100;
+   3718:  A P[2440] 14mm/sec CNT100;
+   3719:  A P[2441] 14mm/sec CNT100;
+   3720:  A P[2442] 14mm/sec CNT100;
+   3721:  A P[2443] 14mm/sec CNT100;
+   3722:  L P[2444] 14mm/sec CNT100;
+   3723:  CALL LASER_OFF;
+   3724:  L P[2447] 14mm/sec FINE;
+   3725:  CALL LASER_ON(1600);
+   3726:  L P[2448] 14mm/sec CNT100;
+   3727:  CALL LASER_ON(1600);
+   3728:  A P[2449] 14mm/sec CNT100;
+   3729:  CALL LASER_ON(1600);
+   3730:  A P[2450] 14mm/sec CNT100;
+   3731:  CALL LASER_ON(1600);
+   3732:  A P[2451] 14mm/sec CNT100;
+   3733:  CALL LASER_ON(1600);
+   3734:  A P[2452] 14mm/sec CNT100;
+   3735:  CALL LASER_ON(1600);
+   3736:  A P[2453] 14mm/sec CNT100;
+   3737:  CALL LASER_ON(1600);
+   3738:  L P[2454] 14mm/sec CNT100;
+   3739:  CALL LASER_ON(1600);
+   3740:  A P[2455] 14mm/sec CNT100;
+   3741:  CALL LASER_ON(1600);
+   3742:  A P[2456] 14mm/sec CNT100;
+   3743:  CALL LASER_ON(1600);
+   3744:  A P[2457] 14mm/sec CNT100;
+   3745:  CALL LASER_ON(1600);
+   3746:  A P[2458] 14mm/sec CNT100;
+   3747:  CALL LASER_ON(1600);
+   3748:  A P[2459] 14mm/sec CNT100;
+   3749:  CALL LASER_ON(1600);
+   3750:  L P[2460] 14mm/sec CNT100;
+   3751:  CALL LASER_ON(1600);
+   3752:  A P[2461] 14mm/sec CNT100;
+   3753:  CALL LASER_ON(1600);
+   3754:  A P[2462] 14mm/sec CNT100;
+   3755:  CALL LASER_ON(1600);
+   3756:  A P[2463] 14mm/sec CNT100;
+   3757:  CALL LASER_ON(1600);
+   3758:  A P[2464] 14mm/sec CNT100;
+   3759:  CALL LASER_ON(1600);
+   3760:  A P[2465] 14mm/sec CNT100;
+   3761:  CALL LASER_ON(1600);
+   3762:  L P[2466] 14mm/sec CNT100;
+   3763:  CALL LASER_ON(1600);
+   3764:  A P[2467] 14mm/sec CNT100;
+   3765:  CALL LASER_ON(1600);
+   3766:  A P[2468] 14mm/sec CNT100;
+   3767:  CALL LASER_ON(1600);
+   3768:  A P[2469] 14mm/sec CNT100;
+   3769:  CALL LASER_ON(1600);
+   3770:  A P[2470] 14mm/sec CNT100;
+   3771:  CALL LASER_ON(1600);
+   3772:  A P[2471] 14mm/sec CNT100;
+   3773:  L P[2447] 14mm/sec CNT100;
+   3774:  CALL LASER_OFF;
+   3775:  L P[2496] 14mm/sec FINE;
+   3776:  CALL LASER_ON(1600);
+   3777:  L P[2497] 14mm/sec CNT100;
+   3778:  A P[2473] 14mm/sec CNT100;
+   3779:  A P[2474] 14mm/sec CNT100;
+   3780:  A P[2475] 14mm/sec CNT100;
+   3781:  A P[2476] 14mm/sec CNT100;
+   3782:  A P[2477] 14mm/sec CNT100;
+   3783:  L P[2478] 14mm/sec CNT100;
+   3784:  A P[2479] 14mm/sec CNT100;
+   3785:  A P[2480] 14mm/sec CNT100;
+   3786:  A P[2481] 14mm/sec CNT100;
+   3787:  A P[2482] 14mm/sec CNT100;
+   3788:  A P[2483] 14mm/sec CNT100;
+   3789:  L P[2484] 14mm/sec CNT100;
+   3790:  A P[2485] 14mm/sec CNT100;
+   3791:  A P[2486] 14mm/sec CNT100;
+   3792:  A P[2487] 14mm/sec CNT100;
+   3793:  A P[2488] 14mm/sec CNT100;
+   3794:  A P[2489] 14mm/sec CNT100;
+   3795:  L P[2490] 14mm/sec CNT100;
+   3796:  A P[2491] 14mm/sec CNT100;
+   3797:  A P[2492] 14mm/sec CNT100;
+   3798:  A P[2493] 14mm/sec CNT100;
+   3799:  A P[2494] 14mm/sec CNT100;
+   3800:  A P[2495] 14mm/sec CNT100;
+   3801:  L P[2496] 14mm/sec CNT100;
+   3802:  CALL LASER_OFF;
+   3803:  L P[2499] 14mm/sec FINE;
+   3804:  CALL LASER_ON(1600);
+   3805:  L P[2500] 14mm/sec CNT100;
+   3806:  CALL LASER_ON(1600);
+   3807:  A P[2501] 14mm/sec CNT100;
+   3808:  CALL LASER_ON(1600);
+   3809:  A P[2502] 14mm/sec CNT100;
+   3810:  CALL LASER_ON(1600);
+   3811:  A P[2503] 14mm/sec CNT100;
+   3812:  CALL LASER_ON(1600);
+   3813:  A P[2504] 14mm/sec CNT100;
+   3814:  CALL LASER_ON(1600);
+   3815:  A P[2505] 14mm/sec CNT100;
+   3816:  CALL LASER_ON(1600);
+   3817:  L P[2506] 14mm/sec CNT100;
+   3818:  CALL LASER_ON(1600);
+   3819:  A P[2507] 14mm/sec CNT100;
+   3820:  CALL LASER_ON(1600);
+   3821:  A P[2508] 14mm/sec CNT100;
+   3822:  CALL LASER_ON(1600);
+   3823:  A P[2509] 14mm/sec CNT100;
+   3824:  CALL LASER_ON(1600);
+   3825:  A P[2510] 14mm/sec CNT100;
+   3826:  CALL LASER_ON(1600);
+   3827:  A P[2511] 14mm/sec CNT100;
+   3828:  CALL LASER_ON(1600);
+   3829:  L P[2512] 14mm/sec CNT100;
+   3830:  CALL LASER_ON(1600);
+   3831:  A P[2513] 14mm/sec CNT100;
+   3832:  CALL LASER_ON(1600);
+   3833:  A P[2514] 14mm/sec CNT100;
+   3834:  CALL LASER_ON(1600);
+   3835:  A P[2515] 14mm/sec CNT100;
+   3836:  CALL LASER_ON(1600);
+   3837:  A P[2516] 14mm/sec CNT100;
+   3838:  CALL LASER_ON(1600);
+   3839:  A P[2517] 14mm/sec CNT100;
+   3840:  CALL LASER_ON(1600);
+   3841:  L P[2518] 14mm/sec CNT100;
+   3842:  CALL LASER_ON(1600);
+   3843:  A P[2519] 14mm/sec CNT100;
+   3844:  CALL LASER_ON(1600);
+   3845:  A P[2520] 14mm/sec CNT100;
+   3846:  CALL LASER_ON(1600);
+   3847:  A P[2521] 14mm/sec CNT100;
+   3848:  CALL LASER_ON(1600);
+   3849:  A P[2522] 14mm/sec CNT100;
+   3850:  CALL LASER_ON(1600);
+   3851:  A P[2523] 14mm/sec CNT100;
+   3852:  L P[2499] 14mm/sec CNT100;
+   3853:  CALL LASER_OFF;
+   3854:  L P[2548] 14mm/sec FINE;
+   3855:  CALL LASER_ON(1600);
+   3856:  L P[2549] 14mm/sec CNT100;
+   3857:  A P[2525] 14mm/sec CNT100;
+   3858:  A P[2526] 14mm/sec CNT100;
+   3859:  A P[2527] 14mm/sec CNT100;
+   3860:  A P[2528] 14mm/sec CNT100;
+   3861:  A P[2529] 14mm/sec CNT100;
+   3862:  L P[2530] 14mm/sec CNT100;
+   3863:  A P[2531] 14mm/sec CNT100;
+   3864:  A P[2532] 14mm/sec CNT100;
+   3865:  A P[2533] 14mm/sec CNT100;
+   3866:  A P[2534] 14mm/sec CNT100;
+   3867:  A P[2535] 14mm/sec CNT100;
+   3868:  L P[2536] 14mm/sec CNT100;
+   3869:  A P[2537] 14mm/sec CNT100;
+   3870:  A P[2538] 14mm/sec CNT100;
+   3871:  A P[2539] 14mm/sec CNT100;
+   3872:  A P[2540] 14mm/sec CNT100;
+   3873:  A P[2541] 14mm/sec CNT100;
+   3874:  L P[2542] 14mm/sec CNT100;
+   3875:  A P[2543] 14mm/sec CNT100;
+   3876:  A P[2544] 14mm/sec CNT100;
+   3877:  A P[2545] 14mm/sec CNT100;
+   3878:  A P[2546] 14mm/sec CNT100;
+   3879:  A P[2547] 14mm/sec CNT100;
+   3880:  L P[2548] 14mm/sec CNT100;
+   3881:  CALL LASER_OFF;
+   3882:  L P[2551] 14mm/sec FINE;
+   3883:  CALL LASER_ON(1600);
+   3884:  L P[2552] 14mm/sec CNT100;
+   3885:  CALL LASER_ON(1600);
+   3886:  A P[2553] 14mm/sec CNT100;
+   3887:  CALL LASER_ON(1600);
+   3888:  A P[2554] 14mm/sec CNT100;
+   3889:  CALL LASER_ON(1600);
+   3890:  A P[2555] 14mm/sec CNT100;
+   3891:  CALL LASER_ON(1600);
+   3892:  A P[2556] 14mm/sec CNT100;
+   3893:  CALL LASER_ON(1600);
+   3894:  A P[2557] 14mm/sec CNT100;
+   3895:  CALL LASER_ON(1600);
+   3896:  L P[2558] 14mm/sec CNT100;
+   3897:  CALL LASER_ON(1600);
+   3898:  A P[2559] 14mm/sec CNT100;
+   3899:  CALL LASER_ON(1600);
+   3900:  A P[2560] 14mm/sec CNT100;
+   3901:  CALL LASER_ON(1600);
+   3902:  A P[2561] 14mm/sec CNT100;
+   3903:  CALL LASER_ON(1600);
+   3904:  A P[2562] 14mm/sec CNT100;
+   3905:  CALL LASER_ON(1600);
+   3906:  A P[2563] 14mm/sec CNT100;
+   3907:  CALL LASER_ON(1600);
+   3908:  L P[2564] 14mm/sec CNT100;
+   3909:  CALL LASER_ON(1600);
+   3910:  A P[2565] 14mm/sec CNT100;
+   3911:  CALL LASER_ON(1600);
+   3912:  A P[2566] 14mm/sec CNT100;
+   3913:  CALL LASER_ON(1600);
+   3914:  A P[2567] 14mm/sec CNT100;
+   3915:  CALL LASER_ON(1600);
+   3916:  A P[2568] 14mm/sec CNT100;
+   3917:  CALL LASER_ON(1600);
+   3918:  A P[2569] 14mm/sec CNT100;
+   3919:  CALL LASER_ON(1600);
+   3920:  L P[2570] 14mm/sec CNT100;
+   3921:  CALL LASER_ON(1600);
+   3922:  A P[2571] 14mm/sec CNT100;
+   3923:  CALL LASER_ON(1600);
+   3924:  A P[2572] 14mm/sec CNT100;
+   3925:  CALL LASER_ON(1600);
+   3926:  A P[2573] 14mm/sec CNT100;
+   3927:  CALL LASER_ON(1600);
+   3928:  A P[2574] 14mm/sec CNT100;
+   3929:  CALL LASER_ON(1600);
+   3930:  A P[2575] 14mm/sec CNT100;
+   3931:  L P[2551] 14mm/sec CNT100;
+   3932:  CALL LASER_OFF;
+   3933:  L P[2600] 14mm/sec FINE;
+   3934:  CALL LASER_ON(1600);
+   3935:  L P[2601] 14mm/sec CNT100;
+   3936:  A P[2577] 14mm/sec CNT100;
+   3937:  A P[2578] 14mm/sec CNT100;
+   3938:  A P[2579] 14mm/sec CNT100;
+   3939:  A P[2580] 14mm/sec CNT100;
+   3940:  A P[2581] 14mm/sec CNT100;
+   3941:  L P[2582] 14mm/sec CNT100;
+   3942:  A P[2583] 14mm/sec CNT100;
+   3943:  A P[2584] 14mm/sec CNT100;
+   3944:  A P[2585] 14mm/sec CNT100;
+   3945:  A P[2586] 14mm/sec CNT100;
+   3946:  A P[2587] 14mm/sec CNT100;
+   3947:  L P[2588] 14mm/sec CNT100;
+   3948:  A P[2589] 14mm/sec CNT100;
+   3949:  A P[2590] 14mm/sec CNT100;
+   3950:  A P[2591] 14mm/sec CNT100;
+   3951:  A P[2592] 14mm/sec CNT100;
+   3952:  A P[2593] 14mm/sec CNT100;
+   3953:  L P[2594] 14mm/sec CNT100;
+   3954:  A P[2595] 14mm/sec CNT100;
+   3955:  A P[2596] 14mm/sec CNT100;
+   3956:  A P[2597] 14mm/sec CNT100;
+   3957:  A P[2598] 14mm/sec CNT100;
+   3958:  A P[2599] 14mm/sec CNT100;
+   3959:  L P[2600] 14mm/sec CNT100;
+   3960:  CALL LASER_OFF;
+   3961:  L P[2603] 14mm/sec FINE;
+   3962:  CALL LASER_ON(1600);
+   3963:  L P[2604] 14mm/sec CNT100;
+   3964:  CALL LASER_ON(1600);
+   3965:  A P[2605] 14mm/sec CNT100;
+   3966:  CALL LASER_ON(1600);
+   3967:  A P[2606] 14mm/sec CNT100;
+   3968:  CALL LASER_ON(1600);
+   3969:  A P[2607] 14mm/sec CNT100;
+   3970:  CALL LASER_ON(1600);
+   3971:  A P[2608] 14mm/sec CNT100;
+   3972:  CALL LASER_ON(1600);
+   3973:  A P[2609] 14mm/sec CNT100;
+   3974:  CALL LASER_ON(1600);
+   3975:  L P[2610] 14mm/sec CNT100;
+   3976:  CALL LASER_ON(1600);
+   3977:  A P[2611] 14mm/sec CNT100;
+   3978:  CALL LASER_ON(1600);
+   3979:  A P[2612] 14mm/sec CNT100;
+   3980:  CALL LASER_ON(1600);
+   3981:  A P[2613] 14mm/sec CNT100;
+   3982:  CALL LASER_ON(1600);
+   3983:  A P[2614] 14mm/sec CNT100;
+   3984:  CALL LASER_ON(1600);
+   3985:  A P[2615] 14mm/sec CNT100;
+   3986:  CALL LASER_ON(1600);
+   3987:  L P[2616] 14mm/sec CNT100;
+   3988:  CALL LASER_ON(1600);
+   3989:  A P[2617] 14mm/sec CNT100;
+   3990:  CALL LASER_ON(1600);
+   3991:  A P[2618] 14mm/sec CNT100;
+   3992:  CALL LASER_ON(1600);
+   3993:  A P[2619] 14mm/sec CNT100;
+   3994:  CALL LASER_ON(1600);
+   3995:  A P[2620] 14mm/sec CNT100;
+   3996:  CALL LASER_ON(1600);
+   3997:  A P[2621] 14mm/sec CNT100;
+   3998:  CALL LASER_ON(1600);
+   3999:  L P[2622] 14mm/sec CNT100;
+   4000:  CALL LASER_ON(1600);
+   4001:  A P[2623] 14mm/sec CNT100;
+   4002:  CALL LASER_ON(1600);
+   4003:  A P[2624] 14mm/sec CNT100;
+   4004:  CALL LASER_ON(1600);
+   4005:  A P[2625] 14mm/sec CNT100;
+   4006:  CALL LASER_ON(1600);
+   4007:  A P[2626] 14mm/sec CNT100;
+   4008:  CALL LASER_ON(1600);
+   4009:  A P[2627] 14mm/sec CNT100;
+   4010:  L P[2603] 14mm/sec CNT100;
+   4011:  CALL LASER_OFF;
+   4012:  L P[2652] 14mm/sec FINE;
+   4013:  CALL LASER_ON(1600);
+   4014:  L P[2653] 14mm/sec CNT100;
+   4015:  A P[2629] 14mm/sec CNT100;
+   4016:  A P[2630] 14mm/sec CNT100;
+   4017:  A P[2631] 14mm/sec CNT100;
+   4018:  A P[2632] 14mm/sec CNT100;
+   4019:  A P[2633] 14mm/sec CNT100;
+   4020:  L P[2634] 14mm/sec CNT100;
+   4021:  A P[2635] 14mm/sec CNT100;
+   4022:  A P[2636] 14mm/sec CNT100;
+   4023:  A P[2637] 14mm/sec CNT100;
+   4024:  A P[2638] 14mm/sec CNT100;
+   4025:  A P[2639] 14mm/sec CNT100;
+   4026:  L P[2640] 14mm/sec CNT100;
+   4027:  A P[2641] 14mm/sec CNT100;
+   4028:  A P[2642] 14mm/sec CNT100;
+   4029:  A P[2643] 14mm/sec CNT100;
+   4030:  A P[2644] 14mm/sec CNT100;
+   4031:  A P[2645] 14mm/sec CNT100;
+   4032:  L P[2646] 14mm/sec CNT100;
+   4033:  A P[2647] 14mm/sec CNT100;
+   4034:  A P[2648] 14mm/sec CNT100;
+   4035:  A P[2649] 14mm/sec CNT100;
+   4036:  A P[2650] 14mm/sec CNT100;
+   4037:  A P[2651] 14mm/sec CNT100;
+   4038:  L P[2652] 14mm/sec CNT100;
+   4039:  CALL LASER_OFF;
+   4040:  L P[2655] 14mm/sec FINE;
+   4041:  CALL LASER_ON(1600);
+   4042:  L P[2656] 14mm/sec CNT100;
+   4043:  CALL LASER_ON(1600);
+   4044:  A P[2657] 14mm/sec CNT100;
+   4045:  CALL LASER_ON(1600);
+   4046:  A P[2658] 14mm/sec CNT100;
+   4047:  CALL LASER_ON(1600);
+   4048:  A P[2659] 14mm/sec CNT100;
+   4049:  CALL LASER_ON(1600);
+   4050:  A P[2660] 14mm/sec CNT100;
+   4051:  CALL LASER_ON(1600);
+   4052:  A P[2661] 14mm/sec CNT100;
+   4053:  CALL LASER_ON(1600);
+   4054:  L P[2662] 14mm/sec CNT100;
+   4055:  CALL LASER_ON(1600);
+   4056:  A P[2663] 14mm/sec CNT100;
+   4057:  CALL LASER_ON(1600);
+   4058:  A P[2664] 14mm/sec CNT100;
+   4059:  CALL LASER_ON(1600);
+   4060:  A P[2665] 14mm/sec CNT100;
+   4061:  CALL LASER_ON(1600);
+   4062:  A P[2666] 14mm/sec CNT100;
+   4063:  CALL LASER_ON(1600);
+   4064:  A P[2667] 14mm/sec CNT100;
+   4065:  CALL LASER_ON(1600);
+   4066:  L P[2668] 14mm/sec CNT100;
+   4067:  CALL LASER_ON(1600);
+   4068:  A P[2669] 14mm/sec CNT100;
+   4069:  CALL LASER_ON(1600);
+   4070:  A P[2670] 14mm/sec CNT100;
+   4071:  CALL LASER_ON(1600);
+   4072:  A P[2671] 14mm/sec CNT100;
+   4073:  CALL LASER_ON(1600);
+   4074:  A P[2672] 14mm/sec CNT100;
+   4075:  CALL LASER_ON(1600);
+   4076:  A P[2673] 14mm/sec CNT100;
+   4077:  CALL LASER_ON(1600);
+   4078:  L P[2674] 14mm/sec CNT100;
+   4079:  CALL LASER_ON(1600);
+   4080:  A P[2675] 14mm/sec CNT100;
+   4081:  CALL LASER_ON(1600);
+   4082:  A P[2676] 14mm/sec CNT100;
+   4083:  CALL LASER_ON(1600);
+   4084:  A P[2677] 14mm/sec CNT100;
+   4085:  CALL LASER_ON(1600);
+   4086:  A P[2678] 14mm/sec CNT100;
+   4087:  CALL LASER_ON(1600);
+   4088:  A P[2679] 14mm/sec CNT100;
+   4089:  L P[2655] 14mm/sec CNT100;
+   4090:  CALL LASER_OFF;
+   4091:  L P[2704] 14mm/sec FINE;
+   4092:  CALL LASER_ON(1600);
+   4093:  L P[2705] 14mm/sec CNT100;
+   4094:  A P[2681] 14mm/sec CNT100;
+   4095:  A P[2682] 14mm/sec CNT100;
+   4096:  A P[2683] 14mm/sec CNT100;
+   4097:  A P[2684] 14mm/sec CNT100;
+   4098:  A P[2685] 14mm/sec CNT100;
+   4099:  L P[2686] 14mm/sec CNT100;
+   4100:  A P[2687] 14mm/sec CNT100;
+   4101:  A P[2688] 14mm/sec CNT100;
+   4102:  A P[2689] 14mm/sec CNT100;
+   4103:  A P[2690] 14mm/sec CNT100;
+   4104:  A P[2691] 14mm/sec CNT100;
+   4105:  L P[2692] 14mm/sec CNT100;
+   4106:  A P[2693] 14mm/sec CNT100;
+   4107:  A P[2694] 14mm/sec CNT100;
+   4108:  A P[2695] 14mm/sec CNT100;
+   4109:  A P[2696] 14mm/sec CNT100;
+   4110:  A P[2697] 14mm/sec CNT100;
+   4111:  L P[2698] 14mm/sec CNT100;
+   4112:  A P[2699] 14mm/sec CNT100;
+   4113:  A P[2700] 14mm/sec CNT100;
+   4114:  A P[2701] 14mm/sec CNT100;
+   4115:  A P[2702] 14mm/sec CNT100;
+   4116:  A P[2703] 14mm/sec CNT100;
+   4117:  L P[2704] 14mm/sec CNT100;
+   4118:  CALL LASER_OFF;
+   4119:  L P[2707] 14mm/sec FINE;
+   4120:  CALL LASER_ON(1600);
+   4121:  L P[2708] 14mm/sec CNT100;
+   4122:  CALL LASER_ON(1600);
+   4123:  A P[2709] 14mm/sec CNT100;
+   4124:  CALL LASER_ON(1600);
+   4125:  A P[2710] 14mm/sec CNT100;
+   4126:  CALL LASER_ON(1600);
+   4127:  A P[2711] 14mm/sec CNT100;
+   4128:  CALL LASER_ON(1600);
+   4129:  A P[2712] 14mm/sec CNT100;
+   4130:  CALL LASER_ON(1600);
+   4131:  A P[2713] 14mm/sec CNT100;
+   4132:  CALL LASER_ON(1600);
+   4133:  L P[2714] 14mm/sec CNT100;
+   4134:  CALL LASER_ON(1600);
+   4135:  A P[2715] 14mm/sec CNT100;
+   4136:  CALL LASER_ON(1600);
+   4137:  A P[2716] 14mm/sec CNT100;
+   4138:  CALL LASER_ON(1600);
+   4139:  A P[2717] 14mm/sec CNT100;
+   4140:  CALL LASER_ON(1600);
+   4141:  A P[2718] 14mm/sec CNT100;
+   4142:  CALL LASER_ON(1600);
+   4143:  A P[2719] 14mm/sec CNT100;
+   4144:  CALL LASER_ON(1600);
+   4145:  L P[2720] 14mm/sec CNT100;
+   4146:  CALL LASER_ON(1600);
+   4147:  A P[2721] 14mm/sec CNT100;
+   4148:  CALL LASER_ON(1600);
+   4149:  A P[2722] 14mm/sec CNT100;
+   4150:  CALL LASER_ON(1600);
+   4151:  A P[2723] 14mm/sec CNT100;
+   4152:  CALL LASER_ON(1600);
+   4153:  A P[2724] 14mm/sec CNT100;
+   4154:  CALL LASER_ON(1600);
+   4155:  A P[2725] 14mm/sec CNT100;
+   4156:  CALL LASER_ON(1600);
+   4157:  L P[2726] 14mm/sec CNT100;
+   4158:  CALL LASER_ON(1600);
+   4159:  A P[2727] 14mm/sec CNT100;
+   4160:  CALL LASER_ON(1600);
+   4161:  A P[2728] 14mm/sec CNT100;
+   4162:  CALL LASER_ON(1600);
+   4163:  A P[2729] 14mm/sec CNT100;
+   4164:  CALL LASER_ON(1600);
+   4165:  A P[2730] 14mm/sec CNT100;
+   4166:  CALL LASER_ON(1600);
+   4167:  A P[2731] 14mm/sec CNT100;
+   4168:  L P[2707] 14mm/sec CNT100;
+   4169:  CALL LASER_OFF;
+   4170:  L P[2756] 14mm/sec FINE;
+   4171:  CALL LASER_ON(1600);
+   4172:  L P[2757] 14mm/sec CNT100;
+   4173:  A P[2733] 14mm/sec CNT100;
+   4174:  A P[2734] 14mm/sec CNT100;
+   4175:  A P[2735] 14mm/sec CNT100;
+   4176:  A P[2736] 14mm/sec CNT100;
+   4177:  A P[2737] 14mm/sec CNT100;
+   4178:  L P[2738] 14mm/sec CNT100;
+   4179:  A P[2739] 14mm/sec CNT100;
+   4180:  A P[2740] 14mm/sec CNT100;
+   4181:  A P[2741] 14mm/sec CNT100;
+   4182:  A P[2742] 14mm/sec CNT100;
+   4183:  A P[2743] 14mm/sec CNT100;
+   4184:  L P[2744] 14mm/sec CNT100;
+   4185:  A P[2745] 14mm/sec CNT100;
+   4186:  A P[2746] 14mm/sec CNT100;
+   4187:  A P[2747] 14mm/sec CNT100;
+   4188:  A P[2748] 14mm/sec CNT100;
+   4189:  A P[2749] 14mm/sec CNT100;
+   4190:  L P[2750] 14mm/sec CNT100;
+   4191:  A P[2751] 14mm/sec CNT100;
+   4192:  A P[2752] 14mm/sec CNT100;
+   4193:  A P[2753] 14mm/sec CNT100;
+   4194:  A P[2754] 14mm/sec CNT100;
+   4195:  A P[2755] 14mm/sec CNT100;
+   4196:  L P[2756] 14mm/sec CNT100;
+   4197:  CALL LASER_OFF;
+   4198:  L P[2759] 14mm/sec FINE;
+   4199:  CALL LASER_ON(1600);
+   4200:  L P[2760] 14mm/sec CNT100;
+   4201:  CALL LASER_ON(1600);
+   4202:  A P[2761] 14mm/sec CNT100;
+   4203:  CALL LASER_ON(1600);
+   4204:  A P[2762] 14mm/sec CNT100;
+   4205:  CALL LASER_ON(1600);
+   4206:  A P[2763] 14mm/sec CNT100;
+   4207:  CALL LASER_ON(1600);
+   4208:  A P[2764] 14mm/sec CNT100;
+   4209:  CALL LASER_ON(1600);
+   4210:  A P[2765] 14mm/sec CNT100;
+   4211:  CALL LASER_ON(1600);
+   4212:  L P[2766] 14mm/sec CNT100;
+   4213:  CALL LASER_ON(1600);
+   4214:  A P[2767] 14mm/sec CNT100;
+   4215:  CALL LASER_ON(1600);
+   4216:  A P[2768] 14mm/sec CNT100;
+   4217:  CALL LASER_ON(1600);
+   4218:  A P[2769] 14mm/sec CNT100;
+   4219:  CALL LASER_ON(1600);
+   4220:  A P[2770] 14mm/sec CNT100;
+   4221:  CALL LASER_ON(1600);
+   4222:  A P[2771] 14mm/sec CNT100;
+   4223:  CALL LASER_ON(1600);
+   4224:  L P[2772] 14mm/sec CNT100;
+   4225:  CALL LASER_ON(1600);
+   4226:  A P[2773] 14mm/sec CNT100;
+   4227:  CALL LASER_ON(1600);
+   4228:  A P[2774] 14mm/sec CNT100;
+   4229:  CALL LASER_ON(1600);
+   4230:  A P[2775] 14mm/sec CNT100;
+   4231:  CALL LASER_ON(1600);
+   4232:  A P[2776] 14mm/sec CNT100;
+   4233:  CALL LASER_ON(1600);
+   4234:  A P[2777] 14mm/sec CNT100;
+   4235:  CALL LASER_ON(1600);
+   4236:  L P[2778] 14mm/sec CNT100;
+   4237:  CALL LASER_ON(1600);
+   4238:  A P[2779] 14mm/sec CNT100;
+   4239:  CALL LASER_ON(1600);
+   4240:  A P[2780] 14mm/sec CNT100;
+   4241:  CALL LASER_ON(1600);
+   4242:  A P[2781] 14mm/sec CNT100;
+   4243:  CALL LASER_ON(1600);
+   4244:  A P[2782] 14mm/sec CNT100;
+   4245:  CALL LASER_ON(1600);
+   4246:  A P[2783] 14mm/sec CNT100;
+   4247:  L P[2759] 14mm/sec CNT100;
+   4248:  CALL LASER_OFF;
+   4249:  L P[2808] 14mm/sec FINE;
+   4250:  CALL LASER_ON(1600);
+   4251:  L P[2809] 14mm/sec CNT100;
+   4252:  A P[2785] 14mm/sec CNT100;
+   4253:  A P[2786] 14mm/sec CNT100;
+   4254:  A P[2787] 14mm/sec CNT100;
+   4255:  A P[2788] 14mm/sec CNT100;
+   4256:  A P[2789] 14mm/sec CNT100;
+   4257:  L P[2790] 14mm/sec CNT100;
+   4258:  A P[2791] 14mm/sec CNT100;
+   4259:  A P[2792] 14mm/sec CNT100;
+   4260:  A P[2793] 14mm/sec CNT100;
+   4261:  A P[2794] 14mm/sec CNT100;
+   4262:  A P[2795] 14mm/sec CNT100;
+   4263:  L P[2796] 14mm/sec CNT100;
+   4264:  A P[2797] 14mm/sec CNT100;
+   4265:  A P[2798] 14mm/sec CNT100;
+   4266:  A P[2799] 14mm/sec CNT100;
+   4267:  A P[2800] 14mm/sec CNT100;
+   4268:  A P[2801] 14mm/sec CNT100;
+   4269:  L P[2802] 14mm/sec CNT100;
+   4270:  A P[2803] 14mm/sec CNT100;
+   4271:  A P[2804] 14mm/sec CNT100;
+   4272:  A P[2805] 14mm/sec CNT100;
+   4273:  A P[2806] 14mm/sec CNT100;
+   4274:  A P[2807] 14mm/sec CNT100;
+   4275:  L P[2808] 14mm/sec CNT100;
+   4276:  CALL LASER_OFF;
+   4277:  L P[2811] 14mm/sec FINE;
+   4278:  CALL LASER_ON(1600);
+   4279:  L P[2812] 14mm/sec CNT100;
+   4280:  CALL LASER_ON(1600);
+   4281:  A P[2813] 14mm/sec CNT100;
+   4282:  CALL LASER_ON(1600);
+   4283:  A P[2814] 14mm/sec CNT100;
+   4284:  CALL LASER_ON(1600);
+   4285:  A P[2815] 14mm/sec CNT100;
+   4286:  CALL LASER_ON(1600);
+   4287:  A P[2816] 14mm/sec CNT100;
+   4288:  CALL LASER_ON(1600);
+   4289:  A P[2817] 14mm/sec CNT100;
+   4290:  CALL LASER_ON(1600);
+   4291:  L P[2818] 14mm/sec CNT100;
+   4292:  CALL LASER_ON(1600);
+   4293:  A P[2819] 14mm/sec CNT100;
+   4294:  CALL LASER_ON(1600);
+   4295:  A P[2820] 14mm/sec CNT100;
+   4296:  CALL LASER_ON(1600);
+   4297:  A P[2821] 14mm/sec CNT100;
+   4298:  CALL LASER_ON(1600);
+   4299:  A P[2822] 14mm/sec CNT100;
+   4300:  CALL LASER_ON(1600);
+   4301:  A P[2823] 14mm/sec CNT100;
+   4302:  CALL LASER_ON(1600);
+   4303:  L P[2824] 14mm/sec CNT100;
+   4304:  CALL LASER_ON(1600);
+   4305:  A P[2825] 14mm/sec CNT100;
+   4306:  CALL LASER_ON(1600);
+   4307:  A P[2826] 14mm/sec CNT100;
+   4308:  CALL LASER_ON(1600);
+   4309:  A P[2827] 14mm/sec CNT100;
+   4310:  CALL LASER_ON(1600);
+   4311:  A P[2828] 14mm/sec CNT100;
+   4312:  CALL LASER_ON(1600);
+   4313:  A P[2829] 14mm/sec CNT100;
+   4314:  CALL LASER_ON(1600);
+   4315:  L P[2830] 14mm/sec CNT100;
+   4316:  CALL LASER_ON(1600);
+   4317:  A P[2831] 14mm/sec CNT100;
+   4318:  CALL LASER_ON(1600);
+   4319:  A P[2832] 14mm/sec CNT100;
+   4320:  CALL LASER_ON(1600);
+   4321:  A P[2833] 14mm/sec CNT100;
+   4322:  CALL LASER_ON(1600);
+   4323:  A P[2834] 14mm/sec CNT100;
+   4324:  CALL LASER_ON(1600);
+   4325:  A P[2835] 14mm/sec CNT100;
+   4326:  L P[2811] 14mm/sec CNT100;
+   4327:  CALL LASER_OFF;
+   4328:  L P[2860] 14mm/sec FINE;
+   4329:  CALL LASER_ON(1600);
+   4330:  L P[2861] 14mm/sec CNT100;
+   4331:  A P[2837] 14mm/sec CNT100;
+   4332:  A P[2838] 14mm/sec CNT100;
+   4333:  A P[2839] 14mm/sec CNT100;
+   4334:  A P[2840] 14mm/sec CNT100;
+   4335:  A P[2841] 14mm/sec CNT100;
+   4336:  L P[2842] 14mm/sec CNT100;
+   4337:  A P[2843] 14mm/sec CNT100;
+   4338:  A P[2844] 14mm/sec CNT100;
+   4339:  A P[2845] 14mm/sec CNT100;
+   4340:  A P[2846] 14mm/sec CNT100;
+   4341:  A P[2847] 14mm/sec CNT100;
+   4342:  L P[2848] 14mm/sec CNT100;
+   4343:  A P[2849] 14mm/sec CNT100;
+   4344:  A P[2850] 14mm/sec CNT100;
+   4345:  A P[2851] 14mm/sec CNT100;
+   4346:  A P[2852] 14mm/sec CNT100;
+   4347:  A P[2853] 14mm/sec CNT100;
+   4348:  L P[2854] 14mm/sec CNT100;
+   4349:  A P[2855] 14mm/sec CNT100;
+   4350:  A P[2856] 14mm/sec CNT100;
+   4351:  A P[2857] 14mm/sec CNT100;
+   4352:  A P[2858] 14mm/sec CNT100;
+   4353:  A P[2859] 14mm/sec CNT100;
+   4354:  L P[2860] 14mm/sec CNT100;
+   4355:  CALL LASER_OFF;
+   4356:  L P[2863] 14mm/sec FINE;
+   4357:  CALL LASER_ON(1600);
+   4358:  L P[2864] 14mm/sec CNT100;
+   4359:  CALL LASER_ON(1600);
+   4360:  A P[2865] 14mm/sec CNT100;
+   4361:  CALL LASER_ON(1600);
+   4362:  A P[2866] 14mm/sec CNT100;
+   4363:  CALL LASER_ON(1600);
+   4364:  A P[2867] 14mm/sec CNT100;
+   4365:  CALL LASER_ON(1600);
+   4366:  A P[2868] 14mm/sec CNT100;
+   4367:  CALL LASER_ON(1600);
+   4368:  A P[2869] 14mm/sec CNT100;
+   4369:  CALL LASER_ON(1600);
+   4370:  L P[2870] 14mm/sec CNT100;
+   4371:  CALL LASER_ON(1600);
+   4372:  A P[2871] 14mm/sec CNT100;
+   4373:  CALL LASER_ON(1600);
+   4374:  A P[2872] 14mm/sec CNT100;
+   4375:  CALL LASER_ON(1600);
+   4376:  A P[2873] 14mm/sec CNT100;
+   4377:  CALL LASER_ON(1600);
+   4378:  A P[2874] 14mm/sec CNT100;
+   4379:  CALL LASER_ON(1600);
+   4380:  A P[2875] 14mm/sec CNT100;
+   4381:  CALL LASER_ON(1600);
+   4382:  L P[2876] 14mm/sec CNT100;
+   4383:  CALL LASER_ON(1600);
+   4384:  A P[2877] 14mm/sec CNT100;
+   4385:  CALL LASER_ON(1600);
+   4386:  A P[2878] 14mm/sec CNT100;
+   4387:  CALL LASER_ON(1600);
+   4388:  A P[2879] 14mm/sec CNT100;
+   4389:  CALL LASER_ON(1600);
+   4390:  A P[2880] 14mm/sec CNT100;
+   4391:  CALL LASER_ON(1600);
+   4392:  A P[2881] 14mm/sec CNT100;
+   4393:  CALL LASER_ON(1600);
+   4394:  L P[2882] 14mm/sec CNT100;
+   4395:  CALL LASER_ON(1600);
+   4396:  A P[2883] 14mm/sec CNT100;
+   4397:  CALL LASER_ON(1600);
+   4398:  A P[2884] 14mm/sec CNT100;
+   4399:  CALL LASER_ON(1600);
+   4400:  A P[2885] 14mm/sec CNT100;
+   4401:  CALL LASER_ON(1600);
+   4402:  A P[2886] 14mm/sec CNT100;
+   4403:  CALL LASER_ON(1600);
+   4404:  A P[2887] 14mm/sec CNT100;
+   4405:  L P[2863] 14mm/sec CNT100;
+   4406:  CALL LASER_OFF;
+   4407:  L P[2912] 14mm/sec FINE;
+   4408:  CALL LASER_ON(1600);
+   4409:  L P[2913] 14mm/sec CNT100;
+   4410:  A P[2889] 14mm/sec CNT100;
+   4411:  A P[2890] 14mm/sec CNT100;
+   4412:  A P[2891] 14mm/sec CNT100;
+   4413:  A P[2892] 14mm/sec CNT100;
+   4414:  A P[2893] 14mm/sec CNT100;
+   4415:  L P[2894] 14mm/sec CNT100;
+   4416:  A P[2895] 14mm/sec CNT100;
+   4417:  A P[2896] 14mm/sec CNT100;
+   4418:  A P[2897] 14mm/sec CNT100;
+   4419:  A P[2898] 14mm/sec CNT100;
+   4420:  A P[2899] 14mm/sec CNT100;
+   4421:  L P[2900] 14mm/sec CNT100;
+   4422:  A P[2901] 14mm/sec CNT100;
+   4423:  A P[2902] 14mm/sec CNT100;
+   4424:  A P[2903] 14mm/sec CNT100;
+   4425:  A P[2904] 14mm/sec CNT100;
+   4426:  A P[2905] 14mm/sec CNT100;
+   4427:  L P[2906] 14mm/sec CNT100;
+   4428:  A P[2907] 14mm/sec CNT100;
+   4429:  A P[2908] 14mm/sec CNT100;
+   4430:  A P[2909] 14mm/sec CNT100;
+   4431:  A P[2910] 14mm/sec CNT100;
+   4432:  A P[2911] 14mm/sec CNT100;
+   4433:  L P[2912] 14mm/sec CNT100;
+   4434:  CALL LASER_OFF;
+   4435:  L P[2915] 14mm/sec FINE;
+   4436:  CALL LASER_ON(1600);
+   4437:  L P[2916] 14mm/sec CNT100;
+   4438:  CALL LASER_ON(1600);
+   4439:  A P[2917] 14mm/sec CNT100;
+   4440:  CALL LASER_ON(1600);
+   4441:  A P[2918] 14mm/sec CNT100;
+   4442:  CALL LASER_ON(1600);
+   4443:  A P[2919] 14mm/sec CNT100;
+   4444:  CALL LASER_ON(1600);
+   4445:  A P[2920] 14mm/sec CNT100;
+   4446:  CALL LASER_ON(1600);
+   4447:  A P[2921] 14mm/sec CNT100;
+   4448:  CALL LASER_ON(1600);
+   4449:  L P[2922] 14mm/sec CNT100;
+   4450:  CALL LASER_ON(1600);
+   4451:  A P[2923] 14mm/sec CNT100;
+   4452:  CALL LASER_ON(1600);
+   4453:  A P[2924] 14mm/sec CNT100;
+   4454:  CALL LASER_ON(1600);
+   4455:  A P[2925] 14mm/sec CNT100;
+   4456:  CALL LASER_ON(1600);
+   4457:  A P[2926] 14mm/sec CNT100;
+   4458:  CALL LASER_ON(1600);
+   4459:  A P[2927] 14mm/sec CNT100;
+   4460:  CALL LASER_ON(1600);
+   4461:  L P[2928] 14mm/sec CNT100;
+   4462:  CALL LASER_ON(1600);
+   4463:  A P[2929] 14mm/sec CNT100;
+   4464:  CALL LASER_ON(1600);
+   4465:  A P[2930] 14mm/sec CNT100;
+   4466:  CALL LASER_ON(1600);
+   4467:  A P[2931] 14mm/sec CNT100;
+   4468:  CALL LASER_ON(1600);
+   4469:  A P[2932] 14mm/sec CNT100;
+   4470:  CALL LASER_ON(1600);
+   4471:  A P[2933] 14mm/sec CNT100;
+   4472:  CALL LASER_ON(1600);
+   4473:  L P[2934] 14mm/sec CNT100;
+   4474:  CALL LASER_ON(1600);
+   4475:  A P[2935] 14mm/sec CNT100;
+   4476:  CALL LASER_ON(1600);
+   4477:  A P[2936] 14mm/sec CNT100;
+   4478:  CALL LASER_ON(1600);
+   4479:  A P[2937] 14mm/sec CNT100;
+   4480:  CALL LASER_ON(1600);
+   4481:  A P[2938] 14mm/sec CNT100;
+   4482:  CALL LASER_ON(1600);
+   4483:  A P[2939] 14mm/sec CNT100;
+   4484:  L P[2915] 14mm/sec CNT100;
+   4485:  CALL LASER_OFF;
+   4486:  L P[2964] 14mm/sec FINE;
+   4487:  CALL LASER_ON(1600);
+   4488:  L P[2965] 14mm/sec CNT100;
+   4489:  A P[2941] 14mm/sec CNT100;
+   4490:  A P[2942] 14mm/sec CNT100;
+   4491:  A P[2943] 14mm/sec CNT100;
+   4492:  A P[2944] 14mm/sec CNT100;
+   4493:  A P[2945] 14mm/sec CNT100;
+   4494:  L P[2946] 14mm/sec CNT100;
+   4495:  A P[2947] 14mm/sec CNT100;
+   4496:  A P[2948] 14mm/sec CNT100;
+   4497:  A P[2949] 14mm/sec CNT100;
+   4498:  A P[2950] 14mm/sec CNT100;
+   4499:  A P[2951] 14mm/sec CNT100;
+   4500:  L P[2952] 14mm/sec CNT100;
+   4501:  A P[2953] 14mm/sec CNT100;
+   4502:  A P[2954] 14mm/sec CNT100;
+   4503:  A P[2955] 14mm/sec CNT100;
+   4504:  A P[2956] 14mm/sec CNT100;
+   4505:  A P[2957] 14mm/sec CNT100;
+   4506:  L P[2958] 14mm/sec CNT100;
+   4507:  A P[2959] 14mm/sec CNT100;
+   4508:  A P[2960] 14mm/sec CNT100;
+   4509:  A P[2961] 14mm/sec CNT100;
+   4510:  A P[2962] 14mm/sec CNT100;
+   4511:  A P[2963] 14mm/sec CNT100;
+   4512:  L P[2964] 14mm/sec CNT100;
+   4513:  CALL LASER_OFF;
+   4514:  L P[2967] 14mm/sec FINE;
+   4515:  CALL LASER_ON(1600);
+   4516:  L P[2968] 14mm/sec CNT100;
+   4517:  CALL LASER_ON(1600);
+   4518:  A P[2969] 14mm/sec CNT100;
+   4519:  CALL LASER_ON(1600);
+   4520:  A P[2970] 14mm/sec CNT100;
+   4521:  CALL LASER_ON(1600);
+   4522:  A P[2971] 14mm/sec CNT100;
+   4523:  CALL LASER_ON(1600);
+   4524:  A P[2972] 14mm/sec CNT100;
+   4525:  CALL LASER_ON(1600);
+   4526:  A P[2973] 14mm/sec CNT100;
+   4527:  CALL LASER_ON(1600);
+   4528:  L P[2974] 14mm/sec CNT100;
+   4529:  CALL LASER_ON(1600);
+   4530:  A P[2975] 14mm/sec CNT100;
+   4531:  CALL LASER_ON(1600);
+   4532:  A P[2976] 14mm/sec CNT100;
+   4533:  CALL LASER_ON(1600);
+   4534:  A P[2977] 14mm/sec CNT100;
+   4535:  CALL LASER_ON(1600);
+   4536:  A P[2978] 14mm/sec CNT100;
+   4537:  CALL LASER_ON(1600);
+   4538:  A P[2979] 14mm/sec CNT100;
+   4539:  CALL LASER_ON(1600);
+   4540:  L P[2980] 14mm/sec CNT100;
+   4541:  CALL LASER_ON(1600);
+   4542:  A P[2981] 14mm/sec CNT100;
+   4543:  CALL LASER_ON(1600);
+   4544:  A P[2982] 14mm/sec CNT100;
+   4545:  CALL LASER_ON(1600);
+   4546:  A P[2983] 14mm/sec CNT100;
+   4547:  CALL LASER_ON(1600);
+   4548:  A P[2984] 14mm/sec CNT100;
+   4549:  CALL LASER_ON(1600);
+   4550:  A P[2985] 14mm/sec CNT100;
+   4551:  CALL LASER_ON(1600);
+   4552:  L P[2986] 14mm/sec CNT100;
+   4553:  CALL LASER_ON(1600);
+   4554:  A P[2987] 14mm/sec CNT100;
+   4555:  CALL LASER_ON(1600);
+   4556:  A P[2988] 14mm/sec CNT100;
+   4557:  CALL LASER_ON(1600);
+   4558:  A P[2989] 14mm/sec CNT100;
+   4559:  CALL LASER_ON(1600);
+   4560:  A P[2990] 14mm/sec CNT100;
+   4561:  CALL LASER_ON(1600);
+   4562:  A P[2991] 14mm/sec CNT100;
+   4563:  L P[2967] 14mm/sec CNT100;
+   4564:  CALL LASER_OFF;
+   4565:  L P[3016] 14mm/sec FINE;
+   4566:  CALL LASER_ON(1600);
+   4567:  L P[3017] 14mm/sec CNT100;
+   4568:  A P[2993] 14mm/sec CNT100;
+   4569:  A P[2994] 14mm/sec CNT100;
+   4570:  A P[2995] 14mm/sec CNT100;
+   4571:  A P[2996] 14mm/sec CNT100;
+   4572:  A P[2997] 14mm/sec CNT100;
+   4573:  L P[2998] 14mm/sec CNT100;
+   4574:  A P[2999] 14mm/sec CNT100;
+   4575:  A P[3000] 14mm/sec CNT100;
+   4576:  A P[3001] 14mm/sec CNT100;
+   4577:  A P[3002] 14mm/sec CNT100;
+   4578:  A P[3003] 14mm/sec CNT100;
+   4579:  L P[3004] 14mm/sec CNT100;
+   4580:  A P[3005] 14mm/sec CNT100;
+   4581:  A P[3006] 14mm/sec CNT100;
+   4582:  A P[3007] 14mm/sec CNT100;
+   4583:  A P[3008] 14mm/sec CNT100;
+   4584:  A P[3009] 14mm/sec CNT100;
+   4585:  L P[3010] 14mm/sec CNT100;
+   4586:  A P[3011] 14mm/sec CNT100;
+   4587:  A P[3012] 14mm/sec CNT100;
+   4588:  A P[3013] 14mm/sec CNT100;
+   4589:  A P[3014] 14mm/sec CNT100;
+   4590:  A P[3015] 14mm/sec CNT100;
+   4591:  L P[3016] 14mm/sec CNT100;
+   4592:  CALL LASER_OFF;
+   4593:  L P[3019] 14mm/sec FINE;
+   4594:  CALL LASER_ON(1600);
+   4595:  L P[3020] 14mm/sec CNT100;
+   4596:  CALL LASER_ON(1600);
+   4597:  A P[3021] 14mm/sec CNT100;
+   4598:  CALL LASER_ON(1600);
+   4599:  A P[3022] 14mm/sec CNT100;
+   4600:  CALL LASER_ON(1600);
+   4601:  A P[3023] 14mm/sec CNT100;
+   4602:  CALL LASER_ON(1600);
+   4603:  A P[3024] 14mm/sec CNT100;
+   4604:  CALL LASER_ON(1600);
+   4605:  A P[3025] 14mm/sec CNT100;
+   4606:  CALL LASER_ON(1600);
+   4607:  L P[3026] 14mm/sec CNT100;
+   4608:  CALL LASER_ON(1600);
+   4609:  A P[3027] 14mm/sec CNT100;
+   4610:  CALL LASER_ON(1600);
+   4611:  A P[3028] 14mm/sec CNT100;
+   4612:  CALL LASER_ON(1600);
+   4613:  A P[3029] 14mm/sec CNT100;
+   4614:  CALL LASER_ON(1600);
+   4615:  A P[3030] 14mm/sec CNT100;
+   4616:  CALL LASER_ON(1600);
+   4617:  A P[3031] 14mm/sec CNT100;
+   4618:  CALL LASER_ON(1600);
+   4619:  L P[3032] 14mm/sec CNT100;
+   4620:  CALL LASER_ON(1600);
+   4621:  A P[3033] 14mm/sec CNT100;
+   4622:  CALL LASER_ON(1600);
+   4623:  A P[3034] 14mm/sec CNT100;
+   4624:  CALL LASER_ON(1600);
+   4625:  A P[3035] 14mm/sec CNT100;
+   4626:  CALL LASER_ON(1600);
+   4627:  A P[3036] 14mm/sec CNT100;
+   4628:  CALL LASER_ON(1600);
+   4629:  A P[3037] 14mm/sec CNT100;
+   4630:  CALL LASER_ON(1600);
+   4631:  L P[3038] 14mm/sec CNT100;
+   4632:  CALL LASER_ON(1600);
+   4633:  A P[3039] 14mm/sec CNT100;
+   4634:  CALL LASER_ON(1600);
+   4635:  A P[3040] 14mm/sec CNT100;
+   4636:  CALL LASER_ON(1600);
+   4637:  A P[3041] 14mm/sec CNT100;
+   4638:  CALL LASER_ON(1600);
+   4639:  A P[3042] 14mm/sec CNT100;
+   4640:  CALL LASER_ON(1600);
+   4641:  A P[3043] 14mm/sec CNT100;
+   4642:  L P[3019] 14mm/sec CNT100;
+   4643:  CALL LASER_OFF;
+   4644:  L P[3068] 14mm/sec FINE;
+   4645:  CALL LASER_ON(1600);
+   4646:  L P[3069] 14mm/sec CNT100;
+   4647:  A P[3045] 14mm/sec CNT100;
+   4648:  A P[3046] 14mm/sec CNT100;
+   4649:  A P[3047] 14mm/sec CNT100;
+   4650:  A P[3048] 14mm/sec CNT100;
+   4651:  A P[3049] 14mm/sec CNT100;
+   4652:  L P[3050] 14mm/sec CNT100;
+   4653:  A P[3051] 14mm/sec CNT100;
+   4654:  A P[3052] 14mm/sec CNT100;
+   4655:  A P[3053] 14mm/sec CNT100;
+   4656:  A P[3054] 14mm/sec CNT100;
+   4657:  A P[3055] 14mm/sec CNT100;
+   4658:  L P[3056] 14mm/sec CNT100;
+   4659:  A P[3057] 14mm/sec CNT100;
+   4660:  A P[3058] 14mm/sec CNT100;
+   4661:  A P[3059] 14mm/sec CNT100;
+   4662:  A P[3060] 14mm/sec CNT100;
+   4663:  A P[3061] 14mm/sec CNT100;
+   4664:  L P[3062] 14mm/sec CNT100;
+   4665:  A P[3063] 14mm/sec CNT100;
+   4666:  A P[3064] 14mm/sec CNT100;
+   4667:  A P[3065] 14mm/sec CNT100;
+   4668:  A P[3066] 14mm/sec CNT100;
+   4669:  A P[3067] 14mm/sec CNT100;
+   4670:  L P[3068] 14mm/sec CNT100;
+   4671:  CALL LASER_OFF;
+   4672:  L P[3071] 14mm/sec FINE;
+   4673:  CALL LASER_ON(1600);
+   4674:  L P[3072] 14mm/sec CNT100;
+   4675:  CALL LASER_ON(1600);
+   4676:  A P[3073] 14mm/sec CNT100;
+   4677:  CALL LASER_ON(1600);
+   4678:  A P[3074] 14mm/sec CNT100;
+   4679:  CALL LASER_ON(1600);
+   4680:  A P[3075] 14mm/sec CNT100;
+   4681:  CALL LASER_ON(1600);
+   4682:  A P[3076] 14mm/sec CNT100;
+   4683:  CALL LASER_ON(1600);
+   4684:  A P[3077] 14mm/sec CNT100;
+   4685:  CALL LASER_ON(1600);
+   4686:  L P[3078] 14mm/sec CNT100;
+   4687:  CALL LASER_ON(1600);
+   4688:  A P[3079] 14mm/sec CNT100;
+   4689:  CALL LASER_ON(1600);
+   4690:  A P[3080] 14mm/sec CNT100;
+   4691:  CALL LASER_ON(1600);
+   4692:  A P[3081] 14mm/sec CNT100;
+   4693:  CALL LASER_ON(1600);
+   4694:  A P[3082] 14mm/sec CNT100;
+   4695:  CALL LASER_ON(1600);
+   4696:  A P[3083] 14mm/sec CNT100;
+   4697:  CALL LASER_ON(1600);
+   4698:  L P[3084] 14mm/sec CNT100;
+   4699:  CALL LASER_ON(1600);
+   4700:  A P[3085] 14mm/sec CNT100;
+   4701:  CALL LASER_ON(1600);
+   4702:  A P[3086] 14mm/sec CNT100;
+   4703:  CALL LASER_ON(1600);
+   4704:  A P[3087] 14mm/sec CNT100;
+   4705:  CALL LASER_ON(1600);
+   4706:  A P[3088] 14mm/sec CNT100;
+   4707:  CALL LASER_ON(1600);
+   4708:  A P[3089] 14mm/sec CNT100;
+   4709:  CALL LASER_ON(1600);
+   4710:  L P[3090] 14mm/sec CNT100;
+   4711:  CALL LASER_ON(1600);
+   4712:  A P[3091] 14mm/sec CNT100;
+   4713:  CALL LASER_ON(1600);
+   4714:  A P[3092] 14mm/sec CNT100;
+   4715:  CALL LASER_ON(1600);
+   4716:  A P[3093] 14mm/sec CNT100;
+   4717:  CALL LASER_ON(1600);
+   4718:  A P[3094] 14mm/sec CNT100;
+   4719:  CALL LASER_ON(1600);
+   4720:  A P[3095] 14mm/sec CNT100;
+   4721:  L P[3071] 14mm/sec CNT100;
+   4722:  CALL LASER_OFF;
+   4723:  L P[3120] 14mm/sec FINE;
+   4724:  CALL LASER_ON(1600);
+   4725:  L P[3121] 14mm/sec CNT100;
+   4726:  A P[3097] 14mm/sec CNT100;
+   4727:  A P[3098] 14mm/sec CNT100;
+   4728:  A P[3099] 14mm/sec CNT100;
+   4729:  A P[3100] 14mm/sec CNT100;
+   4730:  A P[3101] 14mm/sec CNT100;
+   4731:  L P[3102] 14mm/sec CNT100;
+   4732:  A P[3103] 14mm/sec CNT100;
+   4733:  A P[3104] 14mm/sec CNT100;
+   4734:  A P[3105] 14mm/sec CNT100;
+   4735:  A P[3106] 14mm/sec CNT100;
+   4736:  A P[3107] 14mm/sec CNT100;
+   4737:  L P[3108] 14mm/sec CNT100;
+   4738:  A P[3109] 14mm/sec CNT100;
+   4739:  A P[3110] 14mm/sec CNT100;
+   4740:  A P[3111] 14mm/sec CNT100;
+   4741:  A P[3112] 14mm/sec CNT100;
+   4742:  A P[3113] 14mm/sec CNT100;
+   4743:  L P[3114] 14mm/sec CNT100;
+   4744:  A P[3115] 14mm/sec CNT100;
+   4745:  A P[3116] 14mm/sec CNT100;
+   4746:  A P[3117] 14mm/sec CNT100;
+   4747:  A P[3118] 14mm/sec CNT100;
+   4748:  A P[3119] 14mm/sec CNT100;
+   4749:  L P[3120] 14mm/sec CNT100;
+   4750:  CALL LASER_OFF;
+   4751:  CALL CLOSE_GAS;
+   4752:  CALL FEED_OFF(1,2.8);
+   4753:  L P[2000] 14mm/sec FINE;
+   4754:  TIMER[1]=STOP ;
+
+/POS
+P[1]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    100.000  mm,  	Y =    40.000  mm,  	Z =      0.000  mm,
+	W =   -.000 deg,     	P =      .000 deg,  	R =   -.000 deg
+};
+P[2]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[4]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[5]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[6]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[7]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[8]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[9]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[10]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[11]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[12]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[13]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[14]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[15]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[16]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[17]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[18]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[19]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[20]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[21]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[22]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[23]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[24]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[25]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[26]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[27]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    0.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[28]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[29]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[30]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[31]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[32]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[33]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[34]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[35]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[36]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[37]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[38]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[39]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[40]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[41]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[42]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[43]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[44]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[45]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[46]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[47]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[48]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[49]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[50]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[51]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[52]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[53]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    1.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[54]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[55]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[56]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[57]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[58]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[59]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[60]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[61]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[62]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[63]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[64]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[65]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[66]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[67]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[68]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[69]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[70]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[71]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[72]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[73]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[74]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[75]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[76]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[77]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[78]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[79]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    2.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[80]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[81]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[82]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[83]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[84]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[85]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[86]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[87]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[88]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[89]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[90]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[91]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[92]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[93]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[94]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[95]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[96]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[97]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[98]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[99]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[100]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[101]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[102]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[103]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[104]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[105]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    3.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[106]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[107]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[108]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[109]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[110]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[111]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[112]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[113]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[114]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[115]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[116]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[117]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[118]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[119]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[120]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[121]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[122]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[123]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[124]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[125]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[126]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[127]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[128]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[129]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[130]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[131]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    4.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[132]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[133]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[134]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[135]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[136]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[137]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[138]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[139]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[140]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[141]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[142]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[143]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[144]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[145]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[146]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[147]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[148]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[149]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[150]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[151]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[152]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[153]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[154]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[155]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[156]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[157]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    5.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[158]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[159]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[160]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[161]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[162]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[163]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[164]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[165]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[166]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[167]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[168]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[169]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[170]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[171]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[172]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[173]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[174]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[175]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[176]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[177]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[178]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[179]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[180]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[181]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[182]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[183]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    6.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[184]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[185]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[186]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[187]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[188]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[189]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[190]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[191]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[192]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[193]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[194]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[195]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[196]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[197]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[198]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[199]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[200]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[201]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[202]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[203]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[204]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[205]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[206]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[207]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[208]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[209]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    7.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[210]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[211]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[212]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[213]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[214]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[215]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[216]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[217]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[218]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[219]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[220]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[221]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[222]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[223]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[224]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[225]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[226]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[227]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[228]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[229]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[230]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[231]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[232]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[233]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[234]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[235]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    8.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[236]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[237]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[238]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[239]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[240]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[241]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[242]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[243]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[244]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[245]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[246]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[247]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[248]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[249]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[250]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[251]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[252]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[253]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[254]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[255]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[256]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[257]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[258]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[259]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[260]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[261]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =    9.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[262]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[263]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[264]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[265]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[266]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[267]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[268]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[269]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[270]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[271]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[272]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[273]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[274]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[275]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[276]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[277]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[278]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[279]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[280]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[281]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[282]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[283]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[284]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[285]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[286]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[287]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   10.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[288]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[289]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[290]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[291]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[292]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[293]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[294]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[295]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[296]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[297]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[298]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[299]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[300]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[301]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[302]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[303]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[304]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[305]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[306]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[307]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[308]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[309]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[310]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[311]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[312]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[313]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   11.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[314]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[315]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[316]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[317]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[318]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[319]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[320]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[321]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[322]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[323]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[324]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[325]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[326]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[327]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[328]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[329]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[330]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[331]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[332]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[333]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[334]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[335]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[336]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[337]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[338]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[339]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   12.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[340]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[341]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[342]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[343]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[344]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[345]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[346]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[347]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[348]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[349]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[350]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[351]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[352]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[353]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[354]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[355]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[356]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[357]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[358]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[359]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[360]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[361]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[362]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[363]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[364]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[365]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   13.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[366]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[367]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[368]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[369]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[370]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[371]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[372]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[373]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[374]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[375]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[376]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[377]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[378]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[379]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[380]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[381]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[382]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[383]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[384]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[385]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[386]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[387]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[388]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[389]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[390]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[391]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   14.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[392]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[393]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[394]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[395]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[396]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[397]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[398]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[399]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[400]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[401]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[402]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[403]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[404]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[405]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[406]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[407]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[408]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[409]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[410]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[411]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[412]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[413]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[414]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[415]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[416]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[417]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   15.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[418]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[419]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[420]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[421]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[422]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[423]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[424]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[425]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[426]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[427]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[428]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[429]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[430]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[431]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[432]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[433]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[434]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[435]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[436]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[437]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[438]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[439]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[440]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[441]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[442]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[443]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   16.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[444]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[445]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[446]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[447]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[448]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[449]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[450]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[451]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[452]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[453]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[454]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[455]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[456]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[457]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[458]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[459]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[460]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[461]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[462]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[463]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[464]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[465]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[466]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[467]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[468]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[469]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   17.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[470]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[471]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[472]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[473]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[474]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[475]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[476]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[477]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[478]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[479]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[480]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[481]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[482]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[483]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[484]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[485]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[486]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[487]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[488]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[489]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[490]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[491]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[492]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[493]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[494]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[495]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   18.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[496]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[497]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[498]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[499]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[500]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[501]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[502]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[503]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[504]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[505]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[506]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[507]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[508]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[509]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[510]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[511]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[512]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[513]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[514]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[515]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[516]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[517]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[518]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[519]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[520]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[521]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   19.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[522]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[523]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[524]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[525]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[526]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[527]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[528]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[529]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[530]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[531]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[532]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[533]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[534]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[535]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[536]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[537]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[538]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[539]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[540]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[541]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[542]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[543]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[544]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[545]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[546]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[547]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   20.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[548]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[549]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[550]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[551]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[552]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[553]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[554]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[555]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[556]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[557]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[558]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[559]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[560]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[561]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[562]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[563]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[564]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[565]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[566]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[567]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[568]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[569]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[570]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[571]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[572]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[573]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   21.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[574]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[575]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[576]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[577]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[578]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[579]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[580]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[581]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[582]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[583]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[584]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[585]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[586]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[587]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[588]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[589]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[590]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[591]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[592]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[593]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[594]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[595]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[596]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[597]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[598]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[599]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   22.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[600]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[601]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[602]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[603]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[604]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[605]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[606]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[607]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[608]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[609]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[610]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[611]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[612]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[613]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[614]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[615]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[616]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[617]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[618]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[619]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[620]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[621]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[622]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[623]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[624]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[625]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   23.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[626]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[627]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[628]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[629]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[630]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[631]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[632]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[633]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[634]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[635]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[636]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[637]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[638]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[639]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[640]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[641]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[642]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[643]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[644]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[645]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[646]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[647]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[648]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[649]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[650]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[651]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   24.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[652]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[653]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[654]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[655]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[656]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[657]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[658]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[659]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[660]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[661]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[662]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[663]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[664]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[665]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[666]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[667]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[668]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[669]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[670]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[671]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[672]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[673]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[674]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[675]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[676]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[677]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   25.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[678]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[679]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[680]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[681]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[682]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[683]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[684]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[685]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[686]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[687]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[688]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[689]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[690]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[691]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[692]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[693]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[694]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[695]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[696]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[697]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[698]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[699]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[700]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[701]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[702]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[703]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   26.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[704]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[705]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[706]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[707]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[708]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[709]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[710]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[711]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[712]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[713]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[714]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[715]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[716]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[717]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[718]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[719]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[720]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[721]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[722]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[723]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[724]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[725]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[726]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[727]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[728]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[729]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   27.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[730]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[731]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[732]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[733]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[734]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[735]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[736]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[737]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[738]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[739]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[740]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[741]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[742]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[743]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[744]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[745]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[746]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[747]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[748]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[749]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[750]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[751]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[752]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[753]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[754]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[755]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   28.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[756]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[757]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[758]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[759]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[760]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[761]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[762]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[763]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[764]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[765]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[766]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[767]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[768]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[769]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[770]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[771]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[772]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[773]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[774]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[775]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[776]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[777]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[778]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[779]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[780]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[781]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   29.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[782]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[783]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[784]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[785]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[786]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[787]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[788]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[789]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[790]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[791]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[792]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[793]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[794]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[795]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[796]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[797]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[798]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[799]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[800]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[801]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[802]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[803]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[804]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[805]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[806]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[807]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   30.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[808]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[809]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[810]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[811]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[812]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[813]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[814]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[815]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[816]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[817]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[818]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[819]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[820]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[821]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[822]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[823]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[824]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[825]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[826]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[827]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[828]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[829]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[830]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[831]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[832]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[833]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   31.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[834]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[835]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[836]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[837]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[838]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[839]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[840]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[841]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[842]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[843]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[844]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[845]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[846]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[847]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[848]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[849]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[850]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[851]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[852]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[853]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[854]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[855]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[856]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[857]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[858]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[859]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   32.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[860]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[861]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[862]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[863]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[864]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[865]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[866]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[867]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[868]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[869]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[870]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[871]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[872]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[873]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[874]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[875]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[876]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[877]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[878]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[879]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[880]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[881]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[882]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[883]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[884]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[885]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   33.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[886]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[887]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[888]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[889]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[890]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[891]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[892]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[893]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[894]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[895]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[896]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[897]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[898]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[899]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[900]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[901]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[902]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[903]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[904]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[905]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[906]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[907]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[908]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[909]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[910]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[911]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   34.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[912]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[913]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[914]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[915]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[916]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[917]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[918]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[919]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[920]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[921]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[922]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[923]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[924]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[925]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[926]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[927]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[928]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[929]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[930]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[931]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[932]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[933]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[934]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[935]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[936]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[937]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   35.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[938]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[939]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[940]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[941]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[942]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[943]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[944]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[945]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[946]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[947]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[948]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[949]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[950]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[951]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[952]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[953]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[954]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[955]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[956]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[957]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[958]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[959]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[960]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[961]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[962]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[963]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   36.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[964]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[965]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[966]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[967]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[968]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[969]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[970]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[971]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[972]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[973]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[974]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[975]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[976]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[977]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[978]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[979]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[980]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[981]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[982]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[983]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[984]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[985]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[986]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[987]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[988]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[989]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   37.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[990]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[991]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[992]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[993]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[994]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[995]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[996]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[997]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[998]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[999]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1000]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1001]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1002]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1003]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1004]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1005]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1006]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1007]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1008]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1009]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1010]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1011]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1012]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1013]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1014]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1015]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   38.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1016]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1017]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1018]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1019]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1020]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1021]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1022]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1023]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1024]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1025]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1026]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1027]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1028]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1029]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1030]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1031]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1032]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1033]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1034]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1035]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1036]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1037]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1038]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1039]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1040]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1041]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   39.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1042]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1043]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1044]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1045]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1046]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1047]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1048]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1049]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1050]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1051]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1052]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1053]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1054]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1055]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1056]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1057]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1058]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1059]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1060]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1061]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1062]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1063]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1064]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1065]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1066]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1067]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   40.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1068]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1069]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1070]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1071]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1072]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1073]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1074]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1075]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1076]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1077]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1078]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1079]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1080]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1081]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1082]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1083]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1084]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1085]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1086]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1087]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1088]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1089]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1090]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1091]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1092]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1093]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   41.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1094]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1095]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1096]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1097]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1098]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1099]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1100]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1101]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1102]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1103]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1104]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1105]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1106]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1107]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1108]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1109]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1110]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1111]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1112]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1113]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1114]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1115]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1116]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1117]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1118]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1119]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   42.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1120]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1121]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1122]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1123]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1124]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1125]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1126]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1127]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1128]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1129]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1130]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1131]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1132]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1133]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1134]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1135]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1136]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1137]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1138]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1139]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1140]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1141]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1142]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1143]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1144]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1145]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   43.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1146]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1147]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1148]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1149]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1150]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1151]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1152]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1153]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1154]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1155]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1156]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1157]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1158]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1159]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1160]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1161]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1162]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1163]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1164]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1165]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1166]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1167]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1168]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1169]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1170]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1171]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   44.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1172]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1173]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1174]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1175]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1176]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1177]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1178]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1179]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1180]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1181]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1182]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1183]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1184]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1185]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1186]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1187]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1188]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1189]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1190]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1191]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1192]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1193]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1194]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1195]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1196]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1197]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   45.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1198]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1199]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1200]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1201]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1202]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1203]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1204]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1205]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1206]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1207]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1208]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1209]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1210]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1211]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1212]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1213]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1214]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1215]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1216]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1217]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1218]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1219]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1220]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1221]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1222]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1223]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   46.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1224]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1225]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1226]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1227]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1228]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1229]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1230]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1231]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1232]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1233]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1234]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1235]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1236]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1237]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1238]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1239]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1240]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1241]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1242]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1243]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1244]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1245]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1246]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1247]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1248]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1249]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   47.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1250]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1251]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1252]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1253]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1254]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1255]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1256]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1257]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1258]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1259]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1260]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1261]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1262]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1263]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1264]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1265]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1266]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1267]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1268]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1269]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1270]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1271]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1272]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1273]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1274]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1275]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   48.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1276]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1277]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1278]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1279]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1280]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1281]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1282]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1283]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1284]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1285]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1286]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1287]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1288]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1289]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1290]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1291]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1292]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1293]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1294]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1295]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1296]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1297]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1298]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1299]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1300]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1301]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   49.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1302]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1303]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1304]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1305]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1306]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1307]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1308]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1309]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1310]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1311]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1312]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1313]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1314]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1315]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1316]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1317]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1318]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1319]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1320]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1321]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1322]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1323]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1324]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1325]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1326]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1327]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   50.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1328]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1329]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1330]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1331]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1332]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1333]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1334]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1335]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1336]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1337]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1338]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1339]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1340]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1341]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1342]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1343]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1344]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1345]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1346]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1347]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1348]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1349]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1350]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1351]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1352]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1353]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   51.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1354]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1355]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1356]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1357]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1358]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1359]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1360]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1361]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1362]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1363]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1364]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1365]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1366]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1367]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1368]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1369]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1370]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1371]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1372]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1373]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1374]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1375]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1376]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1377]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1378]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1379]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   52.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1380]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1381]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1382]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1383]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1384]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1385]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1386]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1387]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1388]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1389]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1390]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1391]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1392]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1393]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1394]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1395]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1396]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1397]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1398]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1399]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1400]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1401]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1402]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1403]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1404]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1405]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   53.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1406]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1407]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1408]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1409]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1410]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1411]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1412]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1413]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1414]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1415]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1416]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1417]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1418]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1419]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1420]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1421]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1422]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1423]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1424]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1425]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1426]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1427]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1428]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1429]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1430]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1431]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   54.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1432]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1433]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1434]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1435]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1436]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1437]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1438]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1439]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1440]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1441]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1442]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1443]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1444]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1445]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1446]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1447]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1448]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1449]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1450]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1451]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1452]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1453]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1454]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1455]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1456]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1457]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   55.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1458]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1459]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1460]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1461]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1462]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1463]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1464]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1465]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1466]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1467]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1468]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1469]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1470]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1471]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1472]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1473]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1474]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1475]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1476]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1477]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1478]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1479]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1480]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1481]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1482]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1483]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   56.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1484]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1485]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1486]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1487]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1488]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1489]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1490]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1491]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1492]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1493]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1494]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1495]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1496]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1497]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1498]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1499]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1500]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1501]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1502]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1503]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1504]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1505]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1506]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1507]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1508]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1509]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   57.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1510]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1511]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1512]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1513]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1514]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1515]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1516]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1517]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1518]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1519]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1520]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1521]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1522]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1523]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1524]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1525]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1526]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1527]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1528]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1529]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1530]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1531]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1532]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1533]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1534]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1535]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   58.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1536]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1537]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1538]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1539]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1540]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1541]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1542]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1543]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1544]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1545]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1546]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1547]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1548]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1549]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1550]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1551]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1552]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1553]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1554]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1555]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1556]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1557]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1558]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1559]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1560]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1561]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   59.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1562]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1563]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1564]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1565]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1566]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1567]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1568]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1569]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1570]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1571]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1572]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1573]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1574]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1575]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1576]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1577]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1578]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1579]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1580]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1581]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1582]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1583]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1584]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1585]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1586]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1587]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   60.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1588]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1589]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1590]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1591]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1592]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1593]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1594]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1595]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1596]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1597]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1598]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1599]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1600]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1601]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1602]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1603]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1604]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1605]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1606]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1607]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1608]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1609]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1610]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1611]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1612]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1613]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   61.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1614]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1615]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1616]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1617]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1618]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1619]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1620]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1621]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1622]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1623]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1624]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1625]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1626]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1627]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1628]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1629]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1630]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1631]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1632]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1633]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1634]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1635]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1636]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1637]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1638]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1639]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   62.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1640]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1641]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1642]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1643]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1644]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1645]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1646]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1647]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1648]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1649]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1650]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1651]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1652]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1653]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1654]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1655]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1656]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1657]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1658]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1659]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1660]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1661]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1662]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1663]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1664]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1665]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   63.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1666]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1667]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1668]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1669]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1670]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1671]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1672]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1673]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1674]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1675]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1676]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1677]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1678]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1679]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1680]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1681]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1682]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1683]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1684]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1685]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1686]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1687]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1688]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1689]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1690]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1691]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   64.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1692]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1693]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1694]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1695]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1696]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1697]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1698]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1699]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1700]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1701]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1702]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1703]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1704]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1705]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1706]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1707]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1708]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1709]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1710]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1711]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1712]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1713]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1714]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1715]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1716]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1717]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   65.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1718]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1719]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1720]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1721]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1722]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1723]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1724]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1725]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1726]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1727]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1728]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1729]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1730]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1731]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1732]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1733]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1734]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1735]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1736]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1737]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1738]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1739]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1740]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1741]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1742]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1743]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   66.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1744]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1745]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1746]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1747]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1748]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1749]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1750]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1751]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1752]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1753]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1754]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1755]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1756]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1757]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1758]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1759]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1760]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1761]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1762]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1763]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1764]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1765]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1766]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1767]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1768]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1769]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   67.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1770]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1771]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1772]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1773]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1774]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1775]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1776]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1777]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1778]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1779]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1780]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1781]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1782]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1783]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1784]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1785]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1786]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1787]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1788]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1789]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1790]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1791]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1792]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1793]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1794]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1795]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   68.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1796]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1797]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1798]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1799]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1800]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1801]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1802]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1803]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1804]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1805]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1806]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1807]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1808]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1809]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1810]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1811]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1812]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1813]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1814]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1815]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1816]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1817]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1818]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1819]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1820]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1821]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   69.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1822]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1823]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1824]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1825]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1826]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1827]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1828]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1829]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1830]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1831]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1832]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1833]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1834]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1835]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1836]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1837]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1838]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1839]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1840]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1841]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1842]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1843]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1844]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1845]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1846]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1847]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   70.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1848]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1849]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1850]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1851]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1852]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1853]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1854]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1855]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1856]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1857]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1858]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1859]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1860]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1861]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1862]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1863]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1864]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1865]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1866]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1867]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1868]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1869]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1870]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1871]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1872]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1873]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   71.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1874]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1875]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1876]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1877]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1878]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1879]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1880]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1881]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1882]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1883]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1884]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1885]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1886]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1887]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1888]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1889]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1890]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1891]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1892]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1893]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1894]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1895]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1896]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1897]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1898]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1899]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   72.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1900]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1901]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1902]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1903]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1904]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1905]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1906]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1907]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1908]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1909]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1910]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1911]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1912]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1913]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1914]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1915]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1916]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1917]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1918]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1919]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1920]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1921]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1922]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1923]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1924]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1925]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   73.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1926]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1927]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1928]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1929]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1930]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1931]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1932]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1933]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1934]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1935]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1936]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1937]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1938]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1939]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1940]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1941]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1942]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1943]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1944]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1945]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1946]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1947]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1948]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1949]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1950]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1951]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   74.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1952]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1953]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1954]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1955]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1956]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1957]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1958]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1959]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1960]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1961]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1962]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1963]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1964]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1965]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1966]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1967]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1968]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1969]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1970]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1971]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1972]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1973]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1974]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1975]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1976]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1977]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   75.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1978]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1979]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1980]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1981]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1982]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1983]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1984]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1985]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1986]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1987]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1988]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1989]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1990]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1991]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1992]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1993]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1994]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1995]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1996]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1997]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1998]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[1999]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2000]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2001]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2002]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2003]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   76.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2004]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2005]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2006]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2007]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2008]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2009]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2010]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2011]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2012]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2013]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2014]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2015]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2016]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2017]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2018]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2019]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2020]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2021]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2022]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2023]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2024]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2025]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2026]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2027]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2028]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2029]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   77.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2030]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2031]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2032]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2033]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2034]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2035]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2036]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2037]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2038]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2039]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2040]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2041]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2042]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2043]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2044]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2045]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2046]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2047]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2048]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2049]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2050]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2051]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2052]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2053]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2054]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2055]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   78.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2056]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2057]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2058]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2059]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2060]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2061]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2062]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2063]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2064]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2065]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2066]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2067]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2068]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2069]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2070]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2071]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2072]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2073]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2074]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2075]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2076]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2077]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2078]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2079]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2080]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2081]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   79.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2082]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2083]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2084]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2085]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2086]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2087]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2088]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2089]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2090]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2091]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2092]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2093]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2094]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2095]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2096]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2097]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2098]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2099]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2100]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2101]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2102]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2103]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2104]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2105]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2106]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2107]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   80.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2108]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2109]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2110]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2111]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2112]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2113]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2114]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2115]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2116]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2117]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2118]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2119]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2120]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2121]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2122]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2123]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2124]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2125]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2126]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2127]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2128]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2129]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2130]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2131]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2132]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2133]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   81.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2134]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2135]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2136]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2137]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2138]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2139]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2140]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2141]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2142]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2143]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2144]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2145]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2146]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2147]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2148]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2149]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2150]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2151]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2152]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2153]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2154]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2155]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2156]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2157]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2158]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2159]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   82.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2160]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2161]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2162]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2163]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2164]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2165]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2166]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2167]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2168]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2169]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2170]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2171]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2172]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2173]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2174]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2175]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2176]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2177]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2178]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2179]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2180]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2181]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2182]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2183]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2184]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2185]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   83.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2186]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2187]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2188]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2189]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2190]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2191]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2192]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2193]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2194]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2195]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2196]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2197]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2198]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2199]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2200]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2201]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2202]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2203]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2204]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2205]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2206]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2207]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2208]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2209]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2210]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2211]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   84.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2212]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2213]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2214]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2215]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2216]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2217]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2218]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2219]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2220]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2221]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2222]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2223]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2224]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2225]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2226]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2227]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2228]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2229]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2230]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2231]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2232]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2233]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2234]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2235]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2236]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2237]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   85.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2238]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2239]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2240]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2241]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2242]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2243]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2244]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2245]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2246]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2247]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2248]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2249]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2250]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2251]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2252]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2253]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2254]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2255]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2256]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2257]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2258]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2259]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2260]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2261]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2262]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2263]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   86.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2264]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2265]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2266]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2267]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2268]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2269]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2270]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2271]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2272]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2273]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2274]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2275]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2276]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2277]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2278]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2279]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2280]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2281]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2282]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2283]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2284]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2285]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2286]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2287]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2288]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2289]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   87.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2290]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2291]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2292]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2293]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2294]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2295]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2296]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2297]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2298]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2299]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2300]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2301]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2302]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2303]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2304]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2305]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2306]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2307]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2308]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2309]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2310]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2311]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2312]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2313]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2314]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2315]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   88.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2316]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2317]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2318]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2319]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2320]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2321]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2322]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2323]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2324]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2325]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2326]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2327]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2328]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2329]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2330]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2331]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2332]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2333]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2334]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2335]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2336]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2337]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2338]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2339]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2340]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2341]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   89.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2342]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2343]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2344]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2345]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2346]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2347]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2348]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2349]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2350]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2351]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2352]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2353]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2354]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2355]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2356]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2357]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2358]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2359]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2360]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2361]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2362]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2363]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2364]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2365]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2366]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2367]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   90.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2368]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2369]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2370]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2371]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2372]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2373]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2374]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2375]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2376]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2377]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2378]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2379]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2380]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2381]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2382]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2383]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2384]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2385]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2386]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2387]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2388]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2389]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2390]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2391]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2392]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2393]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   91.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2394]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2395]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2396]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2397]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2398]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2399]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2400]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2401]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2402]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2403]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2404]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2405]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2406]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2407]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2408]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2409]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2410]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2411]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2412]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2413]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2414]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2415]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2416]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2417]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2418]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2419]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   92.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2420]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2421]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2422]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2423]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2424]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2425]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2426]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2427]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2428]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2429]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2430]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2431]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2432]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2433]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2434]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2435]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2436]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2437]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2438]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2439]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2440]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2441]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2442]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2443]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2444]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2445]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   93.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2446]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2447]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2448]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2449]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2450]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2451]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2452]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2453]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2454]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2455]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2456]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2457]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2458]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2459]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2460]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2461]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2462]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2463]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2464]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2465]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2466]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2467]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2468]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2469]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2470]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2471]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   94.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2472]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2473]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2474]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2475]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2476]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2477]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2478]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2479]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2480]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2481]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2482]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2483]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2484]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2485]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2486]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2487]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2488]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2489]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2490]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2491]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2492]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2493]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2494]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2495]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2496]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2497]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   95.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2498]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2499]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2500]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2501]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2502]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2503]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2504]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2505]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2506]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2507]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2508]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2509]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2510]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2511]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2512]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2513]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2514]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2515]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2516]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2517]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2518]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2519]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2520]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2521]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2522]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2523]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   96.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2524]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2525]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2526]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2527]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2528]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2529]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2530]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2531]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2532]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2533]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2534]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2535]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2536]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2537]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2538]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2539]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2540]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2541]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2542]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2543]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2544]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2545]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2546]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2547]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2548]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2549]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   97.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2550]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2551]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2552]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2553]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2554]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2555]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2556]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2557]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2558]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2559]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2560]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2561]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2562]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2563]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2564]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2565]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2566]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2567]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2568]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2569]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2570]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2571]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2572]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2573]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2574]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2575]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   98.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2576]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2577]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2578]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2579]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2580]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2581]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2582]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2583]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2584]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2585]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2586]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2587]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2588]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2589]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2590]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2591]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2592]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2593]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2594]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2595]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2596]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2597]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2598]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2599]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2600]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2601]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =   99.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2602]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2603]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2604]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2605]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2606]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2607]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2608]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2609]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2610]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2611]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2612]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2613]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2614]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2615]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2616]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2617]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2618]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2619]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2620]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2621]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2622]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2623]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2624]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2625]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2626]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2627]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  100.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2628]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2629]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2630]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2631]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2632]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2633]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2634]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2635]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2636]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2637]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2638]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2639]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2640]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2641]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2642]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2643]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2644]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2645]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2646]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2647]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2648]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2649]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2650]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2651]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2652]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2653]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  101.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2654]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2655]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2656]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2657]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2658]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2659]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2660]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2661]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2662]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2663]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2664]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2665]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2666]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2667]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2668]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2669]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2670]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2671]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2672]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2673]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2674]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2675]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2676]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2677]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2678]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2679]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  102.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2680]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2681]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2682]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2683]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2684]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2685]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2686]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2687]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2688]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2689]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2690]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2691]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2692]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2693]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2694]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2695]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2696]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2697]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2698]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2699]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2700]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2701]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2702]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2703]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2704]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2705]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  103.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2706]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2707]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2708]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2709]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2710]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2711]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2712]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2713]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2714]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2715]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2716]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2717]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2718]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2719]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2720]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2721]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2722]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2723]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2724]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2725]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2726]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2727]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2728]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2729]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2730]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2731]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  104.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2732]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2733]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2734]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2735]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2736]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2737]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2738]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2739]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2740]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2741]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2742]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2743]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2744]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2745]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2746]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2747]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2748]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2749]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2750]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2751]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2752]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2753]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2754]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2755]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2756]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2757]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  105.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2758]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2759]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2760]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2761]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2762]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2763]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2764]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2765]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2766]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2767]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2768]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2769]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2770]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2771]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2772]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2773]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2774]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2775]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2776]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2777]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2778]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2779]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2780]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2781]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2782]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2783]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  106.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2784]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2785]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2786]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2787]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2788]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2789]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2790]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2791]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2792]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2793]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2794]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2795]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2796]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2797]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2798]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2799]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2800]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2801]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2802]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2803]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2804]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2805]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2806]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2807]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2808]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2809]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  107.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2810]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2811]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2812]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2813]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2814]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2815]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2816]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2817]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2818]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2819]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2820]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2821]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2822]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2823]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2824]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2825]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2826]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2827]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2828]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2829]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2830]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2831]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2832]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2833]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2834]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2835]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  108.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2836]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2837]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2838]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2839]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2840]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2841]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2842]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2843]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2844]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2845]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2846]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2847]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2848]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2849]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2850]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2851]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2852]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2853]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2854]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2855]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2856]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2857]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2858]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2859]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2860]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2861]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  109.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2862]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2863]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2864]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2865]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2866]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2867]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2868]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2869]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2870]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2871]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2872]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2873]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2874]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2875]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2876]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2877]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2878]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2879]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2880]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2881]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2882]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2883]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2884]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2885]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2886]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2887]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  110.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2888]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2889]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2890]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2891]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2892]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2893]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2894]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2895]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2896]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2897]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2898]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2899]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2900]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2901]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2902]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2903]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2904]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2905]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2906]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2907]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2908]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2909]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2910]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2911]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2912]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2913]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  111.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2914]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2915]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2916]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2917]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2918]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2919]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2920]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2921]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2922]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2923]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2924]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2925]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2926]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2927]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2928]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2929]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2930]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2931]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2932]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2933]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2934]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2935]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2936]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2937]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2938]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2939]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  112.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2940]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2941]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2942]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2943]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2944]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2945]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2946]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2947]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2948]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2949]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2950]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2951]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2952]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2953]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2954]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2955]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2956]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2957]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2958]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2959]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2960]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2961]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2962]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2963]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2964]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2965]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  113.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2966]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2967]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2968]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2969]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2970]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2971]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2972]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2973]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2974]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2975]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2976]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2977]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2978]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2979]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2980]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2981]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2982]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2983]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2984]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2985]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2986]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2987]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2988]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2989]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2990]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2991]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  114.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2992]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2993]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2994]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2995]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2996]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2997]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2998]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2999]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3000]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3001]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3002]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3003]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3004]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3005]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3006]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3007]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3008]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3009]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3010]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3011]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3012]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3013]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3014]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3015]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3016]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3017]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  115.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3018]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3019]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3020]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3021]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3022]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3023]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3024]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3025]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3026]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3027]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3028]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3029]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3030]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3031]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3032]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3033]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3034]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3035]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3036]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3037]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3038]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3039]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3040]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3041]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3042]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3043]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  116.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3044]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3045]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3046]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3047]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3048]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3049]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3050]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3051]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3052]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3053]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3054]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3055]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3056]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3057]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3058]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3059]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3060]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3061]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3062]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3063]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3064]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3065]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3066]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3067]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3068]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3069]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  117.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3070]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3071]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3072]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3073]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3074]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3075]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3076]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3077]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3078]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3079]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3080]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3081]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3082]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3083]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3084]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3085]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3086]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3087]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3088]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3089]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3090]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3091]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3092]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3093]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3094]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3095]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  118.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3096]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3097]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =   43.827  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3098]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =   47.071  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3099]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =   49.239  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3100]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3101]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =   50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3102]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =   50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3103]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =   49.239  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3104]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =   47.071  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3105]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =   43.827  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3106]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3107]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =   40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3108]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   -0.000  mm,	Y =  -40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3109]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    0.761  mm,	Y =  -43.827  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3110]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    2.929  mm,	Y =  -47.071  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3111]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    6.173  mm,	Y =  -49.239  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3112]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3113]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   10.000  mm,	Y =  -50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3114]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   90.000  mm,	Y =  -50.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3115]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   93.827  mm,	Y =  -49.239  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3116]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   97.071  mm,	Y =  -47.071  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3117]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =   99.239  mm,	Y =  -43.827  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3118]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3119]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =  -40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3120]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   36.923  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[3121]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =  100.000  mm,	Y =   40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,	P =      .000 deg,	R =   -.000 deg
+};
+P[2000]{
+   GP1:
+	UF : 2, UT : 1,		CONFIG : 'N U T, 0, 0, 0',
+	X =    100.000  mm,  	Y =    40.000  mm,	Z =  119.000  mm,
+	W =   -.000 deg,     	P =   .000 deg,   	R =   -.000 deg
+};
+/END
